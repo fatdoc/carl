@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Build artifacts and dependency packages
+**/target/
+**/node_modules/
+**/dist/
+*.jar
+*.war
+*.zip
+*.tar
+*.tar.gz
