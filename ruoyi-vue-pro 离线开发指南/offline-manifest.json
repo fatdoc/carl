@@ -1,0 +1,3502 @@
+{
+  "schemaVersion": 2,
+  "scriptVersion": 2,
+  "siteOrigin": "https://doc.iocoder.cn",
+  "generatedAt": "2026-07-29T15:29:40.426737Z",
+  "pages": {
+    "https://doc.iocoder.cn/admin-uniapp/components/": {
+      "localPath": "docs/前端手册 Admin Uniapp/系统组件 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：40 PM).html",
+      "title": "系统组件 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Admin Uniapp",
+      "sectionPath": "docs/前端手册 Admin Uniapp",
+      "sourceUrl": "url-line",
+      "sha256": "c67bbb4fa3299540183097f10015a2994ff5e6671993b836e1897d48fcd2596b"
+    },
+    "https://doc.iocoder.cn/admin-uniapp/debugger/": {
+      "localPath": "docs/前端手册 Admin Uniapp/IDE 调试 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：54 PM).html",
+      "title": "IDE 调试 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Admin Uniapp",
+      "sectionPath": "docs/前端手册 Admin Uniapp",
+      "sourceUrl": "url-line",
+      "sha256": "21ca6758eaaece4c2aba0c1b2aba7fca20819dfa4082f0b5a6eb729571b2156a"
+    },
+    "https://doc.iocoder.cn/admin-uniapp/deploy/": {
+      "localPath": "docs/前端手册 Admin Uniapp/运行发布 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：54：05 PM).html",
+      "title": "运行发布 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Admin Uniapp",
+      "sectionPath": "docs/前端手册 Admin Uniapp",
+      "sourceUrl": "url-line",
+      "sha256": "c3da71a02ad17dac612300863bead170deb2d8ae31f71888d62c06171aeb287e"
+    },
+    "https://doc.iocoder.cn/admin-uniapp/dev-spec/": {
+      "localPath": "docs/前端手册 Admin Uniapp/开发规范 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：08 PM).html",
+      "title": "开发规范 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Admin Uniapp",
+      "sectionPath": "docs/前端手册 Admin Uniapp",
+      "sourceUrl": "url-line",
+      "sha256": "1806639c2f5f2727dffa4d2f6d1284c30720f8715ffdfcb5bfedea62bb198f84"
+    },
+    "https://doc.iocoder.cn/admin-uniapp/dict/": {
+      "localPath": "docs/前端手册 Admin Uniapp/字典数据 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：26 PM).html",
+      "title": "字典数据 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Admin Uniapp",
+      "sectionPath": "docs/前端手册 Admin Uniapp",
+      "sourceUrl": "url-line",
+      "sha256": "35622dbad869e053a6cfb5a7f655fc9724602afee27d0d1c2a4e83ad354dd998"
+    },
+    "https://doc.iocoder.cn/admin-uniapp/format/": {
+      "localPath": "docs/前端手册 Admin Uniapp/代码格式化 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：54：01 PM).html",
+      "title": "代码格式化 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Admin Uniapp",
+      "sectionPath": "docs/前端手册 Admin Uniapp",
+      "sourceUrl": "url-line",
+      "sha256": "6dd193bee7ad1ef142520e35cff4e6d7759eaddebda2b566a0b57270a34ad12a"
+    },
+    "https://doc.iocoder.cn/admin-uniapp/icon-theme/": {
+      "localPath": "docs/前端手册 Admin Uniapp/图标、主题、国际化 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：19 PM).html",
+      "title": "图标、主题、国际化 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Admin Uniapp",
+      "sectionPath": "docs/前端手册 Admin Uniapp",
+      "sourceUrl": "url-line",
+      "sha256": "4ade82960d4b53955f7c9455be20c6f5db09c59f67877a88a273a6ab48beac3d"
+    },
+    "https://doc.iocoder.cn/admin-uniapp/route/": {
+      "localPath": "docs/前端手册 Admin Uniapp/菜单路由 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：15 PM).html",
+      "title": "菜单路由 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Admin Uniapp",
+      "sectionPath": "docs/前端手册 Admin Uniapp",
+      "sourceUrl": "url-line",
+      "sha256": "495f5d7cc9a10019b3ee3d179ed0a8cf18b3df4832445ad79f4e736f0c68b641"
+    },
+    "https://doc.iocoder.cn/admin-uniapp/util/": {
+      "localPath": "docs/前端手册 Admin Uniapp/通用方法 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：47 PM).html",
+      "title": "通用方法 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Admin Uniapp",
+      "sectionPath": "docs/前端手册 Admin Uniapp",
+      "sourceUrl": "url-line",
+      "sha256": "4d8a95eb3d69195d86f909b16c8e4303b9f329284868e3dad09a2af6d6a5cfbe"
+    },
+    "https://doc.iocoder.cn/ai-preview/": {
+      "localPath": "docs/AI 大模型手册/AI 大模型演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：10：41 PM).html",
+      "title": "AI 大模型演示 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "50a7aa1820a6f5e3d43e876e59fbe427af9e2d28f8c43827c4f455631911fb7a"
+    },
+    "https://doc.iocoder.cn/ai/azure-openai/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】微软 OpenAI ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：16：59 PM).html",
+      "title": "【模型接入】微软 OpenAI | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "6ae484c5bc573a15c218c189d9ce3b8d7adc9ff41c20c64c516927770564a521"
+    },
+    "https://doc.iocoder.cn/ai/baichuan/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】百川智能 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：16：15 PM).html",
+      "title": "【模型接入】百川智能 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "00078ed331c494d8ea97fcc6ef3de87ae1c5d610704fc651b572f5c4009ac3ad"
+    },
+    "https://doc.iocoder.cn/ai/build/": {
+      "localPath": "docs/AI 大模型手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：10：50 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "88fea5818488939f8982aa7caba27c6a32ad18520be96f388e5f4914851ef708"
+    },
+    "https://doc.iocoder.cn/ai/chat/": {
+      "localPath": "docs/AI 大模型手册/AI 聊天对话 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：10：56 PM).html",
+      "title": "AI 聊天对话 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "6eabfb235b94b23463c90321f305597ee563f45d5379a7eddf1980ae367b7fa3"
+    },
+    "https://doc.iocoder.cn/ai/claude/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】Claude ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：15：02 PM).html",
+      "title": "【模型接入】Claude | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "1c5694ea824fb1158e15d2c9fad063a938aba0a62f192c91bd0ff1a46dc73ecb"
+    },
+    "https://doc.iocoder.cn/ai/coze/": {
+      "localPath": "docs/AI 大模型手册/Coze 智能体 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：12：07 PM).html",
+      "title": "Coze 智能体 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "2b38efb59882a00644a4b9ec5fa4b7e4a83340dc159754d201cd403a7e7eee96"
+    },
+    "https://doc.iocoder.cn/ai/deep-seek/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】DeepSeek ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：15：23 PM).html",
+      "title": "【模型接入】DeepSeek | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "427d01831be81f9476a1ba570a1a3789b0b0c0fbe31c89c0baa4f27afcf87c1d"
+    },
+    "https://doc.iocoder.cn/ai/dify/": {
+      "localPath": "docs/AI 大模型手册/Dify 工作流 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：11：48 PM).html",
+      "title": "Dify 工作流 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "a4507679dc50853e7b846581da9a6b7551b8b6ea99f5b03273265b97b566eafe"
+    },
+    "https://doc.iocoder.cn/ai/doubao/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】字节豆包 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：15：30 PM).html",
+      "title": "【模型接入】字节豆包 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "f25cc64a952134ad623e67e5d71962f3d6036a21a896294a0bcd080e37062a1d"
+    },
+    "https://doc.iocoder.cn/ai/fastgpt/": {
+      "localPath": "docs/AI 大模型手册/FastGPT 工作流 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：11：55 PM).html",
+      "title": "FastGPT 工作流 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "652081390342c13c02f8499fa0db2ff28becadc60f2cb512cc1a7e02a3ba2574"
+    },
+    "https://doc.iocoder.cn/ai/gemini/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】谷歌 Gemini ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：17：05 PM).html",
+      "title": "【模型接入】谷歌 Gemini | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "04b26f2857f23a71081c21a1538e645e944c3b4ead77b5e046d788640aef4990"
+    },
+    "https://doc.iocoder.cn/ai/glm/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】智谱 GLM ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：16：46 PM).html",
+      "title": "【模型接入】智谱 GLM | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "39f8c78130e18f5a286ca4397cd3fa880e2da829344a0dcc2bc711c30d9bea70"
+    },
+    "https://doc.iocoder.cn/ai/grok/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】Grok ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：17：31 PM).html",
+      "title": "【模型接入】Grok | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "94eb3d4897fdbf18deae02f28bd818a687c28dd18698cb03365fb52a2a18d838"
+    },
+    "https://doc.iocoder.cn/ai/hunyuan/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】腾讯混元 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：15：48 PM).html",
+      "title": "【模型接入】腾讯混元 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "9e57e322666aa60fa1823112d1c82e8b0388f178f770d9f319e86d1fa5fd497f"
+    },
+    "https://doc.iocoder.cn/ai/image/": {
+      "localPath": "docs/AI 大模型手册/AI 绘画创作 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：11：03 PM).html",
+      "title": "AI 绘画创作 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "5c7dc0c7c214331cab44982cd95405466981fddf8f5f0e7778c37cfa9d3ad8c4"
+    },
+    "https://doc.iocoder.cn/ai/knowledge/": {
+      "localPath": "docs/AI 大模型手册/AI 知识库（RAG） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：11：10 PM).html",
+      "title": "AI 知识库（RAG） | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "a4f3d3178bd17f9fad7fd49687256e826beebc4c670e425df67933d86990152f"
+    },
+    "https://doc.iocoder.cn/ai/llama/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】LLAMA ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：16：34 PM).html",
+      "title": "【模型接入】LLAMA | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "1467f93fbbc422f6d6a60a7f6e88f7bfcd138953cd27ba2ff117aa45871196a2"
+    },
+    "https://doc.iocoder.cn/ai/mcp-client/": {
+      "localPath": "docs/AI 大模型手册/MCP Client 客户端 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：12：35 PM).html",
+      "title": "MCP Client 客户端 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "8d3c8d73f3f934711c9674866e20371b0a9ee19e2cdb030fac5d648c304cdfce"
+    },
+    "https://doc.iocoder.cn/ai/mcp-server/": {
+      "localPath": "docs/AI 大模型手册/MCP Server 服务端 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：12：41 PM).html",
+      "title": "MCP Server 服务端 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "afb61841e742fbf90b9775944dfdce88924965d08dbc03e44c9c7e45b1e2b979"
+    },
+    "https://doc.iocoder.cn/ai/midjourney/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】Midjourney ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：17：18 PM).html",
+      "title": "【模型接入】Midjourney | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "6edca6f031d62092c544d6d2983c3f4fd801a9aa9db96db4a3fcd7b48a02fc40"
+    },
+    "https://doc.iocoder.cn/ai/mindmap/": {
+      "localPath": "docs/AI 大模型手册/AI 思维导图 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：11：30 PM).html",
+      "title": "AI 思维导图 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "087d6c522d4bb03d2f548358b22a1ebe1723c1bfb5ae586cbb6cf70c43b990b5"
+    },
+    "https://doc.iocoder.cn/ai/minimax/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】MiniMax ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：16：02 PM).html",
+      "title": "【模型接入】MiniMax | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "85c44a0bafdb062a4d49aa62b6e06e53ba11f135c0f08bf0aaa0006aca9a1e51"
+    },
+    "https://doc.iocoder.cn/ai/mobile/": {
+      "localPath": "docs/AI 大模型手册/移动端 AI 大模型 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：17：44 PM).html",
+      "title": "移动端 AI 大模型 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "859147797b0c4d9b33606b29f499a2199838ac0d288803fffed0b7b5f9ae0ffb"
+    },
+    "https://doc.iocoder.cn/ai/moonshot/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】月之暗面 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：16：09 PM).html",
+      "title": "【模型接入】月之暗面 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "870cf0e2200eddf37d45280ceea14b5f22ceacb55935c5b9928365d5ced7f757"
+    },
+    "https://doc.iocoder.cn/ai/music/": {
+      "localPath": "docs/AI 大模型手册/AI 音乐创作 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：11：14 PM).html",
+      "title": "AI 音乐创作 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "b2cade7ce37e80334d16d57abe7916c0718fab0dfd3e55e5c0780a15b1cb1c10"
+    },
+    "https://doc.iocoder.cn/ai/openai/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】OpenAI ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：15：10 PM).html",
+      "title": "【模型接入】OpenAI | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "724a4b48c39e34a79a2de64c61af278b00c9da5f4c48a47b03569fca180b41c7"
+    },
+    "https://doc.iocoder.cn/ai/siliconflow/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】硅基流动 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：15：55 PM).html",
+      "title": "【模型接入】硅基流动 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "f6b747495b7a1f0aac04a03ee181a65d9c188f2c02a2d7d8db881483823daacf"
+    },
+    "https://doc.iocoder.cn/ai/stable-diffusion/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】Stable Diffusion ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：17：11 PM).html",
+      "title": "【模型接入】Stable Diffusion | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "8974a061a5714c05c55a6d9376c985ef07e0d67535cdc0fb5dbbd0a4dab25102"
+    },
+    "https://doc.iocoder.cn/ai/stepfun/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】阶跃星辰 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：17：37 PM).html",
+      "title": "【模型接入】阶跃星辰 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "7451a6e77ee8be8b8003bae244e1cc469883abbef6e88c9171d73cc528a4318c"
+    },
+    "https://doc.iocoder.cn/ai/suno/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】Suno ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：17：24 PM).html",
+      "title": "【模型接入】Suno | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "e01bbd8ab5449241948300236e429bf22b7571b16397aef851ab83dc7411f70c"
+    },
+    "https://doc.iocoder.cn/ai/thinking/": {
+      "localPath": "docs/AI 大模型手册/推理模式（thinking） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：12：13 PM).html",
+      "title": "推理模式（thinking） | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "1b0470816f2f2b009a95afd517937782dd4ca71a4196a22d960255e203c1ad08"
+    },
+    "https://doc.iocoder.cn/ai/tongyi/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】通义千问 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：15：17 PM).html",
+      "title": "【模型接入】通义千问 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "4952028ed0b1e7b7948bec08c3e6dfc5782922833ae9507c4bd9d73ad83690a6"
+    },
+    "https://doc.iocoder.cn/ai/tool/": {
+      "localPath": "docs/AI 大模型手册/AI 工具（function calling） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：11：36 PM).html",
+      "title": "AI 工具（function calling） | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "41367ae36a0e282d7fd7a8d87fbdd9d39bd4eb99b5d4d6f2015fbbc70558bbd8"
+    },
+    "https://doc.iocoder.cn/ai/web-search/": {
+      "localPath": "docs/AI 大模型手册/联网搜索 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：12：20 PM).html",
+      "title": "联网搜索 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "d661eeb36cfd94222a524a9ec4b2c640e0eeeb1d673aaf55cf36ae86c36ce160"
+    },
+    "https://doc.iocoder.cn/ai/workflow/": {
+      "localPath": "docs/AI 大模型手册/AI 工作流 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：11：41 PM).html",
+      "title": "AI 工作流 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "f2fb1c2817ef3ace389cb002d68eb018c7ba2547a19841b40c9b7f27be0ba4e4"
+    },
+    "https://doc.iocoder.cn/ai/write/": {
+      "localPath": "docs/AI 大模型手册/AI 写作助手 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：11：23 PM).html",
+      "title": "AI 写作助手 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "b904d4f81b39af599f95f861155e37b9fc4567ef2528eafc03a1839ef7726c07"
+    },
+    "https://doc.iocoder.cn/ai/xinghuo/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】讯飞星火 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：16：52 PM).html",
+      "title": "【模型接入】讯飞星火 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "f9a2a49c179889e63a3f3fbd9ef75028d8353f42af45ef6613ad9867afe16267"
+    },
+    "https://doc.iocoder.cn/ai/yiyan/": {
+      "localPath": "docs/AI 大模型手册/【模型接入】文心一言 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：16：22 PM).html",
+      "title": "【模型接入】文心一言 | ruoyi-vue-pro 开发指南",
+      "section": "AI 大模型手册",
+      "sectionPath": "docs/AI 大模型手册",
+      "sourceUrl": "url-line",
+      "sha256": "f3d515642155ccac4f21c0d6bd39bed47095d969d6efed9270fccbe86d1b802f"
+    },
+    "https://doc.iocoder.cn/api-doc/": {
+      "localPath": "docs/萌新必读/接口文档 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：24：35 PM).html",
+      "title": "接口文档 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "03c2dc076ff6ba44c815c2bb010b8d71a1bac37528580151b5953edb5a1ec84e"
+    },
+    "https://doc.iocoder.cn/api-encrypt/": {
+      "localPath": "docs/后端手册/HTTP 接口加解密 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：25：42 PM).html",
+      "title": "HTTP 接口加解密 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "d4f6ab5ef1ebb988bab633fc7d53a40ce627386c5e27cfa505ab554235e735a1"
+    },
+    "https://doc.iocoder.cn/area-and-ip/": {
+      "localPath": "docs/系统手册/地区 & IP 库 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：44：36 PM).html",
+      "title": "地区 & IP 库 | ruoyi-vue-pro 开发指南",
+      "section": "系统手册",
+      "sectionPath": "docs/系统手册",
+      "sourceUrl": "url-line",
+      "sha256": "89913ab3078e0629819d1257f80d20ef203b9bf62ca3c8f4282c2fff2934b9eb"
+    },
+    "https://doc.iocoder.cn/async-task/": {
+      "localPath": "docs/后端手册/异步任务 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：24：30 PM).html",
+      "title": "异步任务 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "3214d0357fc22214ed1a6fe4a56b4751c2a54ea7010b1753fbd9554a1c9b8154"
+    },
+    "https://doc.iocoder.cn/bpm-preview/": {
+      "localPath": "docs/工作流手册/工作流演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：34：50 PM).html",
+      "title": "工作流演示 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "1c5651ab1e632e925338433b0c2b5cb778c840be33df5aaf309a617b20da8482"
+    },
+    "https://doc.iocoder.cn/bpm/": {
+      "localPath": "docs/工作流手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：34：58 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "35c100e005d8b00920489d2ad52ed84fc2c7e1c5a57f3a2f4f257037418bbc66"
+    },
+    "https://doc.iocoder.cn/bpm/assignee/": {
+      "localPath": "docs/工作流手册/选择审批人、发起人自选 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：35：38 PM).html",
+      "title": "选择审批人、发起人自选 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "71bd02b07705a190bf473728c407694c845074d76da369181e2a8038cffabd87"
+    },
+    "https://doc.iocoder.cn/bpm/dameng/": {
+      "localPath": "docs/工作流手册/工作流（达梦适配） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：35：02 PM).html",
+      "title": "工作流（达梦适配） | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "a65b62e5b31495fcfa729fc892259f55668cebb8dfb7a8a4f6eabdde0ca18427"
+    },
+    "https://doc.iocoder.cn/bpm/expression/": {
+      "localPath": "docs/工作流手册/流程表达式 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：36：31 PM).html",
+      "title": "流程表达式 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "891a3c4bafe02252baf5079f5ea703fb960f382f6b915de973e016b26369ef27"
+    },
+    "https://doc.iocoder.cn/bpm/listener/": {
+      "localPath": "docs/工作流手册/执行监听器、任务监听器 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：36：24 PM).html",
+      "title": "执行监听器、任务监听器 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "31c4eb5818fc7969bcaf78e79c224d6ff3e43fbd8955da3c8f1f7a2ec12d384b"
+    },
+    "https://doc.iocoder.cn/bpm/message/": {
+      "localPath": "docs/工作流手册/流程审批通知 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：36：37 PM).html",
+      "title": "流程审批通知 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "c922e01a95e8e63455d3f2a1c1e15168e13ab84c4e9948ab7b6f7b37551ed11c"
+    },
+    "https://doc.iocoder.cn/bpm/mobile/": {
+      "localPath": "docs/工作流手册/移动端审批 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：36：44 PM).html",
+      "title": "移动端审批 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "913eb3801695126f03d1194a7e08f4d4474d23682a5aa66a7bd8ec8ad6aa8254"
+    },
+    "https://doc.iocoder.cn/bpm/model-designer-bpmn/": {
+      "localPath": "docs/工作流手册/流程设计器（BPMN） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：35：24 PM).html",
+      "title": "流程设计器（BPMN） | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "973ae6d3b1f35edfd3197123fce8535f4db78a1c2f1c6090b1c2d3b53ba54d32"
+    },
+    "https://doc.iocoder.cn/bpm/model-designer-dingding/": {
+      "localPath": "docs/工作流手册/流程设计器（钉钉、飞书） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：35：31 PM).html",
+      "title": "流程设计器（钉钉、飞书） | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "d2f0f45ae1fa1e971f799e620d083c2a59c3a6f36bce9d4c5d72e680df2c7e5e"
+    },
+    "https://doc.iocoder.cn/bpm/multi-instance/": {
+      "localPath": "docs/工作流手册/会签、或签、依次审批 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：35：45 PM).html",
+      "title": "会签、或签、依次审批 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "5aa49727b7809aba9b980a90851d8388329fe374c8c51f5a81546ddba89c9973"
+    },
+    "https://doc.iocoder.cn/bpm/process-instance/": {
+      "localPath": "docs/工作流手册/流程发起、取消、重新发起 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：35：51 PM).html",
+      "title": "流程发起、取消、重新发起 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "f735d544c218db2cab77301bf150a5337e17722a5f7a169db08d87bfd40054af"
+    },
+    "https://doc.iocoder.cn/bpm/sign/": {
+      "localPath": "docs/工作流手册/审批加签、减签 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：36：11 PM).html",
+      "title": "审批加签、减签 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "d629844d0441dedb2f8c8daad887c847be08897a38ecfa4cba8211a9586e82a4"
+    },
+    "https://doc.iocoder.cn/bpm/task-delegation-and-cc/": {
+      "localPath": "docs/工作流手册/审批转办、委派、抄送 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：36：17 PM).html",
+      "title": "审批转办、委派、抄送 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "a2809ef26924435e6b564fab9d8177dbac44d4cc832c939db7c9e23832424553"
+    },
+    "https://doc.iocoder.cn/bpm/task-todo-done/": {
+      "localPath": "docs/工作流手册/审批通过、不通过、驳回 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：35：59 PM).html",
+      "title": "审批通过、不通过、驳回 | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "3252f5398db172264c857368e7717d80ca705c0a5e360e35fdb2fcd8192e48f3"
+    },
+    "https://doc.iocoder.cn/bpm/use-bpm-form/": {
+      "localPath": "docs/工作流手册/审批接入（流程表单） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：35：09 PM).html",
+      "title": "审批接入（流程表单） | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "13afc0c0488eace8cafaaf7f91704f5c2358b1c4a549d3b0abbfe2358e893cc5"
+    },
+    "https://doc.iocoder.cn/bpm/use-business-form/": {
+      "localPath": "docs/工作流手册/审批接入（业务表单） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：35：17 PM).html",
+      "title": "审批接入（业务表单） | ruoyi-vue-pro 开发指南",
+      "section": "工作流手册",
+      "sectionPath": "docs/工作流手册",
+      "sourceUrl": "url-line",
+      "sha256": "5c77b95aaf03b993257f09f159d25ba3200fe9385a289db599333aa50bcfab26"
+    },
+    "https://doc.iocoder.cn/captcha/": {
+      "localPath": "docs/后端手册/验证码 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：25：56 PM).html",
+      "title": "验证码 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "6c7a8d1da3e839b1f5a5419158860c9e6b42567c9a2eb1e82d8bff2856fd7ec1"
+    },
+    "https://doc.iocoder.cn/changelog/2.0.0/": {
+      "localPath": "docs/更新日志/【v2.0.0】2024-01-26 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：57：40 PM).html",
+      "title": "【v2.0.0】2024-01-26 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "d82b80b60538a9f89386b6ddcb4aea78e041597e5edba5c44006a01495a3fb4f"
+    },
+    "https://doc.iocoder.cn/changelog/2.0.1/": {
+      "localPath": "docs/更新日志/【v2.0.1】2024-03-01 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：57：34 PM).html",
+      "title": "【v2.0.1】2024-03-01 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "9704c0993133597aaf2abd6b842c34f62e2255f51137fd3f0b6bfba362e90beb"
+    },
+    "https://doc.iocoder.cn/changelog/2.1.0/": {
+      "localPath": "docs/更新日志/【v2.1.0】2024-05-05 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：57：28 PM).html",
+      "title": "【v2.1.0】2024-05-05 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "26344a3a251ca76ff101470f0b685e85ef38ea3ac8b4ac72f129611678b57ccf"
+    },
+    "https://doc.iocoder.cn/changelog/2.2.0/": {
+      "localPath": "docs/更新日志/【v2.2.0】2024-08-02 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：57：20 PM).html",
+      "title": "【v2.2.0】2024-08-02 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "5ceac130b239dacf8168350a090daf76ca22093a0f020002e4638134fd9c2271"
+    },
+    "https://doc.iocoder.cn/changelog/2.3.0/": {
+      "localPath": "docs/更新日志/【v2.3.0】2024-10-07 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：57：13 PM).html",
+      "title": "【v2.3.0】2024-10-07 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "bb58ffb6eca2c6da7b5d3246a26373bba5ce15d0cc9dea3b53599763687b4747"
+    },
+    "https://doc.iocoder.cn/changelog/2.4.0/": {
+      "localPath": "docs/更新日志/【v2.4.0】2024-12-31 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：57：04 PM).html",
+      "title": "【v2.4.0】2024-12-31 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "d8c639b684fd2e50650b881de31a43c7fde4c19c2a2feedee76119a07f24c21a"
+    },
+    "https://doc.iocoder.cn/changelog/2.4.1/": {
+      "localPath": "docs/更新日志/【v2.4.1】2025-02-09 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：56：58 PM).html",
+      "title": "【v2.4.1】2025-02-09 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "c2407371a47e6471a6c3fae39b95c22eec2020961e255029f8f4467cb9772271"
+    },
+    "https://doc.iocoder.cn/changelog/2.4.2/": {
+      "localPath": "docs/更新日志/【v2.4.2】2025-04-12 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：56：51 PM).html",
+      "title": "【v2.4.2】2025-04-12 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "ea9701aea35aedaa35bcdac5809642c5694f7be3e2141cae53739bf2e751ffae"
+    },
+    "https://doc.iocoder.cn/changelog/2.5.0/": {
+      "localPath": "docs/更新日志/【v2.5.0】2025-05-13 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：56：44 PM).html",
+      "title": "【v2.5.0】2025-05-13 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "9beddcbb75dca247b69e58f476faa270d8c0fc457a66f7530e457fb31cae1938"
+    },
+    "https://doc.iocoder.cn/changelog/2.6.0/": {
+      "localPath": "docs/更新日志/【v2-6-0】2025-06-07 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：56：36 PM).html",
+      "title": "【v2-6-0】2025-06-07 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "5d64c2d3f3910928c09e503cf93b7fa08d49c19d00a6856719d988a5fd396035"
+    },
+    "https://doc.iocoder.cn/changelog/2.6.1/": {
+      "localPath": "docs/更新日志/【v2-6-1】2025-07-19 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：56：28 PM).html",
+      "title": "【v2-6-1】2025-07-19 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "1dba5391b1fa2f201c62acd24cd88cf3f9100fa5bb94db45dda7b119542a067a"
+    },
+    "https://doc.iocoder.cn/changelog/2025-08/": {
+      "localPath": "docs/更新日志/【v2025-08】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：55：57 PM).html",
+      "title": "【v2025-08】 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "fdcf44c4b96350b43708a17a768852eaa9ae61dabf14de7c0cddc468a2539729"
+    },
+    "https://doc.iocoder.cn/changelog/2025-09/": {
+      "localPath": "docs/更新日志/【v2025-09】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：55：51 PM).html",
+      "title": "【v2025-09】 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "d4bb300f8a472147191ce465593bce5dbaa152fcb6bee4668a29dc0778128c06"
+    },
+    "https://doc.iocoder.cn/changelog/2025-10/": {
+      "localPath": "docs/更新日志/【v2025-10】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：55：45 PM).html",
+      "title": "【v2025-10】 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "9dc8f5bf3354fe3dcdd32ba841cd31032b6adc150e9f695ab1d7f30ee6fd9959"
+    },
+    "https://doc.iocoder.cn/changelog/2025-11/": {
+      "localPath": "docs/更新日志/【v2025-11】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：55：38 PM).html",
+      "title": "【v2025-11】 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "127662ec8068139c7c046179fd7cb72027061e20a7a77a3954e04ccd55f2ba24"
+    },
+    "https://doc.iocoder.cn/changelog/2025-12/": {
+      "localPath": "docs/更新日志/【v2025-12】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：55：32 PM).html",
+      "title": "【v2025-12】 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "e289bd8ad1d82a7e87b32c71e447241cacdb6889c5c56360c3af2118eb285392"
+    },
+    "https://doc.iocoder.cn/changelog/2026-01/": {
+      "localPath": "docs/更新日志/【v2026-01】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：55：24 PM).html",
+      "title": "【v2026-01】 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "bba2354763ac63c753797dd927805d5e358d442215c137bfd3942c5497e25246"
+    },
+    "https://doc.iocoder.cn/changelog/2026-03/": {
+      "localPath": "docs/更新日志/【v2026-03】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：55：17 PM).html",
+      "title": "【v2026-03】 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "5f1fa054e48ead8085c4cc0c868443e2d86b2e4b91e12d69e481d435d6bd9081"
+    },
+    "https://doc.iocoder.cn/changelog/2026-04/": {
+      "localPath": "docs/更新日志/【v2026-04】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：55：11 PM).html",
+      "title": "【v2026-04】 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "d0436bbe7227a287cc3548cd9bf3cc4af01dc359f0acca81ae4a66a0c702e4cd"
+    },
+    "https://doc.iocoder.cn/changelog/2026-05/": {
+      "localPath": "docs/更新日志/【v2026-05】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：55：05 PM).html",
+      "title": "【v2026-05】 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "e1524ebbeed22b5eedc77288aee0623199be6d248b102c7d53f7b1b9715b1616"
+    },
+    "https://doc.iocoder.cn/changelog/2026-06/": {
+      "localPath": "docs/更新日志/【v2026-06】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：54：58 PM).html",
+      "title": "【v2026-06】 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "8e43ab3a2e6037914cf2f5165f8af5117c008ce12f07b6f5bcae06f0fb3c68ae"
+    },
+    "https://doc.iocoder.cn/changelog/2026-07/": {
+      "localPath": "docs/更新日志/【v2026-07】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：54：52 PM).html",
+      "title": "【v2026-07】 | ruoyi-vue-pro 开发指南",
+      "section": "更新日志",
+      "sectionPath": "docs/更新日志",
+      "sourceUrl": "url-line",
+      "sha256": "71050e760a0377fae364224b1a33ea50145d7b1c7bae05957e7d6b5530d1820d"
+    },
+    "https://doc.iocoder.cn/config-center/": {
+      "localPath": "docs/后端手册/配置管理 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：26：12 PM).html",
+      "title": "配置管理 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "2fa7afc589e77da54835a7f57b7bdc4acc53abc8a3a41c82d4d08bcae3b679f8"
+    },
+    "https://doc.iocoder.cn/crm-preview/": {
+      "localPath": "docs/CRM 手册/CRM 演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：08：25 PM).html",
+      "title": "CRM 演示 | ruoyi-vue-pro 开发指南",
+      "section": "CRM 手册",
+      "sectionPath": "docs/CRM 手册",
+      "sourceUrl": "url-line",
+      "sha256": "9d309ee694e14f6a0f95aa160ea43cd6a55b519a3f12cb0f16d5cbe3a4a23b9d"
+    },
+    "https://doc.iocoder.cn/crm/build/": {
+      "localPath": "docs/CRM 手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：08：33 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "CRM 手册",
+      "sectionPath": "docs/CRM 手册",
+      "sourceUrl": "url-line",
+      "sha256": "53cff7a4074abc25f1d01665d1bfae13c01f99005014bc5922a851a9c9cbf19d"
+    },
+    "https://doc.iocoder.cn/crm/business/": {
+      "localPath": "docs/CRM 手册/【商机】商机管理、商机状态 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：08：54 PM).html",
+      "title": "【商机】商机管理、商机状态 | ruoyi-vue-pro 开发指南",
+      "section": "CRM 手册",
+      "sectionPath": "docs/CRM 手册",
+      "sourceUrl": "url-line",
+      "sha256": "e606b61e890de603b616e40e5902964c84e5863f86bdf0cb8c04999891254592"
+    },
+    "https://doc.iocoder.cn/crm/clue/": {
+      "localPath": "docs/CRM 手册/【线索】线索管理 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：08：40 PM).html",
+      "title": "【线索】线索管理 | ruoyi-vue-pro 开发指南",
+      "section": "CRM 手册",
+      "sectionPath": "docs/CRM 手册",
+      "sourceUrl": "url-line",
+      "sha256": "486f8e5141697c930fe49cf783827a0737a5bc08c74fd77b6939cd101782650c"
+    },
+    "https://doc.iocoder.cn/crm/contract/": {
+      "localPath": "docs/CRM 手册/【合同】合同管理、合同提醒 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：09：00 PM).html",
+      "title": "【合同】合同管理、合同提醒 | ruoyi-vue-pro 开发指南",
+      "section": "CRM 手册",
+      "sectionPath": "docs/CRM 手册",
+      "sourceUrl": "url-line",
+      "sha256": "bac8eec2c289055c5646e9f2e070daa34c0b9a8c68cc1a96be785529525a8b9a"
+    },
+    "https://doc.iocoder.cn/crm/customer/": {
+      "localPath": "docs/CRM 手册/【客户】客户管理、公海客户 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：08：46 PM).html",
+      "title": "【客户】客户管理、公海客户 | ruoyi-vue-pro 开发指南",
+      "section": "CRM 手册",
+      "sectionPath": "docs/CRM 手册",
+      "sourceUrl": "url-line",
+      "sha256": "d34cfef36137a7e846c1415c72fb4e97d399da50c504a659da6ed23769ec3ad8"
+    },
+    "https://doc.iocoder.cn/crm/follow-up/": {
+      "localPath": "docs/CRM 手册/【通用】跟进记录、待办事项 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：09：30 PM).html",
+      "title": "【通用】跟进记录、待办事项 | ruoyi-vue-pro 开发指南",
+      "section": "CRM 手册",
+      "sectionPath": "docs/CRM 手册",
+      "sourceUrl": "url-line",
+      "sha256": "2de198e2807e6212f36bba2a1be929ee16d363860030b61d9db07e28d041c4a7"
+    },
+    "https://doc.iocoder.cn/crm/mobile/": {
+      "localPath": "docs/CRM 手册/移动端 CRM ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：09：37 PM).html",
+      "title": "移动端 CRM | ruoyi-vue-pro 开发指南",
+      "section": "CRM 手册",
+      "sectionPath": "docs/CRM 手册",
+      "sourceUrl": "url-line",
+      "sha256": "2702f11469d4af4be853db808c49f030abf8bb3321a47084fcaf40fd93f80b13"
+    },
+    "https://doc.iocoder.cn/crm/permission/": {
+      "localPath": "docs/CRM 手册/【通用】数据权限 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：09：23 PM).html",
+      "title": "【通用】数据权限 | ruoyi-vue-pro 开发指南",
+      "section": "CRM 手册",
+      "sectionPath": "docs/CRM 手册",
+      "sourceUrl": "url-line",
+      "sha256": "44550b041ab9f5754bf1a5c2a134809dd2748c1e319d98669ffb62ba764c8376"
+    },
+    "https://doc.iocoder.cn/crm/product/": {
+      "localPath": "docs/CRM 手册/【产品】产品管理、产品分类 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：09：16 PM).html",
+      "title": "【产品】产品管理、产品分类 | ruoyi-vue-pro 开发指南",
+      "section": "CRM 手册",
+      "sectionPath": "docs/CRM 手册",
+      "sourceUrl": "url-line",
+      "sha256": "14f9003e6de76ea69f83df8e8decdce19c6d15999e0bd5685b19e3b40192e3a3"
+    },
+    "https://doc.iocoder.cn/crm/receivable/": {
+      "localPath": "docs/CRM 手册/【回款】回款管理、回款计划 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：09：07 PM).html",
+      "title": "【回款】回款管理、回款计划 | ruoyi-vue-pro 开发指南",
+      "section": "CRM 手册",
+      "sectionPath": "docs/CRM 手册",
+      "sourceUrl": "url-line",
+      "sha256": "5d6a111d888ee492d39b160201b1b05d939ff408cb51144585878413bdcd8213"
+    },
+    "https://doc.iocoder.cn/data-permission/": {
+      "localPath": "docs/后端手册/数据权限 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：17：55 PM).html",
+      "title": "数据权限 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "a53ce3dab7b3960ca88d9cf58e5c5eac8e5d069c06d1ba17329b8594b4b5e7c4"
+    },
+    "https://doc.iocoder.cn/db-doc/": {
+      "localPath": "docs/后端手册/数据库文档 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：26：18 PM).html",
+      "title": "数据库文档 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "2b9dd264ecb87c79c1d7647eff9d02443c6aefacacd156233ecb69a35c396d25"
+    },
+    "https://doc.iocoder.cn/delete-code/": {
+      "localPath": "docs/萌新必读/删除功能（以租户为例） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：25：37 PM).html",
+      "title": "删除功能（以租户为例） | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "2e3743712a677feb215148ae821ac7c573e2845e1f5d4e919e783e32cc06c55e"
+    },
+    "https://doc.iocoder.cn/deployment-1panel/": {
+      "localPath": "docs/运维手册/1Panel 部署 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：45：44 PM).html",
+      "title": "1Panel 部署 | ruoyi-vue-pro 开发指南",
+      "section": "运维手册",
+      "sectionPath": "docs/运维手册",
+      "sourceUrl": "url-line",
+      "sha256": "e8a5f5fb90f96423a3a2d0c67fea9253441e768b25c939735594b96540ea715c"
+    },
+    "https://doc.iocoder.cn/deployment-baota/": {
+      "localPath": "docs/运维手册/宝塔部署 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：45：37 PM).html",
+      "title": "宝塔部署 | ruoyi-vue-pro 开发指南",
+      "section": "运维手册",
+      "sectionPath": "docs/运维手册",
+      "sourceUrl": "url-line",
+      "sha256": "3717d9a6846a890c60ca1ee5a12ad7c29e73906698b398c0e4460966ca1f8f2d"
+    },
+    "https://doc.iocoder.cn/deployment-docker/": {
+      "localPath": "docs/运维手册/Docker 部署 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：45：25 PM).html",
+      "title": "Docker 部署 | ruoyi-vue-pro 开发指南",
+      "section": "运维手册",
+      "sectionPath": "docs/运维手册",
+      "sourceUrl": "url-line",
+      "sha256": "b484dbdd4528cdf4e4f9391de89727404c3dfd61687fc425359118bbc190ccc7"
+    },
+    "https://doc.iocoder.cn/deployment-jenkins/": {
+      "localPath": "docs/运维手册/Jenkins 部署 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：45：31 PM).html",
+      "title": "Jenkins 部署 | ruoyi-vue-pro 开发指南",
+      "section": "运维手册",
+      "sectionPath": "docs/运维手册",
+      "sourceUrl": "url-line",
+      "sha256": "24dcf091122279217733e3484c21108d349929f6a13c5cc68df9732c6b8c49a0"
+    },
+    "https://doc.iocoder.cn/deployment-linux/": {
+      "localPath": "docs/运维手册/Linux 部署 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：45：19 PM).html",
+      "title": "Linux 部署 | ruoyi-vue-pro 开发指南",
+      "section": "运维手册",
+      "sectionPath": "docs/运维手册",
+      "sourceUrl": "url-line",
+      "sha256": "4af44c0f9f153b4ca496296dc1dafd5afb568fe1145a9a7b220f9c9d0ef5cd00"
+    },
+    "https://doc.iocoder.cn/deployment-war/": {
+      "localPath": "docs/运维手册/Tomcat WAR 部署 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：46：02 PM).html",
+      "title": "Tomcat WAR 部署 | ruoyi-vue-pro 开发指南",
+      "section": "运维手册",
+      "sectionPath": "docs/运维手册",
+      "sourceUrl": "url-line",
+      "sha256": "787ca4e84bb387dcc7584f08ca7d9bca844f29851b9b86691978d34a6372e1f8"
+    },
+    "https://doc.iocoder.cn/desensitize/": {
+      "localPath": "docs/系统手册/数据脱敏、字段权限 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：44：24 PM).html",
+      "title": "数据脱敏、字段权限 | ruoyi-vue-pro 开发指南",
+      "section": "系统手册",
+      "sectionPath": "docs/系统手册",
+      "sourceUrl": "url-line",
+      "sha256": "7042663149d33ec77c4560abd4dbe2e4aeae364e6a79483746f6d8070455d649"
+    },
+    "https://doc.iocoder.cn/dev-env/": {
+      "localPath": "docs/运维手册/开发环境 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：45：13 PM).html",
+      "title": "开发环境 | ruoyi-vue-pro 开发指南",
+      "section": "运维手册",
+      "sectionPath": "docs/运维手册",
+      "sourceUrl": "url-line",
+      "sha256": "16750e91e21366e254f3b887f45bcd2a52977bbf22b786bb5e04ea421aaece1f"
+    },
+    "https://doc.iocoder.cn/dev-hot-swap/": {
+      "localPath": "docs/萌新必读/代码热加载 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：25：00 PM).html",
+      "title": "代码热加载 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "66841a2345c36d2a18b9e953119f8c5a5bb9ffaff48ae765a50ba9cbdf14be5f"
+    },
+    "https://doc.iocoder.cn/distributed-lock/": {
+      "localPath": "docs/后端手册/分布式锁 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：25：15 PM).html",
+      "title": "分布式锁 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "848f966183121ac72c793bc9ecdff55f2c1c59268132c03ed65e8d01f221f3e7"
+    },
+    "https://doc.iocoder.cn/dynamic-datasource/": {
+      "localPath": "docs/后端手册/多数据源（读写分离）、事务 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：23：38 PM).html",
+      "title": "多数据源（读写分离）、事务 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "2b714d81fba00180815538140eeab04a49453e36c35b83e5e8039b22682ef6a6"
+    },
+    "https://doc.iocoder.cn/erp-preview/": {
+      "localPath": "docs/ERP 手册/ERP 演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：06：34 PM).html",
+      "title": "ERP 演示 | ruoyi-vue-pro 开发指南",
+      "section": "ERP 手册",
+      "sectionPath": "docs/ERP 手册",
+      "sourceUrl": "url-line",
+      "sha256": "41cdd348d2197dec4fccaf2c61203229db165144a7d372e116c37192125e818c"
+    },
+    "https://doc.iocoder.cn/erp/build/": {
+      "localPath": "docs/ERP 手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：06：41 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "ERP 手册",
+      "sectionPath": "docs/ERP 手册",
+      "sourceUrl": "url-line",
+      "sha256": "a4ed6d874eaade78fdbec7edbeec7bca17a1a3fdc2f7b8218cb23b5afe84e76f"
+    },
+    "https://doc.iocoder.cn/erp/mobile/": {
+      "localPath": "docs/ERP 手册/移动端 ERP ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：07：40 PM).html",
+      "title": "移动端 ERP | ruoyi-vue-pro 开发指南",
+      "section": "ERP 手册",
+      "sectionPath": "docs/ERP 手册",
+      "sourceUrl": "url-line",
+      "sha256": "af19baf0503620647c342f3dd6bcb9ac3edae8cbdf02f499fe52dddec9fce1e8"
+    },
+    "https://doc.iocoder.cn/erp/product/": {
+      "localPath": "docs/ERP 手册/【产品】产品信息、分类、单位 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：06：48 PM).html",
+      "title": "【产品】产品信息、分类、单位 | ruoyi-vue-pro 开发指南",
+      "section": "ERP 手册",
+      "sectionPath": "docs/ERP 手册",
+      "sourceUrl": "url-line",
+      "sha256": "6d9582d9c5f962cb81adc30daf8a86a0b481dee2e430c5c64c6155445ded96b6"
+    },
+    "https://doc.iocoder.cn/erp/purchase/": {
+      "localPath": "docs/ERP 手册/【采购】采购订单、入库、退货 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：07：16 PM).html",
+      "title": "【采购】采购订单、入库、退货 | ruoyi-vue-pro 开发指南",
+      "section": "ERP 手册",
+      "sectionPath": "docs/ERP 手册",
+      "sourceUrl": "url-line",
+      "sha256": "f2c3f7dd5e2fdc8a0a4ac0231678d35a1ebad61286459af3db004712c49faf0e"
+    },
+    "https://doc.iocoder.cn/erp/sale/": {
+      "localPath": "docs/ERP 手册/【销售】销售订单、出库、退货 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：07：22 PM).html",
+      "title": "【销售】销售订单、出库、退货 | ruoyi-vue-pro 开发指南",
+      "section": "ERP 手册",
+      "sectionPath": "docs/ERP 手册",
+      "sourceUrl": "url-line",
+      "sha256": "4b539db25fdbb4a7429e4ed8262d95592b541a43942d87c81d52252bbd88b346"
+    },
+    "https://doc.iocoder.cn/erp/stock-in-out/": {
+      "localPath": "docs/ERP 手册/【库存】其它入库、其它出库 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：07：02 PM).html",
+      "title": "【库存】其它入库、其它出库 | ruoyi-vue-pro 开发指南",
+      "section": "ERP 手册",
+      "sectionPath": "docs/ERP 手册",
+      "sourceUrl": "url-line",
+      "sha256": "5aafb3548c8773f6902f9529f00647474c3e11f787329da701392341bc681c7a"
+    },
+    "https://doc.iocoder.cn/erp/stock-move-check/": {
+      "localPath": "docs/ERP 手册/【库存】库存调拨、库存盘点 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：07：09 PM).html",
+      "title": "【库存】库存调拨、库存盘点 | ruoyi-vue-pro 开发指南",
+      "section": "ERP 手册",
+      "sectionPath": "docs/ERP 手册",
+      "sourceUrl": "url-line",
+      "sha256": "74af85fb9065af0494d642c1361fc922b742cd1752d5bc21910232f49b1f6245"
+    },
+    "https://doc.iocoder.cn/erp/stock/": {
+      "localPath": "docs/ERP 手册/【库存】产品库存、库存明细 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：06：55 PM).html",
+      "title": "【库存】产品库存、库存明细 | ruoyi-vue-pro 开发指南",
+      "section": "ERP 手册",
+      "sectionPath": "docs/ERP 手册",
+      "sourceUrl": "url-line",
+      "sha256": "bf1cb8182c07b1046c3b639028f79a35965d8ef4d8f300e8dc7e468f69e26313"
+    },
+    "https://doc.iocoder.cn/excel-import-and-export/": {
+      "localPath": "docs/后端手册/Excel 导入导出 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：21：59 PM).html",
+      "title": "Excel 导入导出 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "5f2c1a932d8236c74871dddf8d8420f1de2c7efd5d0612bcb6518d781b9ac449"
+    },
+    "https://doc.iocoder.cn/exception/": {
+      "localPath": "docs/后端手册/异常处理（错误码） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：21：22 PM).html",
+      "title": "异常处理（错误码） | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "b32ea9b8f4a7e364588f165ea269b304aad1d1e3c05390efbe1b71f3b3d85387"
+    },
+    "https://doc.iocoder.cn/feature/": {
+      "localPath": "docs/萌新必读/功能列表 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：09：45 PM).html",
+      "title": "功能列表 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "e800069b67041d5a6931ceafa6100f679dd4e4b36edc2064487de0b747d3e966"
+    },
+    "https://doc.iocoder.cn/file/": {
+      "localPath": "docs/后端手册/文件存储（上传下载） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：21：51 PM).html",
+      "title": "文件存储（上传下载） | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "51627bf54e6d1969f47360d054ca426bf85b93be6820f10780d4f141416edfd9"
+    },
+    "https://doc.iocoder.cn/http-sign/": {
+      "localPath": "docs/后端手册/HTTP 接口签名（防篡改） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：25：35 PM).html",
+      "title": "HTTP 接口签名（防篡改） | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "22e6f41c9ddfea9eab4b642ccdc36670a3906ce2fd4844afd1ca5c1ec7e02cee"
+    },
+    "https://doc.iocoder.cn/https/": {
+      "localPath": "docs/运维手册/HTTPS 证书 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：45：50 PM).html",
+      "title": "HTTPS 证书 | ruoyi-vue-pro 开发指南",
+      "section": "运维手册",
+      "sectionPath": "docs/运维手册",
+      "sourceUrl": "url-line",
+      "sha256": "c9c8521b2c0f2b7dee57751594ab9e3fcc422b008ca9bb59e803f28a4da631f7"
+    },
+    "https://doc.iocoder.cn/idempotent/": {
+      "localPath": "docs/后端手册/幂等性（防重复提交） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：25：22 PM).html",
+      "title": "幂等性（防重复提交） | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "fe4d03f68014c54821c08aadef2c37717d118fff53739b108d9d26418af4b52b"
+    },
+    "https://doc.iocoder.cn/im-preview/": {
+      "localPath": "docs/IM即时通讯手册/IM 演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：39：53 PM).html",
+      "title": "IM 演示 | ruoyi-vue-pro 开发指南",
+      "section": "IM即时通讯手册",
+      "sectionPath": "docs/IM即时通讯手册",
+      "sourceUrl": "url-line",
+      "sha256": "a091ff4c38b38b8134292abbba95b5bb8ba12bcd9a8b5a7633dcc2f0c4607ac3"
+    },
+    "https://doc.iocoder.cn/im/build/": {
+      "localPath": "docs/IM即时通讯手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：40：00 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "IM即时通讯手册",
+      "sectionPath": "docs/IM即时通讯手册",
+      "sourceUrl": "url-line",
+      "sha256": "906a8f5e7b0688c45b79dd61d1b5a765cd15dd7cfcd5a54e9bb1af921ea6f4be"
+    },
+    "https://doc.iocoder.cn/im/channel/": {
+      "localPath": "docs/IM即时通讯手册/【频道】频道、频道素材 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：40：36 PM).html",
+      "title": "【频道】频道、频道素材 | ruoyi-vue-pro 开发指南",
+      "section": "IM即时通讯手册",
+      "sectionPath": "docs/IM即时通讯手册",
+      "sourceUrl": "url-line",
+      "sha256": "871d3b7409a0507afce55aa7082bb61fff7c4791a4ceb8e1d626aa64660c3f3e"
+    },
+    "https://doc.iocoder.cn/im/face/": {
+      "localPath": "docs/IM即时通讯手册/【内容】表情、敏感词 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：40：43 PM).html",
+      "title": "【内容】表情、敏感词 | ruoyi-vue-pro 开发指南",
+      "section": "IM即时通讯手册",
+      "sectionPath": "docs/IM即时通讯手册",
+      "sourceUrl": "url-line",
+      "sha256": "0c3bce64ef66cbd32fbc988d347cf0a090b9e83c9dc83c29f4fce7c05cd3d3a0"
+    },
+    "https://doc.iocoder.cn/im/friend/": {
+      "localPath": "docs/IM即时通讯手册/【好友】好友关系、好友申请 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：40：17 PM).html",
+      "title": "【好友】好友关系、好友申请 | ruoyi-vue-pro 开发指南",
+      "section": "IM即时通讯手册",
+      "sectionPath": "docs/IM即时通讯手册",
+      "sourceUrl": "url-line",
+      "sha256": "6bf9bee7656c086f4e3b6209e6a83e9eceecdba15cd5b9cedfad3c75ece234cc"
+    },
+    "https://doc.iocoder.cn/im/group/": {
+      "localPath": "docs/IM即时通讯手册/【群聊】群组、群成员、入群申请 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：40：24 PM).html",
+      "title": "【群聊】群组、群成员、入群申请 | ruoyi-vue-pro 开发指南",
+      "section": "IM即时通讯手册",
+      "sectionPath": "docs/IM即时通讯手册",
+      "sourceUrl": "url-line",
+      "sha256": "3e337b8b8c8afab34ea39e6e165c5343baf6d170794bd1f22e316b1f2d61e2ae"
+    },
+    "https://doc.iocoder.cn/im/message/": {
+      "localPath": "docs/IM即时通讯手册/【消息】私聊、群聊、频道消息 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：40：30 PM).html",
+      "title": "【消息】私聊、群聊、频道消息 | ruoyi-vue-pro 开发指南",
+      "section": "IM即时通讯手册",
+      "sectionPath": "docs/IM即时通讯手册",
+      "sourceUrl": "url-line",
+      "sha256": "76cb5db441316a8d34f1f8fc3f2a42b56166c872cf2c3b58660d3038ea3ddd9b"
+    },
+    "https://doc.iocoder.cn/im/mobile/": {
+      "localPath": "docs/IM即时通讯手册/移动端 IM 即时通讯 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：41：02 PM).html",
+      "title": "移动端 IM 即时通讯 | ruoyi-vue-pro 开发指南",
+      "section": "IM即时通讯手册",
+      "sectionPath": "docs/IM即时通讯手册",
+      "sourceUrl": "url-line",
+      "sha256": "737ab9f38d02268bb14b647a2c7f9808d4fc3e7b6a9a536941220d30c1067ed0"
+    },
+    "https://doc.iocoder.cn/im/rtc/": {
+      "localPath": "docs/IM即时通讯手册/【通话】语音通话、视频通话、共享屏幕 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：40：49 PM).html",
+      "title": "【通话】语音通话、视频通话、共享屏幕 | ruoyi-vue-pro 开发指南",
+      "section": "IM即时通讯手册",
+      "sectionPath": "docs/IM即时通讯手册",
+      "sourceUrl": "url-line",
+      "sha256": "ece8c78eebd8f436e4a6846afefe0f9b2d002565e4885fd1e2f07e6510c7d064"
+    },
+    "https://doc.iocoder.cn/im/websocket/": {
+      "localPath": "docs/IM即时通讯手册/【WebSocket】实时推送与离线消息 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：40：55 PM).html",
+      "title": "【WebSocket】实时推送与离线消息 | ruoyi-vue-pro 开发指南",
+      "section": "IM即时通讯手册",
+      "sectionPath": "docs/IM即时通讯手册",
+      "sourceUrl": "url-line",
+      "sha256": "05778bba2b2f55092d43accca5fe483a794998b5ffeecc5b493f823746b51b2a"
+    },
+    "https://doc.iocoder.cn/interview/": {
+      "localPath": "docs/萌新必读/面试题、简历模版、简历优化 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：26：17 PM).html",
+      "title": "面试题、简历模版、简历优化 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "1b232a02352e2ca62fffd1f538b6899324c0d4fc78c2ec1735f39f7745c6036a"
+    },
+    "https://doc.iocoder.cn/intro/": {
+      "localPath": "docs/萌新必读/简介 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：09：14 PM).html",
+      "title": "简介 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "ba3f420a1faa3d70f3a5262d82d59a32f4d8156620f273352409e5a65d5a625c"
+    },
+    "https://doc.iocoder.cn/iot/alert-config/": {
+      "localPath": "docs/IoT 物联网手册/告警配置 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：21：24 PM).html",
+      "title": "告警配置 | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "c43850f4682e9becd7bf551999fba13afe6ba71e73cb2a2da0dcc2d6c9482c92"
+    },
+    "https://doc.iocoder.cn/iot/build/": {
+      "localPath": "docs/IoT 物联网手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：19：01 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "d4184c7007bf9a9bde29719babbbc7036f3da50554b15a7c0a97e7530dcf39f0"
+    },
+    "https://doc.iocoder.cn/iot/data-rule/": {
+      "localPath": "docs/IoT 物联网手册/数据流转 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：21：14 PM).html",
+      "title": "数据流转 | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "bffc207dbac40e46f819c31c4553d8687c29849ffd6a5fc9b9b6a4808d78afeb"
+    },
+    "https://doc.iocoder.cn/iot/device-register/": {
+      "localPath": "docs/IoT 物联网手册/设备动态注册 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：19：36 PM).html",
+      "title": "设备动态注册 | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "32ea32c39a52b45a7beeef8db6b90287457a10ff468b1d25568f0a8b4baaeb1d"
+    },
+    "https://doc.iocoder.cn/iot/device/": {
+      "localPath": "docs/IoT 物联网手册/设备管理 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：19：16 PM).html",
+      "title": "设备管理 | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "70cb10a63bbad295eb64851c9d47dd2198064febd2b3252ee15d5007b8567086"
+    },
+    "https://doc.iocoder.cn/iot/gateway-sub-device/": {
+      "localPath": "docs/IoT 物联网手册/设备网关与子设备 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：19：30 PM).html",
+      "title": "设备网关与子设备 | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "51298d3d70ed26fb2371d710e04e2f4d7cf45f44f4b266ce50b555d6e088e444"
+    },
+    "https://doc.iocoder.cn/iot/mobile/": {
+      "localPath": "docs/IoT 物联网手册/移动端 IoT 物联网 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：21：37 PM).html",
+      "title": "移动端 IoT 物联网 | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "c027b8880daac17ebc4f503749af738d0f1cfd2879ecef635ba3f2c7273cba4e"
+    },
+    "https://doc.iocoder.cn/iot/ota/": {
+      "localPath": "docs/IoT 物联网手册/OTA 固件升级 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：21：31 PM).html",
+      "title": "OTA 固件升级 | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "b615b4b4d24b36b7b1218c8c481d2a7e18277ce58c6745fe9c367b95bd973988"
+    },
+    "https://doc.iocoder.cn/iot/product/": {
+      "localPath": "docs/IoT 物联网手册/产品管理 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：19：09 PM).html",
+      "title": "产品管理 | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "dc017588268fa040fab4cdf540d4defb11ed149eb84f2a1acabf490df11e811c"
+    },
+    "https://doc.iocoder.cn/iot/protocol-coap/": {
+      "localPath": "docs/IoT 物联网手册/设备接入（CoAP 协议） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：20：39 PM).html",
+      "title": "设备接入（CoAP 协议） | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "0510b686a6caf059a3e68ba1871eb5cf7bb9ed4f94b393d1d2f61524e68ad718"
+    },
+    "https://doc.iocoder.cn/iot/protocol-custom/": {
+      "localPath": "docs/IoT 物联网手册/设备接入（自定义协议） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：21：01 PM).html",
+      "title": "设备接入（自定义协议） | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "7411e8deb57ef6a030509d7ff4fcf2decbae73b5bea46b1274ab020dbce72e01"
+    },
+    "https://doc.iocoder.cn/iot/protocol-emqx/": {
+      "localPath": "docs/IoT 物联网手册/设备接入（EMQX 协议） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：20：03 PM).html",
+      "title": "设备接入（EMQX 协议） | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "e272b7d8770113200de67e44802822a847eede2bc419a6fce5ee979857776b9a"
+    },
+    "https://doc.iocoder.cn/iot/protocol-http/": {
+      "localPath": "docs/IoT 物联网手册/设备接入（HTTP 协议） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：19：50 PM).html",
+      "title": "设备接入（HTTP 协议） | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "687a64c99228b825ac5625ae3daf051658bccb19b2e764eaa039c8ea23a1274b"
+    },
+    "https://doc.iocoder.cn/iot/protocol-modbus-client/": {
+      "localPath": "docs/IoT 物联网手册/设备接入（Modbus Client 模式） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：20：46 PM).html",
+      "title": "设备接入（Modbus Client 模式） | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "0c59de4476babb61372794329b0db2398b5c12fe2254a284b78be17a49656368"
+    },
+    "https://doc.iocoder.cn/iot/protocol-modbus-server/": {
+      "localPath": "docs/IoT 物联网手册/设备接入（Modbus Server 模式） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：20：53 PM).html",
+      "title": "设备接入（Modbus Server 模式） | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "9dd4e91782616a8259169cac316dd35f0398c9b257ddc2772167f5e9e4a5584d"
+    },
+    "https://doc.iocoder.cn/iot/protocol-mqtt/": {
+      "localPath": "docs/IoT 物联网手册/设备接入（MQTT 协议） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：19：56 PM).html",
+      "title": "设备接入（MQTT 协议） | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "724a9a3d02bd0f75c5e04dd9c73038b88cde78a19ab9cbe8c368f75de0d2a420"
+    },
+    "https://doc.iocoder.cn/iot/protocol-overview/": {
+      "localPath": "docs/IoT 物联网手册/设备接入（概述） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：19：43 PM).html",
+      "title": "设备接入（概述） | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "b304c320853d90bddd5a2e35a6da41def3e8ecb8fdbad0aea353436a4003c16f"
+    },
+    "https://doc.iocoder.cn/iot/protocol-tcp/": {
+      "localPath": "docs/IoT 物联网手册/设备接入（TCP 协议） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：20：19 PM).html",
+      "title": "设备接入（TCP 协议） | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "68d6987a1ba38fda98f66073d4794af86196608f5e21850f7f6415c59bd9e7d8"
+    },
+    "https://doc.iocoder.cn/iot/protocol-udp/": {
+      "localPath": "docs/IoT 物联网手册/设备接入（UDP 协议） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：20：25 PM).html",
+      "title": "设备接入（UDP 协议） | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "78debbf9a3354db5f8c232649849ec5cbac45f1c5ab2432440b2682819810731"
+    },
+    "https://doc.iocoder.cn/iot/protocol-websocket/": {
+      "localPath": "docs/IoT 物联网手册/设备接入（WebSocket 协议） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：20：32 PM).html",
+      "title": "设备接入（WebSocket 协议） | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "53253ede424715602bd7535b5a2b7104dc853785ee3ad121766e1a7310879276"
+    },
+    "https://doc.iocoder.cn/iot/scene-rule/": {
+      "localPath": "docs/IoT 物联网手册/场景联动 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：21：08 PM).html",
+      "title": "场景联动 | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "4812f6baff545d314cb5c1621679d27e3b423be2d473118f6f83039ee3b1c1d4"
+    },
+    "https://doc.iocoder.cn/iot/thing-model/": {
+      "localPath": "docs/IoT 物联网手册/物模型配置 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：19：23 PM).html",
+      "title": "物模型配置 | ruoyi-vue-pro 开发指南",
+      "section": "IoT 物联网手册",
+      "sectionPath": "docs/IoT 物联网手册",
+      "sourceUrl": "url-line",
+      "sha256": "c8c09c299819a40c2a3dd0cd17898938d97ecc68088e9b6021aed0e49511df79"
+    },
+    "https://doc.iocoder.cn/job/": {
+      "localPath": "docs/中间件手册/定时任务 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：30：57 PM).html",
+      "title": "定时任务 | ruoyi-vue-pro 开发指南",
+      "section": "中间件手册",
+      "sectionPath": "docs/中间件手册",
+      "sourceUrl": "url-line",
+      "sha256": "ac84281a4b0decce9e1d5da031feddf869ac155ff1dbda9cc3ef18b577a6d846"
+    },
+    "https://doc.iocoder.cn/local-cache/": {
+      "localPath": "docs/后端手册/本地缓存 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：24：25 PM).html",
+      "title": "本地缓存 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "35e01841dd7d9a7823fe3d6cf83bc0b74c2d0bc04409c2bdbb6a0d8e65f323fb"
+    },
+    "https://doc.iocoder.cn/mail/": {
+      "localPath": "docs/系统手册/邮件配置 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：44：07 PM).html",
+      "title": "邮件配置 | ruoyi-vue-pro 开发指南",
+      "section": "系统手册",
+      "sectionPath": "docs/系统手册",
+      "sourceUrl": "url-line",
+      "sha256": "c3e117989a3246cbf3cd4487bcc48beea1f1f4fa310a0d57db927d7ae15808aa"
+    },
+    "https://doc.iocoder.cn/mall-preview/": {
+      "localPath": "docs/商城手册/商城演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：49：10 PM).html",
+      "title": "商城演示 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "60ac317e6f31b1a1d0588d1453262e571bea231ad1011ac7abb0753361505ee8"
+    },
+    "https://doc.iocoder.cn/mall/admin-mobile/": {
+      "localPath": "docs/商城手册/移动端商城管理 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：51：55 PM).html",
+      "title": "移动端商城管理 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "c0f565a1d36fc02da1dcca2d4b47c4f4ee540f9bc06224c5990fb03c4f07320d"
+    },
+    "https://doc.iocoder.cn/mall/build/": {
+      "localPath": "docs/商城手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：49：18 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "653ed24d6c2b4a4d110e3c9a6c933522e044be895e29d375cd8383e7241d7c92"
+    },
+    "https://doc.iocoder.cn/mall/diy/": {
+      "localPath": "docs/商城手册/商城装修 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：49：25 PM).html",
+      "title": "商城装修 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "a6a8ea9621265e9c9b54e2e53476abc1cef2a7fcc4cd7d08a49da85045b41cb3"
+    },
+    "https://doc.iocoder.cn/mall/kefu/": {
+      "localPath": "docs/商城手册/在线客服 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：49：33 PM).html",
+      "title": "在线客服 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "207ed805351fe3b9d547e3df88dec76aee8ae4382b24277fb2b9bd67963fd752"
+    },
+    "https://doc.iocoder.cn/mall/point-activity/": {
+      "localPath": "docs/商城手册/【营销】积分商城 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：51：00 PM).html",
+      "title": "【营销】积分商城 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "e844323cf62cb52f006d15b8f54fa64acd0700087ae851df6abadd60c3ef018d"
+    },
+    "https://doc.iocoder.cn/mall/product-category/": {
+      "localPath": "docs/商城手册/【商品】商品分类 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：49：41 PM).html",
+      "title": "【商品】商品分类 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "73df6a5da73949ca95f1c549e792f4f2e85060d4ad4c59471609665b111e73f8"
+    },
+    "https://doc.iocoder.cn/mall/product-comment/": {
+      "localPath": "docs/商城手册/【商品】商品评价 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：50：03 PM).html",
+      "title": "【商品】商品评价 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "8dd53e81b3753dc62543f98c35e712a37228e1a25fcfae539dd1cfc54309ebf3"
+    },
+    "https://doc.iocoder.cn/mall/product-property/": {
+      "localPath": "docs/商城手册/【商品】商品属性 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：49：49 PM).html",
+      "title": "【商品】商品属性 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "067400296be4970590b1ed23368c1ed3c1e6bf9fe2d9931520af405093d304a3"
+    },
+    "https://doc.iocoder.cn/mall/product-spu-sku/": {
+      "localPath": "docs/商城手册/【商品】商品 SPU 与 SKU ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：49：56 PM).html",
+      "title": "【商品】商品 SPU 与 SKU | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "cff566473b6c6eae39e778ba28dd0b51eae4d4e5775f29b646f310ae4eb17277"
+    },
+    "https://doc.iocoder.cn/mall/promotion-bargain/": {
+      "localPath": "docs/商城手册/【营销】砍价活动 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：51：21 PM).html",
+      "title": "【营销】砍价活动 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "9fde71d8c08f903b866bbac4b544ffb2732cc110bd15dde7411150129f69aa35"
+    },
+    "https://doc.iocoder.cn/mall/promotion-combination/": {
+      "localPath": "docs/商城手册/【营销】拼团活动 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：51：07 PM).html",
+      "title": "【营销】拼团活动 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "cfc8ea111723b81c5b1ea9813e5b963d63767f46f1d75d0db0736c15c0e385f0"
+    },
+    "https://doc.iocoder.cn/mall/promotion-content/": {
+      "localPath": "docs/商城手册/【营销】内容管理 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：51：41 PM).html",
+      "title": "【营销】内容管理 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "6914706c5411adffc1ebb9147f1a0df19f8905bbfc0159199c7272977a5da26d"
+    },
+    "https://doc.iocoder.cn/mall/promotion-coupon/": {
+      "localPath": "docs/商城手册/【营销】优惠劵 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：50：53 PM).html",
+      "title": "【营销】优惠劵 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "83bfdeca923dd4734fca8fc68c72edd42659a1a4cb9a4123df51cbbfe1893628"
+    },
+    "https://doc.iocoder.cn/mall/promotion-discount/": {
+      "localPath": "docs/商城手册/【营销】限时折扣 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：51：35 PM).html",
+      "title": "【营销】限时折扣 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "8b3c6debc6c958777c25b1049a69fe7adeb21527be04141356b11c2388468802"
+    },
+    "https://doc.iocoder.cn/mall/promotion-record/": {
+      "localPath": "docs/商城手册/【营销】满减送活动 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：51：27 PM).html",
+      "title": "【营销】满减送活动 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "d6076e6b642b1feca07166605258ca98bbff61baa9c7a5729479f37665b06f83"
+    },
+    "https://doc.iocoder.cn/mall/promotion-seckill/": {
+      "localPath": "docs/商城手册/【营销】秒杀活动 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：51：14 PM).html",
+      "title": "【营销】秒杀活动 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "099d4fc6d606977ebeb8d1768da0519a39e63b7f782b2daf85054e87c8a3bdb7"
+    },
+    "https://doc.iocoder.cn/mall/statistics/": {
+      "localPath": "docs/商城手册/【统计】会员、商品、交易统计 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：51：48 PM).html",
+      "title": "【统计】会员、商品、交易统计 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "1cee41a4dbd787bd0108e423ffd3e42a7d71fcc228be5321c58bbab54a0e1e29"
+    },
+    "https://doc.iocoder.cn/mall/trade-aftersale/": {
+      "localPath": "docs/商城手册/【交易】售后退款 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：50：25 PM).html",
+      "title": "【交易】售后退款 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "280a6eafd6c3bd51d39384b23bfaa449884e91a64282114b892ad5bfa7905f28"
+    },
+    "https://doc.iocoder.cn/mall/trade-brokerage/": {
+      "localPath": "docs/商城手册/【交易】分销返佣 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：50：46 PM).html",
+      "title": "【交易】分销返佣 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "9fcc5f74d651cc6d05fa4481fbeac9d35a88cc404d9a9455a7fdc605b3cfecfe"
+    },
+    "https://doc.iocoder.cn/mall/trade-cart/": {
+      "localPath": "docs/商城手册/【交易】购物车 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：50：10 PM).html",
+      "title": "【交易】购物车 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "4300ac99f2ae1e2b9b6d29ecbc59d2b715159c1c4a0639ba580ba8839329bbe2"
+    },
+    "https://doc.iocoder.cn/mall/trade-delivery-express/": {
+      "localPath": "docs/商城手册/【交易】快递发货 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：50：32 PM).html",
+      "title": "【交易】快递发货 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "4071e908bcf3ab4f3dded7e45d84c6742f71e3c57da16a5b07927b5ba64898fd"
+    },
+    "https://doc.iocoder.cn/mall/trade-delivery-pickup/": {
+      "localPath": "docs/商城手册/【交易】门店自提 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：50：39 PM).html",
+      "title": "【交易】门店自提 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "ad7398b35fab0238e4382f2d95646fb0c8a977fe46031d65e0a36058557bc163"
+    },
+    "https://doc.iocoder.cn/mall/trade-order/": {
+      "localPath": "docs/商城手册/【交易】交易订单 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：50：18 PM).html",
+      "title": "【交易】交易订单 | ruoyi-vue-pro 开发指南",
+      "section": "商城手册",
+      "sectionPath": "docs/商城手册",
+      "sourceUrl": "url-line",
+      "sha256": "660227a2767f2e2fa398df74c1e4a527c972acd35b8738f7fa1b9f18cd5deb2e"
+    },
+    "https://doc.iocoder.cn/member/build/": {
+      "localPath": "docs/会员手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：44：59 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "会员手册",
+      "sectionPath": "docs/会员手册",
+      "sourceUrl": "url-line",
+      "sha256": "79f9f44997db3a38cdebed4afe51e9f5c4e7b9eb4d47e07aee213360ba6ed254"
+    },
+    "https://doc.iocoder.cn/member/level/": {
+      "localPath": "docs/会员手册/会员等级、积分、签到 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：45：58 PM).html",
+      "title": "会员等级、积分、签到 | ruoyi-vue-pro 开发指南",
+      "section": "会员手册",
+      "sectionPath": "docs/会员手册",
+      "sourceUrl": "url-line",
+      "sha256": "bf44922432f811ce950cae9076745b3830f39db30866605ab5c1ff85fdecc296"
+    },
+    "https://doc.iocoder.cn/member/mobile/": {
+      "localPath": "docs/会员手册/移动端会员管理 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：46：05 PM).html",
+      "title": "移动端会员管理 | ruoyi-vue-pro 开发指南",
+      "section": "会员手册",
+      "sectionPath": "docs/会员手册",
+      "sourceUrl": "url-line",
+      "sha256": "4b6b84207c7f5e1d40923c4a25e442d0381c4ddc39effbc5e9211cce308d29d2"
+    },
+    "https://doc.iocoder.cn/member/user/": {
+      "localPath": "docs/会员手册/会员用户、标签、分组 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：45：51 PM).html",
+      "title": "会员用户、标签、分组 | ruoyi-vue-pro 开发指南",
+      "section": "会员手册",
+      "sectionPath": "docs/会员手册",
+      "sourceUrl": "url-line",
+      "sha256": "f036ace1581a24e79f7b251dce499474b5f32dc9b7e8c6490911cf56ba0def7d"
+    },
+    "https://doc.iocoder.cn/member/weixin-lite-login/": {
+      "localPath": "docs/会员手册/微信小程序登录 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：45：15 PM).html",
+      "title": "微信小程序登录 | ruoyi-vue-pro 开发指南",
+      "section": "会员手册",
+      "sectionPath": "docs/会员手册",
+      "sourceUrl": "url-line",
+      "sha256": "24f4276712f5fdb6f20b5557f5b03517a0f218600f3e4ec7fa6dffb4c14ffbb3"
+    },
+    "https://doc.iocoder.cn/member/weixin-lite-qrcode/": {
+      "localPath": "docs/会员手册/微信小程序码 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：45：29 PM).html",
+      "title": "微信小程序码 | ruoyi-vue-pro 开发指南",
+      "section": "会员手册",
+      "sectionPath": "docs/会员手册",
+      "sourceUrl": "url-line",
+      "sha256": "d2326f6bc44beaa722a41316c6ac40df8dfd5b67c0631709b15a19d93af27e81"
+    },
+    "https://doc.iocoder.cn/member/weixin-lite-subscribe-message/": {
+      "localPath": "docs/会员手册/微信小程序订阅消息 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：45：22 PM).html",
+      "title": "微信小程序订阅消息 | ruoyi-vue-pro 开发指南",
+      "section": "会员手册",
+      "sectionPath": "docs/会员手册",
+      "sourceUrl": "url-line",
+      "sha256": "5d82a620786b9793fee76c53d53865eefb0a1a6b76d5a4ad490c15b72112b3ea"
+    },
+    "https://doc.iocoder.cn/member/weixin-mp-login/": {
+      "localPath": "docs/会员手册/微信公众号登录 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：45：08 PM).html",
+      "title": "微信公众号登录 | ruoyi-vue-pro 开发指南",
+      "section": "会员手册",
+      "sectionPath": "docs/会员手册",
+      "sourceUrl": "url-line",
+      "sha256": "1518f0f94f569c99512e7ba4b97e5c316aa9c7b9fcff942a09e3dd11fdd03fef"
+    },
+    "https://doc.iocoder.cn/mes-preview/": {
+      "localPath": "docs/MES 手册/MES 演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：25：07 PM).html",
+      "title": "MES 演示 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "a1616bf9c3d8f049cbad7d96f5e90e069cefcc3ab0b9b83419522195c97258ba"
+    },
+    "https://doc.iocoder.cn/mes/build/": {
+      "localPath": "docs/MES 手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：25：15 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "8c8e50c5730d6062d1472be802b058bd20c250a160c5629d76e36d1347756f91"
+    },
+    "https://doc.iocoder.cn/mes/cal/calendar/": {
+      "localPath": "docs/MES 手册/【排班】排班计划、排班日历 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：30：07 PM).html",
+      "title": "【排班】排班计划、排班日历 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "a2febfd5377693be59e7814cc067b31fc9b963ae77f1f3674d03697cce36fad9"
+    },
+    "https://doc.iocoder.cn/mes/cal/team/": {
+      "localPath": "docs/MES 手册/【排班】班组设置、节假日设置 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：30：00 PM).html",
+      "title": "【排班】班组设置、节假日设置 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "0c31c028124f57ced5decaf1601f22e61ae785d251f2f7c9ffa92ecb8b8debeb"
+    },
+    "https://doc.iocoder.cn/mes/dv/check-plan/": {
+      "localPath": "docs/MES 手册/【设备】点检保养项目、点检保养方案 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：29：41 PM).html",
+      "title": "【设备】点检保养项目、点检保养方案 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "b5bfd645be3b1281e843858ae1a582bde22cb6b099e31d576b0f81ce59a852e6"
+    },
+    "https://doc.iocoder.cn/mes/dv/check-record/": {
+      "localPath": "docs/MES 手册/【设备】点检记录、保养记录、维修单 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：29：47 PM).html",
+      "title": "【设备】点检记录、保养记录、维修单 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "0e3aea974a0016d119bb99358193041caa47f144d8ce492583aa2de6ee2a199d"
+    },
+    "https://doc.iocoder.cn/mes/dv/device/": {
+      "localPath": "docs/MES 手册/【设备】设备类型、设备台账 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：29：35 PM).html",
+      "title": "【设备】设备类型、设备台账 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "df9055aa3a69c05fa0a378d5c635e9b6c6cc6e0a2c61f9e9ac20ee87d593c118"
+    },
+    "https://doc.iocoder.cn/mes/md/autocode/": {
+      "localPath": "docs/MES 手册/【基础】编码规则 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：25：57 PM).html",
+      "title": "【基础】编码规则 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "bc7ea08f24ad2a2d3103145895f63aa5fdb989c97fdac45c35545fedb408805d"
+    },
+    "https://doc.iocoder.cn/mes/md/client-vendor/": {
+      "localPath": "docs/MES 手册/【基础】客户管理、供应商管理 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：25：43 PM).html",
+      "title": "【基础】客户管理、供应商管理 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "aa106151e47cc80736429cd708e323e909aa97fb24b7a33c8f3f8c8bf69e2753"
+    },
+    "https://doc.iocoder.cn/mes/md/product/": {
+      "localPath": "docs/MES 手册/【基础】物料产品、分类、计量单位 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：25：24 PM).html",
+      "title": "【基础】物料产品、分类、计量单位 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "b3c01c70760cbeea7344afa56ede4cbd1d78071aebb4cd5c261d0d2f7092986a"
+    },
+    "https://doc.iocoder.cn/mes/md/workshop/": {
+      "localPath": "docs/MES 手册/【基础】车间设置、工作站设置 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：25：50 PM).html",
+      "title": "【基础】车间设置、工作站设置 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "d7813dbb619c82568c70527156fa13d8b54ad0540da38600896c07788150e07f"
+    },
+    "https://doc.iocoder.cn/mes/mobile/": {
+      "localPath": "docs/MES 手册/移动端 MES ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：30：14 PM).html",
+      "title": "移动端 MES | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "3673e918ad77a6c5f65b6cfc89f7cef36b873a3864cb183248d61e26c5438151"
+    },
+    "https://doc.iocoder.cn/mes/pro/andon/": {
+      "localPath": "docs/MES 手册/【生产】安灯配置、安灯呼叫 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：26：32 PM).html",
+      "title": "【生产】安灯配置、安灯呼叫 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "21c9a001f6ae3f022b4f7ef28ee0df783ba47214b8ae68a9a3773930e6368568"
+    },
+    "https://doc.iocoder.cn/mes/pro/feedback/": {
+      "localPath": "docs/MES 手册/【生产】生产报工 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：26：25 PM).html",
+      "title": "【生产】生产报工 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "85c46bb97a8e30ceccf62634c445f2affeed96ed786cfab36e52110f97cc0352"
+    },
+    "https://doc.iocoder.cn/mes/pro/process-route/": {
+      "localPath": "docs/MES 手册/【生产】工序设置、工艺流程 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：26：03 PM).html",
+      "title": "【生产】工序设置、工艺流程 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "82bedf817c2c6ecb2961bbeed90e09cea606945065ddc4201297ca055d1a69d9"
+    },
+    "https://doc.iocoder.cn/mes/pro/schedule-card/": {
+      "localPath": "docs/MES 手册/【生产】生产排产、工序流转卡 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：26：17 PM).html",
+      "title": "【生产】生产排产、工序流转卡 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "56e218cc29b45c9b3cc1c23a39f34f7f00bed59a140b9ada8619477e2549a8c9"
+    },
+    "https://doc.iocoder.cn/mes/pro/work-order/": {
+      "localPath": "docs/MES 手册/【生产】生产工单 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：26：10 PM).html",
+      "title": "【生产】生产工单 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "b1fdd2d0d6f8981bd1a65592022c18583d0ffee080ae6496b237c76cac28f5d1"
+    },
+    "https://doc.iocoder.cn/mes/pro/work-record/": {
+      "localPath": "docs/MES 手册/【生产】工作记录 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：26：39 PM).html",
+      "title": "【生产】工作记录 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "b2bbc7f2aaaa9764ed0dc774827fd00ff050fb10664f056ef886af5d142b4385"
+    },
+    "https://doc.iocoder.cn/mes/qc/base/": {
+      "localPath": "docs/MES 手册/【质量】检测项设置、常见缺陷 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：27：58 PM).html",
+      "title": "【质量】检测项设置、常见缺陷 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "d1e0b675b5fc1d64c54dfdfd2a203ed55e952218d991bc396981b546e62e7220"
+    },
+    "https://doc.iocoder.cn/mes/qc/ipqc/": {
+      "localPath": "docs/MES 手册/【质量】过程检验（IPQC） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：28：19 PM).html",
+      "title": "【质量】过程检验（IPQC） | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "3ac6795c30b57d89d3df9783b5e3a0547f37dfeab8907009d849360a395c9008"
+    },
+    "https://doc.iocoder.cn/mes/qc/iqc/": {
+      "localPath": "docs/MES 手册/【质量】来料检验（IQC） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：28：12 PM).html",
+      "title": "【质量】来料检验（IQC） | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "6a2802f8556e2d0b987fe00396c9155cde7935b69acdd559cba13eb855eee35a"
+    },
+    "https://doc.iocoder.cn/mes/qc/oqc/": {
+      "localPath": "docs/MES 手册/【质量】出货检验（OQC） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：28：26 PM).html",
+      "title": "【质量】出货检验（OQC） | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "a18d9a4a4be0d9cf2d15bf42b9982057855ee59cff0f89aef0826cb3b0144d89"
+    },
+    "https://doc.iocoder.cn/mes/qc/pending-inspect/": {
+      "localPath": "docs/MES 手册/【质量】待检任务、检验结果、缺陷记录 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：28：41 PM).html",
+      "title": "【质量】待检任务、检验结果、缺陷记录 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "f3aed55a80a43f29446219762a92769fc4ef72140894e5efb8e4b33011bac291"
+    },
+    "https://doc.iocoder.cn/mes/qc/rqc/": {
+      "localPath": "docs/MES 手册/【质量】退货检验（RQC） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：28：34 PM).html",
+      "title": "【质量】退货检验（RQC） | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "6ffe2d725c105293a858e6b0ebbe67bae7683e89dbdd7414c143871088581949"
+    },
+    "https://doc.iocoder.cn/mes/qc/template/": {
+      "localPath": "docs/MES 手册/【质量】质检方案 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：28：05 PM).html",
+      "title": "【质量】质检方案 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "b4397d6827f92cc647506ed5d72c6fa1160ad2029ff7b181322ed512d242aaa6"
+    },
+    "https://doc.iocoder.cn/mes/tm/tool/": {
+      "localPath": "docs/MES 手册/【工具】工具类型、工装夹具台账 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：29：54 PM).html",
+      "title": "【工具】工具类型、工装夹具台账 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "6deecf0e0d60f3b5e00c7aa7a69ff74f61e672ab3e9a4fe55b25ab1a0fcd4f21"
+    },
+    "https://doc.iocoder.cn/mes/wm/issue-return/": {
+      "localPath": "docs/MES 手册/【仓库】生产领料、生产退料、物料消耗 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：27：06 PM).html",
+      "title": "【仓库】生产领料、生产退料、物料消耗 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "62f68acba9451b9ddc5e0e81cc993a2be9e49cec19b90e900c7543f41ab88a68"
+    },
+    "https://doc.iocoder.cn/mes/wm/misc/": {
+      "localPath": "docs/MES 手册/【仓库】其他入库、其他出库 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：27：37 PM).html",
+      "title": "【仓库】其他入库、其他出库 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "8d092a934f1be08e098be3d8304d4e35c176dec7c035bfe8708ae748f2def57c"
+    },
+    "https://doc.iocoder.cn/mes/wm/outsource/": {
+      "localPath": "docs/MES 手册/【仓库】外协发料、外协入库 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：27：29 PM).html",
+      "title": "【仓库】外协发料、外协入库 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "faadbde0c9ff1fca3db469020f4b908358019775bb4c675f4e4eea1ef3246fc4"
+    },
+    "https://doc.iocoder.cn/mes/wm/product-in/": {
+      "localPath": "docs/MES 手册/【仓库】产品产出、产品入库 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：27：13 PM).html",
+      "title": "【仓库】产品产出、产品入库 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "2111973e92210452deda07e4ddd339eea2ac61b942d8e9e4df8cfdb45a429772"
+    },
+    "https://doc.iocoder.cn/mes/wm/purchase-in/": {
+      "localPath": "docs/MES 手册/【仓库】到货通知、采购入库、采购退货 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：26：59 PM).html",
+      "title": "【仓库】到货通知、采购入库、采购退货 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "e822b33246e74cc1c7c85d1afb625aa523e92cbbc261a19cedd99f59d92db73a"
+    },
+    "https://doc.iocoder.cn/mes/wm/sales-out/": {
+      "localPath": "docs/MES 手册/【仓库】发货通知、销售出库、销售退货 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：27：21 PM).html",
+      "title": "【仓库】发货通知、销售出库、销售退货 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "807aaf22bf6edbfd8fed50bbcee5447560c5713fbbcac311b031629b95240ed7"
+    },
+    "https://doc.iocoder.cn/mes/wm/stock/": {
+      "localPath": "docs/MES 手册/【仓库】批次管理、库存现有量、库存事务 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：26：52 PM).html",
+      "title": "【仓库】批次管理、库存现有量、库存事务 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "bf6d62165923dc7dddfb5cf01c025aed21d0ebbe6125f05ac406655098a05dc3"
+    },
+    "https://doc.iocoder.cn/mes/wm/stocktaking/": {
+      "localPath": "docs/MES 手册/【仓库】库存盘点 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：27：51 PM).html",
+      "title": "【仓库】库存盘点 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "1084826a2ce6ee58486380995db94b216b568cee7c20d5fa04d6bd770f543855"
+    },
+    "https://doc.iocoder.cn/mes/wm/transfer/": {
+      "localPath": "docs/MES 手册/【仓库】调拨单、装箱管理 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：27：44 PM).html",
+      "title": "【仓库】调拨单、装箱管理 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "1d0cd37066f65ba35e5a73e9f72196a137be4e9354f34a9e5e41fb05d47bdc3d"
+    },
+    "https://doc.iocoder.cn/mes/wm/warehouse-setup/": {
+      "localPath": "docs/MES 手册/【仓库】仓库与库区库位、条码赋码、SN码 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：26：45 PM).html",
+      "title": "【仓库】仓库与库区库位、条码赋码、SN码 | ruoyi-vue-pro 开发指南",
+      "section": "MES 手册",
+      "sectionPath": "docs/MES 手册",
+      "sourceUrl": "url-line",
+      "sha256": "85cf75fc6b55b2743642929e9f2238cd957cebf76ac0f8b56aeae6a516ca07e2"
+    },
+    "https://doc.iocoder.cn/message-queue/event/": {
+      "localPath": "docs/中间件手册/消息队列（内存） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：31：06 PM).html",
+      "title": "消息队列（内存） | ruoyi-vue-pro 开发指南",
+      "section": "中间件手册",
+      "sectionPath": "docs/中间件手册",
+      "sourceUrl": "url-line",
+      "sha256": "1550b8a358abc1fc0e29986fd5c41c9cf095458c2be40a214c4f9d7b1c759082"
+    },
+    "https://doc.iocoder.cn/message-queue/kafka/": {
+      "localPath": "docs/中间件手册/消息队列（Kafka） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：31：38 PM).html",
+      "title": "消息队列（Kafka） | ruoyi-vue-pro 开发指南",
+      "section": "中间件手册",
+      "sectionPath": "docs/中间件手册",
+      "sourceUrl": "url-line",
+      "sha256": "ba07e67e031af407c5c2728c89bfa160bcfff95fc2d451dcc37488c3ea408a7a"
+    },
+    "https://doc.iocoder.cn/message-queue/rabbitmq/": {
+      "localPath": "docs/中间件手册/消息队列（RabbitMQ） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：31：32 PM).html",
+      "title": "消息队列（RabbitMQ） | ruoyi-vue-pro 开发指南",
+      "section": "中间件手册",
+      "sectionPath": "docs/中间件手册",
+      "sourceUrl": "url-line",
+      "sha256": "adb326cbb29f8838f80a0c09dc799c2347170338f7e922fedb6c51953213df59"
+    },
+    "https://doc.iocoder.cn/message-queue/redis/": {
+      "localPath": "docs/中间件手册/消息队列（Redis） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：31：16 PM).html",
+      "title": "消息队列（Redis） | ruoyi-vue-pro 开发指南",
+      "section": "中间件手册",
+      "sectionPath": "docs/中间件手册",
+      "sourceUrl": "url-line",
+      "sha256": "cf76da3011be4534a60ac3fac693a6187b179a65cc2db02d98c68722e58fe1e1"
+    },
+    "https://doc.iocoder.cn/message-queue/rocketmq/": {
+      "localPath": "docs/中间件手册/消息队列（RocketMQ） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：31：24 PM).html",
+      "title": "消息队列（RocketMQ） | ruoyi-vue-pro 开发指南",
+      "section": "中间件手册",
+      "sectionPath": "docs/中间件手册",
+      "sourceUrl": "url-line",
+      "sha256": "e745d14f4ce10617f9ef4b384fc6506ae2d64e4d8b939f7bbba02fcad8b1ef58"
+    },
+    "https://doc.iocoder.cn/migrate-module/": {
+      "localPath": "docs/萌新必读/迁移模块（适合新项目） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：25：18 PM).html",
+      "title": "迁移模块（适合新项目） | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "53014b48e816d963b8f079de16f6b0275b4a045acb614d7e7fba5a1cfcc2bed6"
+    },
+    "https://doc.iocoder.cn/module-new/": {
+      "localPath": "docs/后端手册/新建模块 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：17：00 PM).html",
+      "title": "新建模块 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "0f47ef75d8fcd48b7cdd021a3295e118dbc61823ff3a2c912af5008ca79655f2"
+    },
+    "https://doc.iocoder.cn/mp/account/": {
+      "localPath": "docs/公众号手册/公众号接入 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：41：58 PM).html",
+      "title": "公众号接入 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "eeab1c45ed4a4d9774614720f3d7c8b9ba5a6402169d854e6d6b30442b7144d2"
+    },
+    "https://doc.iocoder.cn/mp/article/": {
+      "localPath": "docs/公众号手册/公众号图文 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：42：56 PM).html",
+      "title": "公众号图文 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "711bb80afb1ae7682fd27b4c6d1ed7ffdb633d4834af0ceeeb7d3d0b5facd1dc"
+    },
+    "https://doc.iocoder.cn/mp/auto-reply/": {
+      "localPath": "docs/公众号手册/自动回复 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：42：34 PM).html",
+      "title": "自动回复 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "60a7f53a04773105b5823b47ce485d134773bb9461b72c194624385609fd3d3c"
+    },
+    "https://doc.iocoder.cn/mp/build/": {
+      "localPath": "docs/公众号手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：41：50 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "e8ec4a2ecdac6842e71438a8944bda119d90e0ac93b1fb5a7eb89fca7a47e7bf"
+    },
+    "https://doc.iocoder.cn/mp/material/": {
+      "localPath": "docs/公众号手册/公众号素材 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：42：50 PM).html",
+      "title": "公众号素材 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "31cb8fed13604e785c2fff9bce9fc6d7a1eb3b939e3682507c7b8b8d37df1070"
+    },
+    "https://doc.iocoder.cn/mp/menu/": {
+      "localPath": "docs/公众号手册/公众号菜单 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：42：43 PM).html",
+      "title": "公众号菜单 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "4d20423c0c3574a9f97ceb2951adcfac2583e2709bbefcbdfe3c0c4035c34545"
+    },
+    "https://doc.iocoder.cn/mp/message-template/": {
+      "localPath": "docs/公众号手册/模版消息 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：42：24 PM).html",
+      "title": "模版消息 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "b0d0c7ae8f8fae5bc1d14c3043c2508d994d8069bd74048fa47cfea59bd56f5c"
+    },
+    "https://doc.iocoder.cn/mp/message/": {
+      "localPath": "docs/公众号手册/公众号消息 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：42：18 PM).html",
+      "title": "公众号消息 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "2fd1ab8c828386f69d6c3b76a26fb64478bf3f64963ef59db0dc82b3e2850e08"
+    },
+    "https://doc.iocoder.cn/mp/mobile/": {
+      "localPath": "docs/公众号手册/移动端公众号管理 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：43：09 PM).html",
+      "title": "移动端公众号管理 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "32f51036a7604e215b7be675256c9ad19c50381870ccb4ad6d4e85844c18243b"
+    },
+    "https://doc.iocoder.cn/mp/statistics/": {
+      "localPath": "docs/公众号手册/公众号统计 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：43：00 PM).html",
+      "title": "公众号统计 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "efa7ae7e148c7c75b40e4eba610ec47843a33cb30402e53e0972d0b7ad2a469d"
+    },
+    "https://doc.iocoder.cn/mp/tag/": {
+      "localPath": "docs/公众号手册/公众号标签 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：42：11 PM).html",
+      "title": "公众号标签 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "c03ced8c8442c6adb8fe1fb98506c911fb1ff4bfa4c7ec9f8fcdee8e30c4d22a"
+    },
+    "https://doc.iocoder.cn/mp/user/": {
+      "localPath": "docs/公众号手册/公众号粉丝 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：42：05 PM).html",
+      "title": "公众号粉丝 | ruoyi-vue-pro 开发指南",
+      "section": "公众号手册",
+      "sectionPath": "docs/公众号手册",
+      "sourceUrl": "url-line",
+      "sha256": "e7e4212208eafedb680504e9e03f089b36b8b113b0327e76e46840741b32c31f"
+    },
+    "https://doc.iocoder.cn/mybatis-pro/": {
+      "localPath": "docs/后端手册/MyBatis 联表&分页查询 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：22：20 PM).html",
+      "title": "MyBatis 联表&分页查询 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "450be40e2f1fc17bd8e7b63c06dd33921ebcc97582f608a2b8f6291e96b0a61c"
+    },
+    "https://doc.iocoder.cn/mybatis/": {
+      "localPath": "docs/后端手册/MyBatis 数据库 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：22：14 PM).html",
+      "title": "MyBatis 数据库 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "3148a85bfa0e71fcfebd4f4376ed7bb93d9f87fca443a98d3bed6bbca1146402"
+    },
+    "https://doc.iocoder.cn/natapp/": {
+      "localPath": "docs/萌新必读/内网穿透 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：26：09 PM).html",
+      "title": "内网穿透 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "e687dd1ed57853a304d26f42d2f5e0b3f00e77f79a8b5f680fe7c17df0f33579"
+    },
+    "https://doc.iocoder.cn/new-feature/": {
+      "localPath": "docs/后端手册/代码生成【单表】（新增功能） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：17：15 PM).html",
+      "title": "代码生成【单表】（新增功能） | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "2157a421935e905fd1689ebabc98ad49579cdd0851e0ba1978909f6dd134db40"
+    },
+    "https://doc.iocoder.cn/new-feature/admin-uniapp/": {
+      "localPath": "docs/后端手册/代码生成（移动端） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：17：40 PM).html",
+      "title": "代码生成（移动端） | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "4b9cb910efb8fd9739362c980a0e5e56c8f82f0d875ae132712e8194b0dfe1f2"
+    },
+    "https://doc.iocoder.cn/new-feature/master-sub/": {
+      "localPath": "docs/后端手册/代码生成【主子表】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：17：22 PM).html",
+      "title": "代码生成【主子表】 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "98f4c098058e81e379d79fe32b84ff5f681512bfcf39b080a64c6338aa01a4ac"
+    },
+    "https://doc.iocoder.cn/new-feature/tree/": {
+      "localPath": "docs/后端手册/代码生成（树表） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：17：31 PM).html",
+      "title": "代码生成（树表） | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "06f66488132c739428f31c1816e4ac680b987e317e0e94917650a0322f5115da"
+    },
+    "https://doc.iocoder.cn/notify/": {
+      "localPath": "docs/系统手册/站内信配置 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：44：14 PM).html",
+      "title": "站内信配置 | ruoyi-vue-pro 开发指南",
+      "section": "系统手册",
+      "sectionPath": "docs/系统手册",
+      "sourceUrl": "url-line",
+      "sha256": "5cda516edece9b9dc220d36c58d3f9e7ae134fe1bf87b3af58901313a657f538"
+    },
+    "https://doc.iocoder.cn/oauth2/": {
+      "localPath": "docs/后端手册/OAuth 2.0（SSO 单点登录) ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：20：53 PM).html",
+      "title": "OAuth 2.0（SSO 单点登录) | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "ab17fa7880c0a6561ea5484612e930e4507654aa2a15cc3bc5220ad8e94f0e66"
+    },
+    "https://doc.iocoder.cn/page-feature/": {
+      "localPath": "docs/后端手册/分页实现 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：21：37 PM).html",
+      "title": "分页实现 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "2efa27ef75a0227b63490ffae794d8d83f9659197e99521cee16d1bd4360de56"
+    },
+    "https://doc.iocoder.cn/pay/alipay-pay-demo/": {
+      "localPath": "docs/支付手册/支付宝支付接入 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：42：15 PM).html",
+      "title": "支付宝支付接入 | ruoyi-vue-pro 开发指南",
+      "section": "支付手册",
+      "sectionPath": "docs/支付手册",
+      "sourceUrl": "url-line",
+      "sha256": "e0e1973a0ffb29f8e6af56ac070b03271e6922b8a76800cc2b15b9ba2b3c07f3"
+    },
+    "https://doc.iocoder.cn/pay/alipay-transfer-demo/": {
+      "localPath": "docs/支付手册/支付宝转账接入 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：42：45 PM).html",
+      "title": "支付宝转账接入 | ruoyi-vue-pro 开发指南",
+      "section": "支付手册",
+      "sectionPath": "docs/支付手册",
+      "sourceUrl": "url-line",
+      "sha256": "9e7c54912b619523f7e553773ba7d5ce6ab46c15ffd29a7dffa44f8e3fabe6d5"
+    },
+    "https://doc.iocoder.cn/pay/build/": {
+      "localPath": "docs/支付手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：42：06 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "支付手册",
+      "sectionPath": "docs/支付手册",
+      "sourceUrl": "url-line",
+      "sha256": "c8d0254cadca7a12f662bc49d33855d752b73f95154ddafb00dbb95b4f2fdf78"
+    },
+    "https://doc.iocoder.cn/pay/mobile/": {
+      "localPath": "docs/支付手册/移动端支付管理 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：43：16 PM).html",
+      "title": "移动端支付管理 | ruoyi-vue-pro 开发指南",
+      "section": "支付手册",
+      "sectionPath": "docs/支付手册",
+      "sourceUrl": "url-line",
+      "sha256": "ba084ceab950862e95853696a0ccf07b094a46a2f2f255890d9dfd404270860f"
+    },
+    "https://doc.iocoder.cn/pay/mock/": {
+      "localPath": "docs/支付手册/模拟支付、退款 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：43：09 PM).html",
+      "title": "模拟支付、退款 | ruoyi-vue-pro 开发指南",
+      "section": "支付手册",
+      "sectionPath": "docs/支付手册",
+      "sourceUrl": "url-line",
+      "sha256": "5053d45460225cb4398af21592a1869d8e372c99b83062069a84a6c52ea84a68"
+    },
+    "https://doc.iocoder.cn/pay/refund-demo/": {
+      "localPath": "docs/支付手册/支付宝、微信退款接入 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：42：37 PM).html",
+      "title": "支付宝、微信退款接入 | ruoyi-vue-pro 开发指南",
+      "section": "支付手册",
+      "sectionPath": "docs/支付手册",
+      "sourceUrl": "url-line",
+      "sha256": "53375eaf8af104868c69ad6fb14004433bfdaaf4011b401e8d81bda9f3f965a4"
+    },
+    "https://doc.iocoder.cn/pay/wallet/": {
+      "localPath": "docs/支付手册/钱包充值、支付、退款 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：43：01 PM).html",
+      "title": "钱包充值、支付、退款 | ruoyi-vue-pro 开发指南",
+      "section": "支付手册",
+      "sectionPath": "docs/支付手册",
+      "sourceUrl": "url-line",
+      "sha256": "0b5d6c36be488c10e80abfbf8a628a83c7fa8c8fec2f84d8bf56543c249c8f1c"
+    },
+    "https://doc.iocoder.cn/pay/wx-lite-pay-demo/": {
+      "localPath": "docs/支付手册/微信小程序支付接入 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：42：30 PM).html",
+      "title": "微信小程序支付接入 | ruoyi-vue-pro 开发指南",
+      "section": "支付手册",
+      "sectionPath": "docs/支付手册",
+      "sourceUrl": "url-line",
+      "sha256": "cdc739cc4d24716c067c162ea309792d74bf9cca983b701752cf308f8eb8febf"
+    },
+    "https://doc.iocoder.cn/pay/wx-pub-pay-demo/": {
+      "localPath": "docs/支付手册/微信公众号支付接入 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：42：23 PM).html",
+      "title": "微信公众号支付接入 | ruoyi-vue-pro 开发指南",
+      "section": "支付手册",
+      "sectionPath": "docs/支付手册",
+      "sourceUrl": "url-line",
+      "sha256": "acb4add67f0d9d5ccdd94212b84b16988941c6f87f67d6b9b7485ec4887d2e49"
+    },
+    "https://doc.iocoder.cn/pay/wx-transfer-demo/": {
+      "localPath": "docs/支付手册/微信转账接入 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：42：53 PM).html",
+      "title": "微信转账接入 | ruoyi-vue-pro 开发指南",
+      "section": "支付手册",
+      "sectionPath": "docs/支付手册",
+      "sourceUrl": "url-line",
+      "sha256": "16fb7f998f3b4fd30b36e52f659ec68c25259127be119090157512409db1a6c2"
+    },
+    "https://doc.iocoder.cn/project-intro/": {
+      "localPath": "docs/萌新必读/项目结构 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：24：52 PM).html",
+      "title": "项目结构 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "ff32af767ba263503e83281f8c39e87b611c10627cbe6c98eb5dfdd67367e84d"
+    },
+    "https://doc.iocoder.cn/project-rename/": {
+      "localPath": "docs/萌新必读/一键改包 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：25：06 PM).html",
+      "title": "一键改包 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "36ecdedeee9b83252be6e545e81b13c022dd59413c2f7cb8b32a58857eb73606"
+    },
+    "https://doc.iocoder.cn/quick-start-front/": {
+      "localPath": "docs/萌新必读/快速启动（前端项目） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：09：59 PM).html",
+      "title": "快速启动（前端项目） | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "46e23cef64c668fc860496484feee192383fcd3b37c32c3b1b950899602670a2"
+    },
+    "https://doc.iocoder.cn/quick-start/": {
+      "localPath": "docs/萌新必读/快速启动（后端项目） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：09：52 PM).html",
+      "title": "快速启动（后端项目） | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "9f60baa8113e27ceff57bd5c569dbaf39bc040b4edcc6fbac4ddae51559c3bef"
+    },
+    "https://doc.iocoder.cn/qun/": {
+      "localPath": "docs/萌新必读/交流群 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：09：32 PM).html",
+      "title": "交流群 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "96d01229a194a82c4d8b8884abe89bd02e3d66ea2524d403b1923f0786dff749"
+    },
+    "https://doc.iocoder.cn/rate-limiter/": {
+      "localPath": "docs/后端手册/请求限流（RateLimiter） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：25：29 PM).html",
+      "title": "请求限流（RateLimiter） | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "7fe589294a8da6a619a2b9bb20e39f4f41b2a32ed2f54826dd3301b716f8071f"
+    },
+    "https://doc.iocoder.cn/redis-cache/": {
+      "localPath": "docs/后端手册/Redis 缓存 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：23：54 PM).html",
+      "title": "Redis 缓存 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "0b4e12532764459cb66edaed3f265f4d9cca81159eaa36576e5e3aac799cfef1"
+    },
+    "https://doc.iocoder.cn/remove-redis/": {
+      "localPath": "docs/萌新必读/如何去除 Redis 缓存 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：26：01 PM).html",
+      "title": "如何去除 Redis 缓存 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "3b0fb49bb63ac9652986d0f4dee057ba848b376e8f6b4fc1b3ee0118dfa86ecc"
+    },
+    "https://doc.iocoder.cn/report/": {
+      "localPath": "docs/大屏手册/报表设计器 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：41：20 PM).html",
+      "title": "报表设计器 | ruoyi-vue-pro 开发指南",
+      "section": "大屏手册",
+      "sectionPath": "docs/大屏手册",
+      "sourceUrl": "url-line",
+      "sha256": "2bf302fc4600353ffa07cc10393ae3c48b09f73aa53e96d7688bef7bd4348599"
+    },
+    "https://doc.iocoder.cn/report/screen/": {
+      "localPath": "docs/大屏手册/大屏设计器 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：41：26 PM).html",
+      "title": "大屏设计器 | ruoyi-vue-pro 开发指南",
+      "section": "大屏手册",
+      "sectionPath": "docs/大屏手册",
+      "sourceUrl": "url-line",
+      "sha256": "f14bf44fa350570aca415d0c67d19719a90c6a3867146ba155217615ed49a75a"
+    },
+    "https://doc.iocoder.cn/resource-permission/": {
+      "localPath": "docs/后端手册/功能权限 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：17：48 PM).html",
+      "title": "功能权限 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "04ed6394769fe7639fca95b84a945b4d50fe2051baa75fc94781e201ac66b712"
+    },
+    "https://doc.iocoder.cn/saas-tenant/": {
+      "localPath": "docs/后端手册/SaaS 多租户【字段隔离】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：21：01 PM).html",
+      "title": "SaaS 多租户【字段隔离】 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "b634e61e688097a69c665006da9fda410d56615c987e4f1652475a1a8bb8650f"
+    },
+    "https://doc.iocoder.cn/saas-tenant/dynamic/": {
+      "localPath": "docs/后端手册/SaaS 多租户【数据库隔离】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：21：08 PM).html",
+      "title": "SaaS 多租户【数据库隔离】 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "e73054169a88e262ed1e47d8600cb0ad690bbe6c4502e28bc17d7d8dfa20fe2c"
+    },
+    "https://doc.iocoder.cn/sale/finance-payment-receipt/": {
+      "localPath": "docs/ERP 手册/【财务】采购付款、销售收款 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：07：29 PM).html",
+      "title": "【财务】采购付款、销售收款 | ruoyi-vue-pro 开发指南",
+      "section": "ERP 手册",
+      "sectionPath": "docs/ERP 手册",
+      "sourceUrl": "url-line",
+      "sha256": "e8fd0e5e6ec53ff70a4eb885a0e5fcb2a553db6a3354451a0a8c4539280c7ea5"
+    },
+    "https://doc.iocoder.cn/sensitive-word/": {
+      "localPath": "docs/系统手册/敏感词 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：44：30 PM).html",
+      "title": "敏感词 | ruoyi-vue-pro 开发指南",
+      "section": "系统手册",
+      "sectionPath": "docs/系统手册",
+      "sourceUrl": "url-line",
+      "sha256": "594fd14edd943a34648d768e40a71c5bed7393433b29cc842374778ddc73f4a4"
+    },
+    "https://doc.iocoder.cn/server-monitor/": {
+      "localPath": "docs/运维手册/服务监控 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：45：56 PM).html",
+      "title": "服务监控 | ruoyi-vue-pro 开发指南",
+      "section": "运维手册",
+      "sectionPath": "docs/运维手册",
+      "sourceUrl": "url-line",
+      "sha256": "64b6e4e2e352492a660af3edcca2a7e711077cb58ebe7fabf11519c0983f33f4"
+    },
+    "https://doc.iocoder.cn/server-protection/": {
+      "localPath": "docs/中间件手册/限流熔断 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：31：49 PM).html",
+      "title": "限流熔断 | ruoyi-vue-pro 开发指南",
+      "section": "中间件手册",
+      "sectionPath": "docs/中间件手册",
+      "sourceUrl": "url-line",
+      "sha256": "cee38eddbde3a15ca85507ee7062bb75ed48395356bd0ba47fa2b544674a47b1"
+    },
+    "https://doc.iocoder.cn/sms/": {
+      "localPath": "docs/系统手册/短信配置 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：44：01 PM).html",
+      "title": "短信配置 | ruoyi-vue-pro 开发指南",
+      "section": "系统手册",
+      "sectionPath": "docs/系统手册",
+      "sourceUrl": "url-line",
+      "sha256": "f0d769b0b6693a944ad61abf4d525eb7df1137dc5b788abfb0a5bb8e45875961"
+    },
+    "https://doc.iocoder.cn/social-user/": {
+      "localPath": "docs/后端手册/三方登录 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：20：46 PM).html",
+      "title": "三方登录 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "5307974091aae38f044a9881f3b99113a2c50123a7e0244ee67ba452a6dd8b78"
+    },
+    "https://doc.iocoder.cn/sql-update/": {
+      "localPath": "docs/萌新必读/表结构变更（版本升级） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：25：48 PM).html",
+      "title": "表结构变更（版本升级） | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "f89217486365df4f7852bed3582a1fbe3cf2bdd79c48a52335d6f9e4229da29b"
+    },
+    "https://doc.iocoder.cn/system-log/": {
+      "localPath": "docs/后端手册/操作日志、访问日志、异常日志 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：22：06 PM).html",
+      "title": "操作日志、访问日志、异常日志 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "a0fc40b2a08e43c3bd6808a7cd31f58f5f7c8fcf62f4a1cafe5b3dcad96f553f"
+    },
+    "https://doc.iocoder.cn/technology/": {
+      "localPath": "docs/萌新必读/技术选型 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：24：43 PM).html",
+      "title": "技术选型 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "157848cbf4f25e7b4534885551283089eb5ca5eb51d4941186a655a145c75306"
+    },
+    "https://doc.iocoder.cn/unit-test/": {
+      "localPath": "docs/后端手册/单元测试 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：25：49 PM).html",
+      "title": "单元测试 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "5f4f9b225ccb9d468b9c2a8800c75edb0f2ea6fd5a292a284f275f622aa62925"
+    },
+    "https://doc.iocoder.cn/user-center/": {
+      "localPath": "docs/后端手册/用户体系 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：18：02 PM).html",
+      "title": "用户体系 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "6cc8f6fd04f56f6b0c3fe1a4a9a81cf3473258cf62575d16ed4b1cd6438a0459"
+    },
+    "https://doc.iocoder.cn/util/": {
+      "localPath": "docs/后端手册/工具类 Util ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：26：03 PM).html",
+      "title": "工具类 Util | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "7cc2371635351c7b1ed8e6ba2f735d6e82b6ca4567f24a0fe7be26281801d093"
+    },
+    "https://doc.iocoder.cn/validator/": {
+      "localPath": "docs/后端手册/参数校验、时间传参 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：21：30 PM).html",
+      "title": "参数校验、时间传参 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "0cb492b2eda6523cd79409d6524c81650a78cbaa267b591910d01869b33e7a9e"
+    },
+    "https://doc.iocoder.cn/vben5/components/": {
+      "localPath": "docs/前端手册 Vben 5.x/系统组件 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：50：21 PM).html",
+      "title": "系统组件 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vben 5.x",
+      "sectionPath": "docs/前端手册 Vben 5.x",
+      "sourceUrl": "url-line",
+      "sha256": "079d8b3a812d63d1f43b378073dc2f34a5a9a1bec59f6ad833553021f1b17d41"
+    },
+    "https://doc.iocoder.cn/vben5/config-center/": {
+      "localPath": "docs/前端手册 Vben 5.x/配置读取 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：50：33 PM).html",
+      "title": "配置读取 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vben 5.x",
+      "sectionPath": "docs/前端手册 Vben 5.x",
+      "sourceUrl": "url-line",
+      "sha256": "a4f125e3d5661cd3fc2ea5c94096ccfafd365595eb545952c2289f670a212296"
+    },
+    "https://doc.iocoder.cn/vben5/debugger/": {
+      "localPath": "docs/前端手册 Vben 5.x/IDE 调试 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：50：40 PM).html",
+      "title": "IDE 调试 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vben 5.x",
+      "sectionPath": "docs/前端手册 Vben 5.x",
+      "sourceUrl": "url-line",
+      "sha256": "65c0a46634f332409037ce731b940da946c5ea0439eafaf02d19d47ff7a25dbd"
+    },
+    "https://doc.iocoder.cn/vben5/dev-spec/": {
+      "localPath": "docs/前端手册 Vben 5.x/开发规范 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：49：49 PM).html",
+      "title": "开发规范 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vben 5.x",
+      "sectionPath": "docs/前端手册 Vben 5.x",
+      "sourceUrl": "url-line",
+      "sha256": "162c90dd9477027b9f57c654db94299cc191688fc489a5977f01c8b68425640a"
+    },
+    "https://doc.iocoder.cn/vben5/dict/": {
+      "localPath": "docs/前端手册 Vben 5.x/字典数据 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：50：06 PM).html",
+      "title": "字典数据 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vben 5.x",
+      "sectionPath": "docs/前端手册 Vben 5.x",
+      "sourceUrl": "url-line",
+      "sha256": "840f8745b2f5a812080a4814363e2db5f36dfa6d060dd377cfe47874cbcbef38"
+    },
+    "https://doc.iocoder.cn/vben5/format/": {
+      "localPath": "docs/前端手册 Vben 5.x/代码格式化 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：50：46 PM).html",
+      "title": "代码格式化 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vben 5.x",
+      "sectionPath": "docs/前端手册 Vben 5.x",
+      "sourceUrl": "url-line",
+      "sha256": "944968fdf71ddf6206b44e4266b6bbd8084e3fe9a60117344a7187bbfe903a63"
+    },
+    "https://doc.iocoder.cn/vben5/icon-theme/": {
+      "localPath": "docs/前端手册 Vben 5.x/图标、主题、国际化 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：50：00 PM).html",
+      "title": "图标、主题、国际化 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vben 5.x",
+      "sectionPath": "docs/前端手册 Vben 5.x",
+      "sourceUrl": "url-line",
+      "sha256": "abaddf23597db996954c26d97b357ba5c4a9e2074e23e1ebf7185878d1a7cbdc"
+    },
+    "https://doc.iocoder.cn/vben5/route/": {
+      "localPath": "docs/前端手册 Vben 5.x/菜单路由 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：49：56 PM).html",
+      "title": "菜单路由 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vben 5.x",
+      "sectionPath": "docs/前端手册 Vben 5.x",
+      "sourceUrl": "url-line",
+      "sha256": "5d7c74f5325b93a99c89734419b8c87b774713feb503b144e408a0bb1a8582ca"
+    },
+    "https://doc.iocoder.cn/vben5/util/": {
+      "localPath": "docs/前端手册 Vben 5.x/通用方法 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：50：27 PM).html",
+      "title": "通用方法 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vben 5.x",
+      "sectionPath": "docs/前端手册 Vben 5.x",
+      "sourceUrl": "url-line",
+      "sha256": "6cc6b30aa0a4c53feba75dd61111b5b01d4e20db8b031df37cf7c2bff1b4165e"
+    },
+    "https://doc.iocoder.cn/video/": {
+      "localPath": "docs/萌新必读/视频教程 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：09：39 PM).html",
+      "title": "视频教程 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "a733c0c36b285fcca986b217cadaba7ca5c72c10d358818289d3d2d7596a4e94"
+    },
+    "https://doc.iocoder.cn/vo/": {
+      "localPath": "docs/后端手册/VO 对象转换、数据翻译 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：21：44 PM).html",
+      "title": "VO 对象转换、数据翻译 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "68c9777af4dc9bb74398282a7e507e21a12fbcfa63397b45cbdd4d4a7693bfdb"
+    },
+    "https://doc.iocoder.cn/vue2/components/": {
+      "localPath": "docs/前端手册 Vue 2.x/系统组件 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：52：07 PM).html",
+      "title": "系统组件 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 2.x",
+      "sectionPath": "docs/前端手册 Vue 2.x",
+      "sourceUrl": "url-line",
+      "sha256": "3e874d8a144023a2a67caead6c5dfc0be04c631cf73a83d9e016991e14f6d77c"
+    },
+    "https://doc.iocoder.cn/vue2/config-center/": {
+      "localPath": "docs/前端手册 Vue 2.x/配置读取 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：52：19 PM).html",
+      "title": "配置读取 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 2.x",
+      "sectionPath": "docs/前端手册 Vue 2.x",
+      "sourceUrl": "url-line",
+      "sha256": "f3cd86615f66c7955b90d6f717a9628f9ec3fe706fff0dd3ad5fcdaea16ac8db"
+    },
+    "https://doc.iocoder.cn/vue2/dev-spec/": {
+      "localPath": "docs/前端手册 Vue 2.x/开发规范 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：51：35 PM).html",
+      "title": "开发规范 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 2.x",
+      "sectionPath": "docs/前端手册 Vue 2.x",
+      "sourceUrl": "url-line",
+      "sha256": "309e258187f4383c54e4d0016a99cf9e3d619aa63e74a8093b751e85def145d1"
+    },
+    "https://doc.iocoder.cn/vue2/dict/": {
+      "localPath": "docs/前端手册 Vue 2.x/字典数据 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：52：01 PM).html",
+      "title": "字典数据 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 2.x",
+      "sectionPath": "docs/前端手册 Vue 2.x",
+      "sourceUrl": "url-line",
+      "sha256": "3cefec22dc3feb2e612a31aacf4a54de2dfaa0d9225d152c720c0f3e4dacfeb1"
+    },
+    "https://doc.iocoder.cn/vue2/icon/": {
+      "localPath": "docs/前端手册 Vue 2.x/Icon 图标 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：51：54 PM).html",
+      "title": "Icon 图标 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 2.x",
+      "sectionPath": "docs/前端手册 Vue 2.x",
+      "sourceUrl": "url-line",
+      "sha256": "5c35745214407cbba7cd70c4f6e936ecd626ef4693626ac1b0bc8cf3d379af09"
+    },
+    "https://doc.iocoder.cn/vue2/route/": {
+      "localPath": "docs/前端手册 Vue 2.x/菜单路由 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：51：47 PM).html",
+      "title": "菜单路由 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 2.x",
+      "sectionPath": "docs/前端手册 Vue 2.x",
+      "sourceUrl": "url-line",
+      "sha256": "a5500c1c57283e51679e8c550df3705360b5c91782b2316202bea6d7ef70ddc5"
+    },
+    "https://doc.iocoder.cn/vue2/util/": {
+      "localPath": "docs/前端手册 Vue 2.x/通用方法 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：52：13 PM).html",
+      "title": "通用方法 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 2.x",
+      "sectionPath": "docs/前端手册 Vue 2.x",
+      "sourceUrl": "url-line",
+      "sha256": "b1675c9d8caf52de25912a414298c444ffaf3339cb613011c0b31b64d7c13de6"
+    },
+    "https://doc.iocoder.cn/vue3/components/": {
+      "localPath": "docs/前端手册 Vue 3.x/系统组件 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：48：34 PM).html",
+      "title": "系统组件 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 3.x",
+      "sectionPath": "docs/前端手册 Vue 3.x",
+      "sourceUrl": "url-line",
+      "sha256": "1192b10a388c84cb7798fbaf96d55c12717c18231176f6c156ed38fe6db19f8a"
+    },
+    "https://doc.iocoder.cn/vue3/config-center/": {
+      "localPath": "docs/前端手册 Vue 3.x/配置读取 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：48：46 PM).html",
+      "title": "配置读取 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 3.x",
+      "sectionPath": "docs/前端手册 Vue 3.x",
+      "sourceUrl": "url-line",
+      "sha256": "06ec652445333ea8a0331c952bec8e3505d5bed28e6367744e2eb92346d24ff6"
+    },
+    "https://doc.iocoder.cn/vue3/crud-schema/": {
+      "localPath": "docs/前端手册 Vue 3.x/CRUD 组件 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：48：53 PM).html",
+      "title": "CRUD 组件 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 3.x",
+      "sectionPath": "docs/前端手册 Vue 3.x",
+      "sourceUrl": "url-line",
+      "sha256": "29f226a746b41430ac50510b0aa8c690ea14af10f2e8fdf41f70bc25a1bdfdf8"
+    },
+    "https://doc.iocoder.cn/vue3/debugger/": {
+      "localPath": "docs/前端手册 Vue 3.x/IDE 调试 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：49：06 PM).html",
+      "title": "IDE 调试 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 3.x",
+      "sectionPath": "docs/前端手册 Vue 3.x",
+      "sourceUrl": "url-line",
+      "sha256": "889457827e10187e690349edf16865974a93167de4e3f556b209b764d646f45d"
+    },
+    "https://doc.iocoder.cn/vue3/dev-spec/": {
+      "localPath": "docs/前端手册 Vue 3.x/开发规范 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：48：01 PM).html",
+      "title": "开发规范 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 3.x",
+      "sectionPath": "docs/前端手册 Vue 3.x",
+      "sourceUrl": "url-line",
+      "sha256": "feec58fb3166343beb93ea54dee98dc6d567e0159c78eff8435f05ee46b3d910"
+    },
+    "https://doc.iocoder.cn/vue3/dict/": {
+      "localPath": "docs/前端手册 Vue 3.x/字典数据 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：48：27 PM).html",
+      "title": "字典数据 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 3.x",
+      "sectionPath": "docs/前端手册 Vue 3.x",
+      "sourceUrl": "url-line",
+      "sha256": "f21569ba53851d0b78bfce29770fbf760c3e5808ff6936d5d0fe742dc3e47ddb"
+    },
+    "https://doc.iocoder.cn/vue3/format/": {
+      "localPath": "docs/前端手册 Vue 3.x/代码格式化 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：49：12 PM).html",
+      "title": "代码格式化 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 3.x",
+      "sectionPath": "docs/前端手册 Vue 3.x",
+      "sourceUrl": "url-line",
+      "sha256": "a77a075a82973a56ee94c9526a2cab262fede99439d6fc80e42d46f313fd9960"
+    },
+    "https://doc.iocoder.cn/vue3/i18n/": {
+      "localPath": "docs/前端手册 Vue 3.x/国际化 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：48：59 PM).html",
+      "title": "国际化 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 3.x",
+      "sectionPath": "docs/前端手册 Vue 3.x",
+      "sourceUrl": "url-line",
+      "sha256": "0396822806acee11e3261aeb0046910fbc83e6f8edb6892e81c9bcb3379a7ee2"
+    },
+    "https://doc.iocoder.cn/vue3/icon/": {
+      "localPath": "docs/前端手册 Vue 3.x/Icon 图标 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：48：20 PM).html",
+      "title": "Icon 图标 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 3.x",
+      "sectionPath": "docs/前端手册 Vue 3.x",
+      "sourceUrl": "url-line",
+      "sha256": "518f72dd6a030080f46c323a3421b08a4cbb80f100c16f5019f4e52d706c04f1"
+    },
+    "https://doc.iocoder.cn/vue3/route/": {
+      "localPath": "docs/前端手册 Vue 3.x/菜单路由 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：48：08 PM).html",
+      "title": "菜单路由 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 3.x",
+      "sectionPath": "docs/前端手册 Vue 3.x",
+      "sourceUrl": "url-line",
+      "sha256": "db7d08cef243f33a71aabfffc07a90f4ad26022c164f1d0373c111192bdac2dc"
+    },
+    "https://doc.iocoder.cn/vue3/util/": {
+      "localPath": "docs/前端手册 Vue 3.x/通用方法 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：48：40 PM).html",
+      "title": "通用方法 | ruoyi-vue-pro 开发指南",
+      "section": "前端手册 Vue 3.x",
+      "sectionPath": "docs/前端手册 Vue 3.x",
+      "sourceUrl": "url-line",
+      "sha256": "d8b3c949ec7b410452d79d0f5207b8ae3e8b46ac448a39a8f23bfa022968d648"
+    },
+    "https://doc.iocoder.cn/waibao/": {
+      "localPath": "docs/萌新必读/项目外包 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：26：24 PM).html",
+      "title": "项目外包 | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "3a6fc09b87a8d2ac2bf5b2ef6f1a215839c5e03a12a1a35bd7e61270041c2f89"
+    },
+    "https://doc.iocoder.cn/webhook/": {
+      "localPath": "docs/系统手册/Webhook（钉钉、飞书、企微） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：44：17 PM).html",
+      "title": "Webhook（钉钉、飞书、企微） | ruoyi-vue-pro 开发指南",
+      "section": "系统手册",
+      "sectionPath": "docs/系统手册",
+      "sourceUrl": "url-line",
+      "sha256": "c2ab5dd7aff293f8852edc089ac6a98fd4ba49df06831746a2806aadf6dec9de"
+    },
+    "https://doc.iocoder.cn/websocket/": {
+      "localPath": "docs/后端手册/WebSocket 实时通信 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：21：15 PM).html",
+      "title": "WebSocket 实时通信 | ruoyi-vue-pro 开发指南",
+      "section": "后端手册",
+      "sectionPath": "docs/后端手册",
+      "sourceUrl": "url-line",
+      "sha256": "3184694bcedd198efe59a4bdab453e5d395b66d1566ba64c2bb90417b2849ec7"
+    },
+    "https://doc.iocoder.cn/wms-preview/": {
+      "localPath": "docs/WMS 手册/WMS 演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：31：08 PM).html",
+      "title": "WMS 演示 | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "1d1aa81e5e0a4901536c4ff7fd0c6db1c1958132162a9c209e11b85d9a053b0b"
+    },
+    "https://doc.iocoder.cn/wms/build/": {
+      "localPath": "docs/WMS 手册/功能开启 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：31：15 PM).html",
+      "title": "功能开启 | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "e4308f5238b8be7ac2f6f4a91a0fafbe03262894f947a299dd64a65e5ef7caa5"
+    },
+    "https://doc.iocoder.cn/wms/compare/": {
+      "localPath": "docs/WMS 手册/【其它】WMS、MES、ERP 对比 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 3：50：28 PM).html",
+      "title": "【其它】WMS、MES、ERP 对比 | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "d0382f4a3e78acb615d782be899b294948370481b34780cc612f72806198c33d"
+    },
+    "https://doc.iocoder.cn/wms/inventory/": {
+      "localPath": "docs/WMS 手册/【库存】库存记录、流水、统计 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：31：51 PM).html",
+      "title": "【库存】库存记录、流水、统计 | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "4c1d49e4ca03e442f59ea24c1feb42a090c1993b9e6a9a1309749d8b9300d74f"
+    },
+    "https://doc.iocoder.cn/wms/md/item/": {
+      "localPath": "docs/WMS 手册/【基础】商品、SKU、分类、品牌 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：31：28 PM).html",
+      "title": "【基础】商品、SKU、分类、品牌 | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "a09824e7ff53c66928d921027e852b9ba09884f872b28b2bfd4cdab2839f3b38"
+    },
+    "https://doc.iocoder.cn/wms/md/merchant/": {
+      "localPath": "docs/WMS 手册/【基础】往来企业（供应商、客户） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：31：45 PM).html",
+      "title": "【基础】往来企业（供应商、客户） | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "59727f8646aaac792b1cf2b27c23a9c5daabfcd9888eef1c14c0d469cceb5e21"
+    },
+    "https://doc.iocoder.cn/wms/md/warehouse/": {
+      "localPath": "docs/WMS 手册/【基础】仓库 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：31：22 PM).html",
+      "title": "【基础】仓库 | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "33a90314478a799dacdb31ddfe974669694ae9f3dfdc469224a909c554e67eb6"
+    },
+    "https://doc.iocoder.cn/wms/mobile/": {
+      "localPath": "docs/WMS 手册/移动端 WMS ｜ ruoyi-vue-pro 开发指南 (7_29_2026 3：50：35 PM).html",
+      "title": "移动端 WMS | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "a4233b0e824bd9406d1926b9bd41c4956177b388fc854dc3dda90fee4289bf3b"
+    },
+    "https://doc.iocoder.cn/wms/order/check/": {
+      "localPath": "docs/WMS 手册/【单据】盘库 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 3：48：01 PM).html",
+      "title": "【单据】盘库 | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "095acb9f55d8a58bcacdbeb9e4c4275370603d79bda421a20ba981ecfefb5b4a"
+    },
+    "https://doc.iocoder.cn/wms/order/movement/": {
+      "localPath": "docs/WMS 手册/【单据】移库 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：32：11 PM).html",
+      "title": "【单据】移库 | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "86e8326d2dbcd14b5cfb9e417c36e20708a71f16e90c643c41ddf0fe2d6f47e8"
+    },
+    "https://doc.iocoder.cn/wms/order/receipt/": {
+      "localPath": "docs/WMS 手册/【单据】入库 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：31：58 PM).html",
+      "title": "【单据】入库 | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "519c4119e23214d5b6a7baac2e6782be7cbb908bf2998be4b205a51b5938c718"
+    },
+    "https://doc.iocoder.cn/wms/order/shipment/": {
+      "localPath": "docs/WMS 手册/【单据】出库 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：32：04 PM).html",
+      "title": "【单据】出库 | ruoyi-vue-pro 开发指南",
+      "section": "WMS 手册",
+      "sectionPath": "docs/WMS 手册",
+      "sourceUrl": "url-line",
+      "sha256": "dda7c9c222ca77332a7541e76d463cb9f9978d3929d347dfb43cba88fc2fb57d"
+    },
+    "https://doc.iocoder.cn/xinchuang-db/": {
+      "localPath": "docs/萌新必读/国产信创数据库（DM 达梦、大金、OpenGauss、瀚高） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 9：25：54 PM).html",
+      "title": "国产信创数据库（DM 达梦、大金、OpenGauss、瀚高） | ruoyi-vue-pro 开发指南",
+      "section": "萌新必读",
+      "sectionPath": "docs/萌新必读",
+      "sourceUrl": "url-line",
+      "sha256": "2eb98327dc07366b632e6e4926b895cccacc030f19b588ed2ee5c4e51315f604"
+    }
+  },
+  "aliases": {
+    "https://doc.iocoder.cn/admin-uniapp/components": "https://doc.iocoder.cn/admin-uniapp/components/",
+    "http://doc.iocoder.cn/admin-uniapp/components/": "https://doc.iocoder.cn/admin-uniapp/components/",
+    "https://doc.iocoder.cn/admin-uniapp/debugger": "https://doc.iocoder.cn/admin-uniapp/debugger/",
+    "http://doc.iocoder.cn/admin-uniapp/debugger/": "https://doc.iocoder.cn/admin-uniapp/debugger/",
+    "https://doc.iocoder.cn/admin-uniapp/deploy": "https://doc.iocoder.cn/admin-uniapp/deploy/",
+    "http://doc.iocoder.cn/admin-uniapp/deploy/": "https://doc.iocoder.cn/admin-uniapp/deploy/",
+    "https://doc.iocoder.cn/admin-uniapp/dev-spec": "https://doc.iocoder.cn/admin-uniapp/dev-spec/",
+    "http://doc.iocoder.cn/admin-uniapp/dev-spec/": "https://doc.iocoder.cn/admin-uniapp/dev-spec/",
+    "https://doc.iocoder.cn/admin-uniapp/dict": "https://doc.iocoder.cn/admin-uniapp/dict/",
+    "http://doc.iocoder.cn/admin-uniapp/dict/": "https://doc.iocoder.cn/admin-uniapp/dict/",
+    "https://doc.iocoder.cn/admin-uniapp/format": "https://doc.iocoder.cn/admin-uniapp/format/",
+    "http://doc.iocoder.cn/admin-uniapp/format/": "https://doc.iocoder.cn/admin-uniapp/format/",
+    "https://doc.iocoder.cn/admin-uniapp/icon-theme": "https://doc.iocoder.cn/admin-uniapp/icon-theme/",
+    "http://doc.iocoder.cn/admin-uniapp/icon-theme/": "https://doc.iocoder.cn/admin-uniapp/icon-theme/",
+    "https://doc.iocoder.cn/admin-uniapp/route": "https://doc.iocoder.cn/admin-uniapp/route/",
+    "http://doc.iocoder.cn/admin-uniapp/route/": "https://doc.iocoder.cn/admin-uniapp/route/",
+    "https://doc.iocoder.cn/admin-uniapp/util": "https://doc.iocoder.cn/admin-uniapp/util/",
+    "http://doc.iocoder.cn/admin-uniapp/util/": "https://doc.iocoder.cn/admin-uniapp/util/",
+    "https://doc.iocoder.cn/ai-preview": "https://doc.iocoder.cn/ai-preview/",
+    "http://doc.iocoder.cn/ai-preview/": "https://doc.iocoder.cn/ai-preview/",
+    "https://doc.iocoder.cn/ai/azure-openai": "https://doc.iocoder.cn/ai/azure-openai/",
+    "http://doc.iocoder.cn/ai/azure-openai/": "https://doc.iocoder.cn/ai/azure-openai/",
+    "https://doc.iocoder.cn/ai/baichuan": "https://doc.iocoder.cn/ai/baichuan/",
+    "http://doc.iocoder.cn/ai/baichuan/": "https://doc.iocoder.cn/ai/baichuan/",
+    "https://doc.iocoder.cn/ai/build": "https://doc.iocoder.cn/ai/build/",
+    "http://doc.iocoder.cn/ai/build/": "https://doc.iocoder.cn/ai/build/",
+    "https://doc.iocoder.cn/ai/chat": "https://doc.iocoder.cn/ai/chat/",
+    "http://doc.iocoder.cn/ai/chat/": "https://doc.iocoder.cn/ai/chat/",
+    "https://doc.iocoder.cn/ai/claude": "https://doc.iocoder.cn/ai/claude/",
+    "http://doc.iocoder.cn/ai/claude/": "https://doc.iocoder.cn/ai/claude/",
+    "https://doc.iocoder.cn/ai/coze": "https://doc.iocoder.cn/ai/coze/",
+    "http://doc.iocoder.cn/ai/coze/": "https://doc.iocoder.cn/ai/coze/",
+    "https://doc.iocoder.cn/ai/deep-seek": "https://doc.iocoder.cn/ai/deep-seek/",
+    "http://doc.iocoder.cn/ai/deep-seek/": "https://doc.iocoder.cn/ai/deep-seek/",
+    "https://doc.iocoder.cn/ai/dify": "https://doc.iocoder.cn/ai/dify/",
+    "http://doc.iocoder.cn/ai/dify/": "https://doc.iocoder.cn/ai/dify/",
+    "https://doc.iocoder.cn/ai/doubao": "https://doc.iocoder.cn/ai/doubao/",
+    "http://doc.iocoder.cn/ai/doubao/": "https://doc.iocoder.cn/ai/doubao/",
+    "https://doc.iocoder.cn/ai/fastgpt": "https://doc.iocoder.cn/ai/fastgpt/",
+    "http://doc.iocoder.cn/ai/fastgpt/": "https://doc.iocoder.cn/ai/fastgpt/",
+    "https://doc.iocoder.cn/ai/gemini": "https://doc.iocoder.cn/ai/gemini/",
+    "http://doc.iocoder.cn/ai/gemini/": "https://doc.iocoder.cn/ai/gemini/",
+    "https://doc.iocoder.cn/ai/glm": "https://doc.iocoder.cn/ai/glm/",
+    "http://doc.iocoder.cn/ai/glm/": "https://doc.iocoder.cn/ai/glm/",
+    "https://doc.iocoder.cn/ai/grok": "https://doc.iocoder.cn/ai/grok/",
+    "http://doc.iocoder.cn/ai/grok/": "https://doc.iocoder.cn/ai/grok/",
+    "https://doc.iocoder.cn/ai/hunyuan": "https://doc.iocoder.cn/ai/hunyuan/",
+    "http://doc.iocoder.cn/ai/hunyuan/": "https://doc.iocoder.cn/ai/hunyuan/",
+    "https://doc.iocoder.cn/ai/image": "https://doc.iocoder.cn/ai/image/",
+    "http://doc.iocoder.cn/ai/image/": "https://doc.iocoder.cn/ai/image/",
+    "https://doc.iocoder.cn/ai/knowledge": "https://doc.iocoder.cn/ai/knowledge/",
+    "http://doc.iocoder.cn/ai/knowledge/": "https://doc.iocoder.cn/ai/knowledge/",
+    "https://doc.iocoder.cn/ai/llama": "https://doc.iocoder.cn/ai/llama/",
+    "http://doc.iocoder.cn/ai/llama/": "https://doc.iocoder.cn/ai/llama/",
+    "https://doc.iocoder.cn/ai/mcp-client": "https://doc.iocoder.cn/ai/mcp-client/",
+    "http://doc.iocoder.cn/ai/mcp-client/": "https://doc.iocoder.cn/ai/mcp-client/",
+    "https://doc.iocoder.cn/ai/mcp-server": "https://doc.iocoder.cn/ai/mcp-server/",
+    "http://doc.iocoder.cn/ai/mcp-server/": "https://doc.iocoder.cn/ai/mcp-server/",
+    "https://doc.iocoder.cn/ai/midjourney": "https://doc.iocoder.cn/ai/midjourney/",
+    "http://doc.iocoder.cn/ai/midjourney/": "https://doc.iocoder.cn/ai/midjourney/",
+    "https://doc.iocoder.cn/ai/mindmap": "https://doc.iocoder.cn/ai/mindmap/",
+    "http://doc.iocoder.cn/ai/mindmap/": "https://doc.iocoder.cn/ai/mindmap/",
+    "https://doc.iocoder.cn/ai/minimax": "https://doc.iocoder.cn/ai/minimax/",
+    "http://doc.iocoder.cn/ai/minimax/": "https://doc.iocoder.cn/ai/minimax/",
+    "https://doc.iocoder.cn/ai/mobile": "https://doc.iocoder.cn/ai/mobile/",
+    "http://doc.iocoder.cn/ai/mobile/": "https://doc.iocoder.cn/ai/mobile/",
+    "https://doc.iocoder.cn/ai/moonshot": "https://doc.iocoder.cn/ai/moonshot/",
+    "http://doc.iocoder.cn/ai/moonshot/": "https://doc.iocoder.cn/ai/moonshot/",
+    "https://doc.iocoder.cn/ai/music": "https://doc.iocoder.cn/ai/music/",
+    "http://doc.iocoder.cn/ai/music/": "https://doc.iocoder.cn/ai/music/",
+    "https://doc.iocoder.cn/ai/openai": "https://doc.iocoder.cn/ai/openai/",
+    "http://doc.iocoder.cn/ai/openai/": "https://doc.iocoder.cn/ai/openai/",
+    "https://doc.iocoder.cn/ai/siliconflow": "https://doc.iocoder.cn/ai/siliconflow/",
+    "http://doc.iocoder.cn/ai/siliconflow/": "https://doc.iocoder.cn/ai/siliconflow/",
+    "https://doc.iocoder.cn/ai/stable-diffusion": "https://doc.iocoder.cn/ai/stable-diffusion/",
+    "http://doc.iocoder.cn/ai/stable-diffusion/": "https://doc.iocoder.cn/ai/stable-diffusion/",
+    "https://doc.iocoder.cn/ai/stepfun": "https://doc.iocoder.cn/ai/stepfun/",
+    "http://doc.iocoder.cn/ai/stepfun/": "https://doc.iocoder.cn/ai/stepfun/",
+    "https://doc.iocoder.cn/ai/suno": "https://doc.iocoder.cn/ai/suno/",
+    "http://doc.iocoder.cn/ai/suno/": "https://doc.iocoder.cn/ai/suno/",
+    "https://doc.iocoder.cn/ai/thinking": "https://doc.iocoder.cn/ai/thinking/",
+    "http://doc.iocoder.cn/ai/thinking/": "https://doc.iocoder.cn/ai/thinking/",
+    "https://doc.iocoder.cn/ai/tongyi": "https://doc.iocoder.cn/ai/tongyi/",
+    "http://doc.iocoder.cn/ai/tongyi/": "https://doc.iocoder.cn/ai/tongyi/",
+    "https://doc.iocoder.cn/ai/tool": "https://doc.iocoder.cn/ai/tool/",
+    "http://doc.iocoder.cn/ai/tool/": "https://doc.iocoder.cn/ai/tool/",
+    "https://doc.iocoder.cn/ai/web-search": "https://doc.iocoder.cn/ai/web-search/",
+    "http://doc.iocoder.cn/ai/web-search/": "https://doc.iocoder.cn/ai/web-search/",
+    "https://doc.iocoder.cn/ai/workflow": "https://doc.iocoder.cn/ai/workflow/",
+    "http://doc.iocoder.cn/ai/workflow/": "https://doc.iocoder.cn/ai/workflow/",
+    "https://doc.iocoder.cn/ai/write": "https://doc.iocoder.cn/ai/write/",
+    "http://doc.iocoder.cn/ai/write/": "https://doc.iocoder.cn/ai/write/",
+    "https://doc.iocoder.cn/ai/xinghuo": "https://doc.iocoder.cn/ai/xinghuo/",
+    "http://doc.iocoder.cn/ai/xinghuo/": "https://doc.iocoder.cn/ai/xinghuo/",
+    "https://doc.iocoder.cn/ai/yiyan": "https://doc.iocoder.cn/ai/yiyan/",
+    "http://doc.iocoder.cn/ai/yiyan/": "https://doc.iocoder.cn/ai/yiyan/",
+    "https://doc.iocoder.cn/api-doc": "https://doc.iocoder.cn/api-doc/",
+    "http://doc.iocoder.cn/api-doc/": "https://doc.iocoder.cn/api-doc/",
+    "https://doc.iocoder.cn/api-encrypt": "https://doc.iocoder.cn/api-encrypt/",
+    "http://doc.iocoder.cn/api-encrypt/": "https://doc.iocoder.cn/api-encrypt/",
+    "https://doc.iocoder.cn/area-and-ip": "https://doc.iocoder.cn/area-and-ip/",
+    "http://doc.iocoder.cn/area-and-ip/": "https://doc.iocoder.cn/area-and-ip/",
+    "https://doc.iocoder.cn/async-task": "https://doc.iocoder.cn/async-task/",
+    "http://doc.iocoder.cn/async-task/": "https://doc.iocoder.cn/async-task/",
+    "https://doc.iocoder.cn/bpm-preview": "https://doc.iocoder.cn/bpm-preview/",
+    "http://doc.iocoder.cn/bpm-preview/": "https://doc.iocoder.cn/bpm-preview/",
+    "https://doc.iocoder.cn/bpm": "https://doc.iocoder.cn/bpm/",
+    "http://doc.iocoder.cn/bpm/": "https://doc.iocoder.cn/bpm/",
+    "https://doc.iocoder.cn/bpm/assignee": "https://doc.iocoder.cn/bpm/assignee/",
+    "http://doc.iocoder.cn/bpm/assignee/": "https://doc.iocoder.cn/bpm/assignee/",
+    "https://doc.iocoder.cn/bpm/dameng": "https://doc.iocoder.cn/bpm/dameng/",
+    "http://doc.iocoder.cn/bpm/dameng/": "https://doc.iocoder.cn/bpm/dameng/",
+    "https://doc.iocoder.cn/bpm/expression": "https://doc.iocoder.cn/bpm/expression/",
+    "http://doc.iocoder.cn/bpm/expression/": "https://doc.iocoder.cn/bpm/expression/",
+    "https://doc.iocoder.cn/bpm/listener": "https://doc.iocoder.cn/bpm/listener/",
+    "http://doc.iocoder.cn/bpm/listener/": "https://doc.iocoder.cn/bpm/listener/",
+    "https://doc.iocoder.cn/bpm/message": "https://doc.iocoder.cn/bpm/message/",
+    "http://doc.iocoder.cn/bpm/message/": "https://doc.iocoder.cn/bpm/message/",
+    "https://doc.iocoder.cn/bpm/mobile": "https://doc.iocoder.cn/bpm/mobile/",
+    "http://doc.iocoder.cn/bpm/mobile/": "https://doc.iocoder.cn/bpm/mobile/",
+    "https://doc.iocoder.cn/bpm/model-designer-bpmn": "https://doc.iocoder.cn/bpm/model-designer-bpmn/",
+    "http://doc.iocoder.cn/bpm/model-designer-bpmn/": "https://doc.iocoder.cn/bpm/model-designer-bpmn/",
+    "https://doc.iocoder.cn/bpm/model-designer-dingding": "https://doc.iocoder.cn/bpm/model-designer-dingding/",
+    "http://doc.iocoder.cn/bpm/model-designer-dingding/": "https://doc.iocoder.cn/bpm/model-designer-dingding/",
+    "https://doc.iocoder.cn/bpm/multi-instance": "https://doc.iocoder.cn/bpm/multi-instance/",
+    "http://doc.iocoder.cn/bpm/multi-instance/": "https://doc.iocoder.cn/bpm/multi-instance/",
+    "https://doc.iocoder.cn/bpm/process-instance": "https://doc.iocoder.cn/bpm/process-instance/",
+    "http://doc.iocoder.cn/bpm/process-instance/": "https://doc.iocoder.cn/bpm/process-instance/",
+    "https://doc.iocoder.cn/bpm/sign": "https://doc.iocoder.cn/bpm/sign/",
+    "http://doc.iocoder.cn/bpm/sign/": "https://doc.iocoder.cn/bpm/sign/",
+    "https://doc.iocoder.cn/bpm/task-delegation-and-cc": "https://doc.iocoder.cn/bpm/task-delegation-and-cc/",
+    "http://doc.iocoder.cn/bpm/task-delegation-and-cc/": "https://doc.iocoder.cn/bpm/task-delegation-and-cc/",
+    "https://doc.iocoder.cn/bpm/task-todo-done": "https://doc.iocoder.cn/bpm/task-todo-done/",
+    "http://doc.iocoder.cn/bpm/task-todo-done/": "https://doc.iocoder.cn/bpm/task-todo-done/",
+    "https://doc.iocoder.cn/bpm/use-bpm-form": "https://doc.iocoder.cn/bpm/use-bpm-form/",
+    "http://doc.iocoder.cn/bpm/use-bpm-form/": "https://doc.iocoder.cn/bpm/use-bpm-form/",
+    "https://doc.iocoder.cn/bpm/use-business-form": "https://doc.iocoder.cn/bpm/use-business-form/",
+    "http://doc.iocoder.cn/bpm/use-business-form/": "https://doc.iocoder.cn/bpm/use-business-form/",
+    "https://doc.iocoder.cn/captcha": "https://doc.iocoder.cn/captcha/",
+    "http://doc.iocoder.cn/captcha/": "https://doc.iocoder.cn/captcha/",
+    "https://doc.iocoder.cn/changelog/2.0.0": "https://doc.iocoder.cn/changelog/2.0.0/",
+    "http://doc.iocoder.cn/changelog/2.0.0/": "https://doc.iocoder.cn/changelog/2.0.0/",
+    "https://doc.iocoder.cn/changelog/2.0.1": "https://doc.iocoder.cn/changelog/2.0.1/",
+    "http://doc.iocoder.cn/changelog/2.0.1/": "https://doc.iocoder.cn/changelog/2.0.1/",
+    "https://doc.iocoder.cn/changelog/2.1.0": "https://doc.iocoder.cn/changelog/2.1.0/",
+    "http://doc.iocoder.cn/changelog/2.1.0/": "https://doc.iocoder.cn/changelog/2.1.0/",
+    "https://doc.iocoder.cn/changelog/2.2.0": "https://doc.iocoder.cn/changelog/2.2.0/",
+    "http://doc.iocoder.cn/changelog/2.2.0/": "https://doc.iocoder.cn/changelog/2.2.0/",
+    "https://doc.iocoder.cn/changelog/2.3.0": "https://doc.iocoder.cn/changelog/2.3.0/",
+    "http://doc.iocoder.cn/changelog/2.3.0/": "https://doc.iocoder.cn/changelog/2.3.0/",
+    "https://doc.iocoder.cn/changelog/2.4.0": "https://doc.iocoder.cn/changelog/2.4.0/",
+    "http://doc.iocoder.cn/changelog/2.4.0/": "https://doc.iocoder.cn/changelog/2.4.0/",
+    "https://doc.iocoder.cn/changelog/2.4.1": "https://doc.iocoder.cn/changelog/2.4.1/",
+    "http://doc.iocoder.cn/changelog/2.4.1/": "https://doc.iocoder.cn/changelog/2.4.1/",
+    "https://doc.iocoder.cn/changelog/2.4.2": "https://doc.iocoder.cn/changelog/2.4.2/",
+    "http://doc.iocoder.cn/changelog/2.4.2/": "https://doc.iocoder.cn/changelog/2.4.2/",
+    "https://doc.iocoder.cn/changelog/2.5.0": "https://doc.iocoder.cn/changelog/2.5.0/",
+    "http://doc.iocoder.cn/changelog/2.5.0/": "https://doc.iocoder.cn/changelog/2.5.0/",
+    "https://doc.iocoder.cn/changelog/2.6.0": "https://doc.iocoder.cn/changelog/2.6.0/",
+    "http://doc.iocoder.cn/changelog/2.6.0/": "https://doc.iocoder.cn/changelog/2.6.0/",
+    "https://doc.iocoder.cn/changelog/2.6.1": "https://doc.iocoder.cn/changelog/2.6.1/",
+    "http://doc.iocoder.cn/changelog/2.6.1/": "https://doc.iocoder.cn/changelog/2.6.1/",
+    "https://doc.iocoder.cn/changelog/2025-08": "https://doc.iocoder.cn/changelog/2025-08/",
+    "http://doc.iocoder.cn/changelog/2025-08/": "https://doc.iocoder.cn/changelog/2025-08/",
+    "https://doc.iocoder.cn/changelog/2025-09": "https://doc.iocoder.cn/changelog/2025-09/",
+    "http://doc.iocoder.cn/changelog/2025-09/": "https://doc.iocoder.cn/changelog/2025-09/",
+    "https://doc.iocoder.cn/changelog/2025-10": "https://doc.iocoder.cn/changelog/2025-10/",
+    "http://doc.iocoder.cn/changelog/2025-10/": "https://doc.iocoder.cn/changelog/2025-10/",
+    "https://doc.iocoder.cn/changelog/2025-11": "https://doc.iocoder.cn/changelog/2025-11/",
+    "http://doc.iocoder.cn/changelog/2025-11/": "https://doc.iocoder.cn/changelog/2025-11/",
+    "https://doc.iocoder.cn/changelog/2025-12": "https://doc.iocoder.cn/changelog/2025-12/",
+    "http://doc.iocoder.cn/changelog/2025-12/": "https://doc.iocoder.cn/changelog/2025-12/",
+    "https://doc.iocoder.cn/changelog/2026-01": "https://doc.iocoder.cn/changelog/2026-01/",
+    "http://doc.iocoder.cn/changelog/2026-01/": "https://doc.iocoder.cn/changelog/2026-01/",
+    "https://doc.iocoder.cn/changelog/2026-03": "https://doc.iocoder.cn/changelog/2026-03/",
+    "http://doc.iocoder.cn/changelog/2026-03/": "https://doc.iocoder.cn/changelog/2026-03/",
+    "https://doc.iocoder.cn/changelog/2026-04": "https://doc.iocoder.cn/changelog/2026-04/",
+    "http://doc.iocoder.cn/changelog/2026-04/": "https://doc.iocoder.cn/changelog/2026-04/",
+    "https://doc.iocoder.cn/changelog/2026-05": "https://doc.iocoder.cn/changelog/2026-05/",
+    "http://doc.iocoder.cn/changelog/2026-05/": "https://doc.iocoder.cn/changelog/2026-05/",
+    "https://doc.iocoder.cn/changelog/2026-06": "https://doc.iocoder.cn/changelog/2026-06/",
+    "http://doc.iocoder.cn/changelog/2026-06/": "https://doc.iocoder.cn/changelog/2026-06/",
+    "https://doc.iocoder.cn/changelog/2026-07": "https://doc.iocoder.cn/changelog/2026-07/",
+    "http://doc.iocoder.cn/changelog/2026-07/": "https://doc.iocoder.cn/changelog/2026-07/",
+    "https://doc.iocoder.cn/config-center": "https://doc.iocoder.cn/config-center/",
+    "http://doc.iocoder.cn/config-center/": "https://doc.iocoder.cn/config-center/",
+    "https://doc.iocoder.cn/crm-preview": "https://doc.iocoder.cn/crm-preview/",
+    "http://doc.iocoder.cn/crm-preview/": "https://doc.iocoder.cn/crm-preview/",
+    "https://doc.iocoder.cn/crm/build": "https://doc.iocoder.cn/crm/build/",
+    "http://doc.iocoder.cn/crm/build/": "https://doc.iocoder.cn/crm/build/",
+    "https://doc.iocoder.cn/crm/business": "https://doc.iocoder.cn/crm/business/",
+    "http://doc.iocoder.cn/crm/business/": "https://doc.iocoder.cn/crm/business/",
+    "https://doc.iocoder.cn/crm/clue": "https://doc.iocoder.cn/crm/clue/",
+    "http://doc.iocoder.cn/crm/clue/": "https://doc.iocoder.cn/crm/clue/",
+    "https://doc.iocoder.cn/crm/contract": "https://doc.iocoder.cn/crm/contract/",
+    "http://doc.iocoder.cn/crm/contract/": "https://doc.iocoder.cn/crm/contract/",
+    "https://doc.iocoder.cn/crm/customer": "https://doc.iocoder.cn/crm/customer/",
+    "http://doc.iocoder.cn/crm/customer/": "https://doc.iocoder.cn/crm/customer/",
+    "https://doc.iocoder.cn/crm/follow-up": "https://doc.iocoder.cn/crm/follow-up/",
+    "http://doc.iocoder.cn/crm/follow-up/": "https://doc.iocoder.cn/crm/follow-up/",
+    "https://doc.iocoder.cn/crm/mobile": "https://doc.iocoder.cn/crm/mobile/",
+    "http://doc.iocoder.cn/crm/mobile/": "https://doc.iocoder.cn/crm/mobile/",
+    "https://doc.iocoder.cn/crm/permission": "https://doc.iocoder.cn/crm/permission/",
+    "http://doc.iocoder.cn/crm/permission/": "https://doc.iocoder.cn/crm/permission/",
+    "https://doc.iocoder.cn/crm/product": "https://doc.iocoder.cn/crm/product/",
+    "http://doc.iocoder.cn/crm/product/": "https://doc.iocoder.cn/crm/product/",
+    "https://doc.iocoder.cn/crm/receivable": "https://doc.iocoder.cn/crm/receivable/",
+    "http://doc.iocoder.cn/crm/receivable/": "https://doc.iocoder.cn/crm/receivable/",
+    "https://doc.iocoder.cn/data-permission": "https://doc.iocoder.cn/data-permission/",
+    "http://doc.iocoder.cn/data-permission/": "https://doc.iocoder.cn/data-permission/",
+    "https://doc.iocoder.cn/db-doc": "https://doc.iocoder.cn/db-doc/",
+    "http://doc.iocoder.cn/db-doc/": "https://doc.iocoder.cn/db-doc/",
+    "https://doc.iocoder.cn/delete-code": "https://doc.iocoder.cn/delete-code/",
+    "http://doc.iocoder.cn/delete-code/": "https://doc.iocoder.cn/delete-code/",
+    "https://doc.iocoder.cn/deployment-1panel": "https://doc.iocoder.cn/deployment-1panel/",
+    "http://doc.iocoder.cn/deployment-1panel/": "https://doc.iocoder.cn/deployment-1panel/",
+    "https://doc.iocoder.cn/deployment-baota": "https://doc.iocoder.cn/deployment-baota/",
+    "http://doc.iocoder.cn/deployment-baota/": "https://doc.iocoder.cn/deployment-baota/",
+    "https://doc.iocoder.cn/deployment-docker": "https://doc.iocoder.cn/deployment-docker/",
+    "http://doc.iocoder.cn/deployment-docker/": "https://doc.iocoder.cn/deployment-docker/",
+    "https://doc.iocoder.cn/deployment-jenkins": "https://doc.iocoder.cn/deployment-jenkins/",
+    "http://doc.iocoder.cn/deployment-jenkins/": "https://doc.iocoder.cn/deployment-jenkins/",
+    "https://doc.iocoder.cn/deployment-linux": "https://doc.iocoder.cn/deployment-linux/",
+    "http://doc.iocoder.cn/deployment-linux/": "https://doc.iocoder.cn/deployment-linux/",
+    "https://doc.iocoder.cn/deployment-war": "https://doc.iocoder.cn/deployment-war/",
+    "http://doc.iocoder.cn/deployment-war/": "https://doc.iocoder.cn/deployment-war/",
+    "https://doc.iocoder.cn/desensitize": "https://doc.iocoder.cn/desensitize/",
+    "http://doc.iocoder.cn/desensitize/": "https://doc.iocoder.cn/desensitize/",
+    "https://doc.iocoder.cn/dev-env": "https://doc.iocoder.cn/dev-env/",
+    "http://doc.iocoder.cn/dev-env/": "https://doc.iocoder.cn/dev-env/",
+    "https://doc.iocoder.cn/dev-hot-swap": "https://doc.iocoder.cn/dev-hot-swap/",
+    "http://doc.iocoder.cn/dev-hot-swap/": "https://doc.iocoder.cn/dev-hot-swap/",
+    "https://doc.iocoder.cn/distributed-lock": "https://doc.iocoder.cn/distributed-lock/",
+    "http://doc.iocoder.cn/distributed-lock/": "https://doc.iocoder.cn/distributed-lock/",
+    "https://doc.iocoder.cn/dynamic-datasource": "https://doc.iocoder.cn/dynamic-datasource/",
+    "http://doc.iocoder.cn/dynamic-datasource/": "https://doc.iocoder.cn/dynamic-datasource/",
+    "https://doc.iocoder.cn/erp-preview": "https://doc.iocoder.cn/erp-preview/",
+    "http://doc.iocoder.cn/erp-preview/": "https://doc.iocoder.cn/erp-preview/",
+    "https://doc.iocoder.cn/erp/build": "https://doc.iocoder.cn/erp/build/",
+    "http://doc.iocoder.cn/erp/build/": "https://doc.iocoder.cn/erp/build/",
+    "https://doc.iocoder.cn/erp/mobile": "https://doc.iocoder.cn/erp/mobile/",
+    "http://doc.iocoder.cn/erp/mobile/": "https://doc.iocoder.cn/erp/mobile/",
+    "https://doc.iocoder.cn/erp/product": "https://doc.iocoder.cn/erp/product/",
+    "http://doc.iocoder.cn/erp/product/": "https://doc.iocoder.cn/erp/product/",
+    "https://doc.iocoder.cn/erp/purchase": "https://doc.iocoder.cn/erp/purchase/",
+    "http://doc.iocoder.cn/erp/purchase/": "https://doc.iocoder.cn/erp/purchase/",
+    "https://doc.iocoder.cn/erp/sale": "https://doc.iocoder.cn/erp/sale/",
+    "http://doc.iocoder.cn/erp/sale/": "https://doc.iocoder.cn/erp/sale/",
+    "https://doc.iocoder.cn/erp/stock-in-out": "https://doc.iocoder.cn/erp/stock-in-out/",
+    "http://doc.iocoder.cn/erp/stock-in-out/": "https://doc.iocoder.cn/erp/stock-in-out/",
+    "https://doc.iocoder.cn/erp/stock-move-check": "https://doc.iocoder.cn/erp/stock-move-check/",
+    "http://doc.iocoder.cn/erp/stock-move-check/": "https://doc.iocoder.cn/erp/stock-move-check/",
+    "https://doc.iocoder.cn/erp/stock": "https://doc.iocoder.cn/erp/stock/",
+    "http://doc.iocoder.cn/erp/stock/": "https://doc.iocoder.cn/erp/stock/",
+    "https://doc.iocoder.cn/excel-import-and-export": "https://doc.iocoder.cn/excel-import-and-export/",
+    "http://doc.iocoder.cn/excel-import-and-export/": "https://doc.iocoder.cn/excel-import-and-export/",
+    "https://doc.iocoder.cn/exception": "https://doc.iocoder.cn/exception/",
+    "http://doc.iocoder.cn/exception/": "https://doc.iocoder.cn/exception/",
+    "https://doc.iocoder.cn/feature": "https://doc.iocoder.cn/feature/",
+    "http://doc.iocoder.cn/feature/": "https://doc.iocoder.cn/feature/",
+    "https://doc.iocoder.cn/file": "https://doc.iocoder.cn/file/",
+    "http://doc.iocoder.cn/file/": "https://doc.iocoder.cn/file/",
+    "https://doc.iocoder.cn/http-sign": "https://doc.iocoder.cn/http-sign/",
+    "http://doc.iocoder.cn/http-sign/": "https://doc.iocoder.cn/http-sign/",
+    "https://doc.iocoder.cn/https": "https://doc.iocoder.cn/https/",
+    "http://doc.iocoder.cn/https/": "https://doc.iocoder.cn/https/",
+    "https://doc.iocoder.cn/idempotent": "https://doc.iocoder.cn/idempotent/",
+    "http://doc.iocoder.cn/idempotent/": "https://doc.iocoder.cn/idempotent/",
+    "https://doc.iocoder.cn/im-preview": "https://doc.iocoder.cn/im-preview/",
+    "http://doc.iocoder.cn/im-preview/": "https://doc.iocoder.cn/im-preview/",
+    "https://doc.iocoder.cn/im/build": "https://doc.iocoder.cn/im/build/",
+    "http://doc.iocoder.cn/im/build/": "https://doc.iocoder.cn/im/build/",
+    "https://doc.iocoder.cn/im/channel": "https://doc.iocoder.cn/im/channel/",
+    "http://doc.iocoder.cn/im/channel/": "https://doc.iocoder.cn/im/channel/",
+    "https://doc.iocoder.cn/im/face": "https://doc.iocoder.cn/im/face/",
+    "http://doc.iocoder.cn/im/face/": "https://doc.iocoder.cn/im/face/",
+    "https://doc.iocoder.cn/im/friend": "https://doc.iocoder.cn/im/friend/",
+    "http://doc.iocoder.cn/im/friend/": "https://doc.iocoder.cn/im/friend/",
+    "https://doc.iocoder.cn/im/group": "https://doc.iocoder.cn/im/group/",
+    "http://doc.iocoder.cn/im/group/": "https://doc.iocoder.cn/im/group/",
+    "https://doc.iocoder.cn/im/message": "https://doc.iocoder.cn/im/message/",
+    "http://doc.iocoder.cn/im/message/": "https://doc.iocoder.cn/im/message/",
+    "https://doc.iocoder.cn/im/mobile": "https://doc.iocoder.cn/im/mobile/",
+    "http://doc.iocoder.cn/im/mobile/": "https://doc.iocoder.cn/im/mobile/",
+    "https://doc.iocoder.cn/im/rtc": "https://doc.iocoder.cn/im/rtc/",
+    "http://doc.iocoder.cn/im/rtc/": "https://doc.iocoder.cn/im/rtc/",
+    "https://doc.iocoder.cn/im/websocket": "https://doc.iocoder.cn/im/websocket/",
+    "http://doc.iocoder.cn/im/websocket/": "https://doc.iocoder.cn/im/websocket/",
+    "https://doc.iocoder.cn/interview": "https://doc.iocoder.cn/interview/",
+    "http://doc.iocoder.cn/interview/": "https://doc.iocoder.cn/interview/",
+    "https://doc.iocoder.cn/intro": "https://doc.iocoder.cn/intro/",
+    "http://doc.iocoder.cn/intro/": "https://doc.iocoder.cn/intro/",
+    "https://doc.iocoder.cn/iot/alert-config": "https://doc.iocoder.cn/iot/alert-config/",
+    "http://doc.iocoder.cn/iot/alert-config/": "https://doc.iocoder.cn/iot/alert-config/",
+    "https://doc.iocoder.cn/iot/build": "https://doc.iocoder.cn/iot/build/",
+    "http://doc.iocoder.cn/iot/build/": "https://doc.iocoder.cn/iot/build/",
+    "https://doc.iocoder.cn/iot/data-rule": "https://doc.iocoder.cn/iot/data-rule/",
+    "http://doc.iocoder.cn/iot/data-rule/": "https://doc.iocoder.cn/iot/data-rule/",
+    "https://doc.iocoder.cn/iot/device-register": "https://doc.iocoder.cn/iot/device-register/",
+    "http://doc.iocoder.cn/iot/device-register/": "https://doc.iocoder.cn/iot/device-register/",
+    "https://doc.iocoder.cn/iot/device": "https://doc.iocoder.cn/iot/device/",
+    "http://doc.iocoder.cn/iot/device/": "https://doc.iocoder.cn/iot/device/",
+    "https://doc.iocoder.cn/iot/gateway-sub-device": "https://doc.iocoder.cn/iot/gateway-sub-device/",
+    "http://doc.iocoder.cn/iot/gateway-sub-device/": "https://doc.iocoder.cn/iot/gateway-sub-device/",
+    "https://doc.iocoder.cn/iot/mobile": "https://doc.iocoder.cn/iot/mobile/",
+    "http://doc.iocoder.cn/iot/mobile/": "https://doc.iocoder.cn/iot/mobile/",
+    "https://doc.iocoder.cn/iot/ota": "https://doc.iocoder.cn/iot/ota/",
+    "http://doc.iocoder.cn/iot/ota/": "https://doc.iocoder.cn/iot/ota/",
+    "https://doc.iocoder.cn/iot/product": "https://doc.iocoder.cn/iot/product/",
+    "http://doc.iocoder.cn/iot/product/": "https://doc.iocoder.cn/iot/product/",
+    "https://doc.iocoder.cn/iot/protocol-coap": "https://doc.iocoder.cn/iot/protocol-coap/",
+    "http://doc.iocoder.cn/iot/protocol-coap/": "https://doc.iocoder.cn/iot/protocol-coap/",
+    "https://doc.iocoder.cn/iot/protocol-custom": "https://doc.iocoder.cn/iot/protocol-custom/",
+    "http://doc.iocoder.cn/iot/protocol-custom/": "https://doc.iocoder.cn/iot/protocol-custom/",
+    "https://doc.iocoder.cn/iot/protocol-emqx": "https://doc.iocoder.cn/iot/protocol-emqx/",
+    "http://doc.iocoder.cn/iot/protocol-emqx/": "https://doc.iocoder.cn/iot/protocol-emqx/",
+    "https://doc.iocoder.cn/iot/protocol-http": "https://doc.iocoder.cn/iot/protocol-http/",
+    "http://doc.iocoder.cn/iot/protocol-http/": "https://doc.iocoder.cn/iot/protocol-http/",
+    "https://doc.iocoder.cn/iot/protocol-modbus-client": "https://doc.iocoder.cn/iot/protocol-modbus-client/",
+    "http://doc.iocoder.cn/iot/protocol-modbus-client/": "https://doc.iocoder.cn/iot/protocol-modbus-client/",
+    "https://doc.iocoder.cn/iot/protocol-modbus-server": "https://doc.iocoder.cn/iot/protocol-modbus-server/",
+    "http://doc.iocoder.cn/iot/protocol-modbus-server/": "https://doc.iocoder.cn/iot/protocol-modbus-server/",
+    "https://doc.iocoder.cn/iot/protocol-mqtt": "https://doc.iocoder.cn/iot/protocol-mqtt/",
+    "http://doc.iocoder.cn/iot/protocol-mqtt/": "https://doc.iocoder.cn/iot/protocol-mqtt/",
+    "https://doc.iocoder.cn/iot/protocol-overview": "https://doc.iocoder.cn/iot/protocol-overview/",
+    "http://doc.iocoder.cn/iot/protocol-overview/": "https://doc.iocoder.cn/iot/protocol-overview/",
+    "https://doc.iocoder.cn/iot/protocol-tcp": "https://doc.iocoder.cn/iot/protocol-tcp/",
+    "http://doc.iocoder.cn/iot/protocol-tcp/": "https://doc.iocoder.cn/iot/protocol-tcp/",
+    "https://doc.iocoder.cn/iot/protocol-udp": "https://doc.iocoder.cn/iot/protocol-udp/",
+    "http://doc.iocoder.cn/iot/protocol-udp/": "https://doc.iocoder.cn/iot/protocol-udp/",
+    "https://doc.iocoder.cn/iot/protocol-websocket": "https://doc.iocoder.cn/iot/protocol-websocket/",
+    "http://doc.iocoder.cn/iot/protocol-websocket/": "https://doc.iocoder.cn/iot/protocol-websocket/",
+    "https://doc.iocoder.cn/iot/scene-rule": "https://doc.iocoder.cn/iot/scene-rule/",
+    "http://doc.iocoder.cn/iot/scene-rule/": "https://doc.iocoder.cn/iot/scene-rule/",
+    "https://doc.iocoder.cn/iot/thing-model": "https://doc.iocoder.cn/iot/thing-model/",
+    "http://doc.iocoder.cn/iot/thing-model/": "https://doc.iocoder.cn/iot/thing-model/",
+    "https://doc.iocoder.cn/job": "https://doc.iocoder.cn/job/",
+    "http://doc.iocoder.cn/job/": "https://doc.iocoder.cn/job/",
+    "https://doc.iocoder.cn/local-cache": "https://doc.iocoder.cn/local-cache/",
+    "http://doc.iocoder.cn/local-cache/": "https://doc.iocoder.cn/local-cache/",
+    "https://doc.iocoder.cn/mail": "https://doc.iocoder.cn/mail/",
+    "http://doc.iocoder.cn/mail/": "https://doc.iocoder.cn/mail/",
+    "https://doc.iocoder.cn/mall-preview": "https://doc.iocoder.cn/mall-preview/",
+    "http://doc.iocoder.cn/mall-preview/": "https://doc.iocoder.cn/mall-preview/",
+    "https://doc.iocoder.cn/mall/admin-mobile": "https://doc.iocoder.cn/mall/admin-mobile/",
+    "http://doc.iocoder.cn/mall/admin-mobile/": "https://doc.iocoder.cn/mall/admin-mobile/",
+    "https://doc.iocoder.cn/mall/build": "https://doc.iocoder.cn/mall/build/",
+    "http://doc.iocoder.cn/mall/build/": "https://doc.iocoder.cn/mall/build/",
+    "https://doc.iocoder.cn/mall/diy": "https://doc.iocoder.cn/mall/diy/",
+    "http://doc.iocoder.cn/mall/diy/": "https://doc.iocoder.cn/mall/diy/",
+    "https://doc.iocoder.cn/mall/kefu": "https://doc.iocoder.cn/mall/kefu/",
+    "http://doc.iocoder.cn/mall/kefu/": "https://doc.iocoder.cn/mall/kefu/",
+    "https://doc.iocoder.cn/mall/point-activity": "https://doc.iocoder.cn/mall/point-activity/",
+    "http://doc.iocoder.cn/mall/point-activity/": "https://doc.iocoder.cn/mall/point-activity/",
+    "https://doc.iocoder.cn/mall/product-category": "https://doc.iocoder.cn/mall/product-category/",
+    "http://doc.iocoder.cn/mall/product-category/": "https://doc.iocoder.cn/mall/product-category/",
+    "https://doc.iocoder.cn/mall/product-comment": "https://doc.iocoder.cn/mall/product-comment/",
+    "http://doc.iocoder.cn/mall/product-comment/": "https://doc.iocoder.cn/mall/product-comment/",
+    "https://doc.iocoder.cn/mall/product-property": "https://doc.iocoder.cn/mall/product-property/",
+    "http://doc.iocoder.cn/mall/product-property/": "https://doc.iocoder.cn/mall/product-property/",
+    "https://doc.iocoder.cn/mall/product-spu-sku": "https://doc.iocoder.cn/mall/product-spu-sku/",
+    "http://doc.iocoder.cn/mall/product-spu-sku/": "https://doc.iocoder.cn/mall/product-spu-sku/",
+    "https://doc.iocoder.cn/mall/promotion-bargain": "https://doc.iocoder.cn/mall/promotion-bargain/",
+    "http://doc.iocoder.cn/mall/promotion-bargain/": "https://doc.iocoder.cn/mall/promotion-bargain/",
+    "https://doc.iocoder.cn/mall/promotion-combination": "https://doc.iocoder.cn/mall/promotion-combination/",
+    "http://doc.iocoder.cn/mall/promotion-combination/": "https://doc.iocoder.cn/mall/promotion-combination/",
+    "https://doc.iocoder.cn/mall/promotion-content": "https://doc.iocoder.cn/mall/promotion-content/",
+    "http://doc.iocoder.cn/mall/promotion-content/": "https://doc.iocoder.cn/mall/promotion-content/",
+    "https://doc.iocoder.cn/mall/promotion-coupon": "https://doc.iocoder.cn/mall/promotion-coupon/",
+    "http://doc.iocoder.cn/mall/promotion-coupon/": "https://doc.iocoder.cn/mall/promotion-coupon/",
+    "https://doc.iocoder.cn/mall/promotion-discount": "https://doc.iocoder.cn/mall/promotion-discount/",
+    "http://doc.iocoder.cn/mall/promotion-discount/": "https://doc.iocoder.cn/mall/promotion-discount/",
+    "https://doc.iocoder.cn/mall/promotion-record": "https://doc.iocoder.cn/mall/promotion-record/",
+    "http://doc.iocoder.cn/mall/promotion-record/": "https://doc.iocoder.cn/mall/promotion-record/",
+    "https://doc.iocoder.cn/mall/promotion-seckill": "https://doc.iocoder.cn/mall/promotion-seckill/",
+    "http://doc.iocoder.cn/mall/promotion-seckill/": "https://doc.iocoder.cn/mall/promotion-seckill/",
+    "https://doc.iocoder.cn/mall/statistics": "https://doc.iocoder.cn/mall/statistics/",
+    "http://doc.iocoder.cn/mall/statistics/": "https://doc.iocoder.cn/mall/statistics/",
+    "https://doc.iocoder.cn/mall/trade-aftersale": "https://doc.iocoder.cn/mall/trade-aftersale/",
+    "http://doc.iocoder.cn/mall/trade-aftersale/": "https://doc.iocoder.cn/mall/trade-aftersale/",
+    "https://doc.iocoder.cn/mall/trade-brokerage": "https://doc.iocoder.cn/mall/trade-brokerage/",
+    "http://doc.iocoder.cn/mall/trade-brokerage/": "https://doc.iocoder.cn/mall/trade-brokerage/",
+    "https://doc.iocoder.cn/mall/trade-cart": "https://doc.iocoder.cn/mall/trade-cart/",
+    "http://doc.iocoder.cn/mall/trade-cart/": "https://doc.iocoder.cn/mall/trade-cart/",
+    "https://doc.iocoder.cn/mall/trade-delivery-express": "https://doc.iocoder.cn/mall/trade-delivery-express/",
+    "http://doc.iocoder.cn/mall/trade-delivery-express/": "https://doc.iocoder.cn/mall/trade-delivery-express/",
+    "https://doc.iocoder.cn/mall/trade-delivery-pickup": "https://doc.iocoder.cn/mall/trade-delivery-pickup/",
+    "http://doc.iocoder.cn/mall/trade-delivery-pickup/": "https://doc.iocoder.cn/mall/trade-delivery-pickup/",
+    "https://doc.iocoder.cn/mall/trade-order": "https://doc.iocoder.cn/mall/trade-order/",
+    "http://doc.iocoder.cn/mall/trade-order/": "https://doc.iocoder.cn/mall/trade-order/",
+    "https://doc.iocoder.cn/member/build": "https://doc.iocoder.cn/member/build/",
+    "http://doc.iocoder.cn/member/build/": "https://doc.iocoder.cn/member/build/",
+    "https://doc.iocoder.cn/member/level": "https://doc.iocoder.cn/member/level/",
+    "http://doc.iocoder.cn/member/level/": "https://doc.iocoder.cn/member/level/",
+    "https://doc.iocoder.cn/member/mobile": "https://doc.iocoder.cn/member/mobile/",
+    "http://doc.iocoder.cn/member/mobile/": "https://doc.iocoder.cn/member/mobile/",
+    "https://doc.iocoder.cn/member/user": "https://doc.iocoder.cn/member/user/",
+    "http://doc.iocoder.cn/member/user/": "https://doc.iocoder.cn/member/user/",
+    "https://doc.iocoder.cn/member/weixin-lite-login": "https://doc.iocoder.cn/member/weixin-lite-login/",
+    "http://doc.iocoder.cn/member/weixin-lite-login/": "https://doc.iocoder.cn/member/weixin-lite-login/",
+    "https://doc.iocoder.cn/member/weixin-lite-qrcode": "https://doc.iocoder.cn/member/weixin-lite-qrcode/",
+    "http://doc.iocoder.cn/member/weixin-lite-qrcode/": "https://doc.iocoder.cn/member/weixin-lite-qrcode/",
+    "https://doc.iocoder.cn/member/weixin-lite-subscribe-message": "https://doc.iocoder.cn/member/weixin-lite-subscribe-message/",
+    "http://doc.iocoder.cn/member/weixin-lite-subscribe-message/": "https://doc.iocoder.cn/member/weixin-lite-subscribe-message/",
+    "https://doc.iocoder.cn/member/weixin-mp-login": "https://doc.iocoder.cn/member/weixin-mp-login/",
+    "http://doc.iocoder.cn/member/weixin-mp-login/": "https://doc.iocoder.cn/member/weixin-mp-login/",
+    "https://doc.iocoder.cn/mes-preview": "https://doc.iocoder.cn/mes-preview/",
+    "http://doc.iocoder.cn/mes-preview/": "https://doc.iocoder.cn/mes-preview/",
+    "https://doc.iocoder.cn/mes/build": "https://doc.iocoder.cn/mes/build/",
+    "http://doc.iocoder.cn/mes/build/": "https://doc.iocoder.cn/mes/build/",
+    "https://doc.iocoder.cn/mes/cal/calendar": "https://doc.iocoder.cn/mes/cal/calendar/",
+    "http://doc.iocoder.cn/mes/cal/calendar/": "https://doc.iocoder.cn/mes/cal/calendar/",
+    "https://doc.iocoder.cn/mes/cal/team": "https://doc.iocoder.cn/mes/cal/team/",
+    "http://doc.iocoder.cn/mes/cal/team/": "https://doc.iocoder.cn/mes/cal/team/",
+    "https://doc.iocoder.cn/mes/dv/check-plan": "https://doc.iocoder.cn/mes/dv/check-plan/",
+    "http://doc.iocoder.cn/mes/dv/check-plan/": "https://doc.iocoder.cn/mes/dv/check-plan/",
+    "https://doc.iocoder.cn/mes/dv/check-record": "https://doc.iocoder.cn/mes/dv/check-record/",
+    "http://doc.iocoder.cn/mes/dv/check-record/": "https://doc.iocoder.cn/mes/dv/check-record/",
+    "https://doc.iocoder.cn/mes/dv/device": "https://doc.iocoder.cn/mes/dv/device/",
+    "http://doc.iocoder.cn/mes/dv/device/": "https://doc.iocoder.cn/mes/dv/device/",
+    "https://doc.iocoder.cn/mes/md/autocode": "https://doc.iocoder.cn/mes/md/autocode/",
+    "http://doc.iocoder.cn/mes/md/autocode/": "https://doc.iocoder.cn/mes/md/autocode/",
+    "https://doc.iocoder.cn/mes/md/client-vendor": "https://doc.iocoder.cn/mes/md/client-vendor/",
+    "http://doc.iocoder.cn/mes/md/client-vendor/": "https://doc.iocoder.cn/mes/md/client-vendor/",
+    "https://doc.iocoder.cn/mes/md/product": "https://doc.iocoder.cn/mes/md/product/",
+    "http://doc.iocoder.cn/mes/md/product/": "https://doc.iocoder.cn/mes/md/product/",
+    "https://doc.iocoder.cn/mes/md/workshop": "https://doc.iocoder.cn/mes/md/workshop/",
+    "http://doc.iocoder.cn/mes/md/workshop/": "https://doc.iocoder.cn/mes/md/workshop/",
+    "https://doc.iocoder.cn/mes/mobile": "https://doc.iocoder.cn/mes/mobile/",
+    "http://doc.iocoder.cn/mes/mobile/": "https://doc.iocoder.cn/mes/mobile/",
+    "https://doc.iocoder.cn/mes/pro/andon": "https://doc.iocoder.cn/mes/pro/andon/",
+    "http://doc.iocoder.cn/mes/pro/andon/": "https://doc.iocoder.cn/mes/pro/andon/",
+    "https://doc.iocoder.cn/mes/pro/feedback": "https://doc.iocoder.cn/mes/pro/feedback/",
+    "http://doc.iocoder.cn/mes/pro/feedback/": "https://doc.iocoder.cn/mes/pro/feedback/",
+    "https://doc.iocoder.cn/mes/pro/process-route": "https://doc.iocoder.cn/mes/pro/process-route/",
+    "http://doc.iocoder.cn/mes/pro/process-route/": "https://doc.iocoder.cn/mes/pro/process-route/",
+    "https://doc.iocoder.cn/mes/pro/schedule-card": "https://doc.iocoder.cn/mes/pro/schedule-card/",
+    "http://doc.iocoder.cn/mes/pro/schedule-card/": "https://doc.iocoder.cn/mes/pro/schedule-card/",
+    "https://doc.iocoder.cn/mes/pro/work-order": "https://doc.iocoder.cn/mes/pro/work-order/",
+    "http://doc.iocoder.cn/mes/pro/work-order/": "https://doc.iocoder.cn/mes/pro/work-order/",
+    "https://doc.iocoder.cn/mes/pro/work-record": "https://doc.iocoder.cn/mes/pro/work-record/",
+    "http://doc.iocoder.cn/mes/pro/work-record/": "https://doc.iocoder.cn/mes/pro/work-record/",
+    "https://doc.iocoder.cn/mes/qc/base": "https://doc.iocoder.cn/mes/qc/base/",
+    "http://doc.iocoder.cn/mes/qc/base/": "https://doc.iocoder.cn/mes/qc/base/",
+    "https://doc.iocoder.cn/mes/qc/ipqc": "https://doc.iocoder.cn/mes/qc/ipqc/",
+    "http://doc.iocoder.cn/mes/qc/ipqc/": "https://doc.iocoder.cn/mes/qc/ipqc/",
+    "https://doc.iocoder.cn/mes/qc/iqc": "https://doc.iocoder.cn/mes/qc/iqc/",
+    "http://doc.iocoder.cn/mes/qc/iqc/": "https://doc.iocoder.cn/mes/qc/iqc/",
+    "https://doc.iocoder.cn/mes/qc/oqc": "https://doc.iocoder.cn/mes/qc/oqc/",
+    "http://doc.iocoder.cn/mes/qc/oqc/": "https://doc.iocoder.cn/mes/qc/oqc/",
+    "https://doc.iocoder.cn/mes/qc/pending-inspect": "https://doc.iocoder.cn/mes/qc/pending-inspect/",
+    "http://doc.iocoder.cn/mes/qc/pending-inspect/": "https://doc.iocoder.cn/mes/qc/pending-inspect/",
+    "https://doc.iocoder.cn/mes/qc/rqc": "https://doc.iocoder.cn/mes/qc/rqc/",
+    "http://doc.iocoder.cn/mes/qc/rqc/": "https://doc.iocoder.cn/mes/qc/rqc/",
+    "https://doc.iocoder.cn/mes/qc/template": "https://doc.iocoder.cn/mes/qc/template/",
+    "http://doc.iocoder.cn/mes/qc/template/": "https://doc.iocoder.cn/mes/qc/template/",
+    "https://doc.iocoder.cn/mes/tm/tool": "https://doc.iocoder.cn/mes/tm/tool/",
+    "http://doc.iocoder.cn/mes/tm/tool/": "https://doc.iocoder.cn/mes/tm/tool/",
+    "https://doc.iocoder.cn/mes/wm/issue-return": "https://doc.iocoder.cn/mes/wm/issue-return/",
+    "http://doc.iocoder.cn/mes/wm/issue-return/": "https://doc.iocoder.cn/mes/wm/issue-return/",
+    "https://doc.iocoder.cn/mes/wm/misc": "https://doc.iocoder.cn/mes/wm/misc/",
+    "http://doc.iocoder.cn/mes/wm/misc/": "https://doc.iocoder.cn/mes/wm/misc/",
+    "https://doc.iocoder.cn/mes/wm/outsource": "https://doc.iocoder.cn/mes/wm/outsource/",
+    "http://doc.iocoder.cn/mes/wm/outsource/": "https://doc.iocoder.cn/mes/wm/outsource/",
+    "https://doc.iocoder.cn/mes/wm/product-in": "https://doc.iocoder.cn/mes/wm/product-in/",
+    "http://doc.iocoder.cn/mes/wm/product-in/": "https://doc.iocoder.cn/mes/wm/product-in/",
+    "https://doc.iocoder.cn/mes/wm/purchase-in": "https://doc.iocoder.cn/mes/wm/purchase-in/",
+    "http://doc.iocoder.cn/mes/wm/purchase-in/": "https://doc.iocoder.cn/mes/wm/purchase-in/",
+    "https://doc.iocoder.cn/mes/wm/sales-out": "https://doc.iocoder.cn/mes/wm/sales-out/",
+    "http://doc.iocoder.cn/mes/wm/sales-out/": "https://doc.iocoder.cn/mes/wm/sales-out/",
+    "https://doc.iocoder.cn/mes/wm/stock": "https://doc.iocoder.cn/mes/wm/stock/",
+    "http://doc.iocoder.cn/mes/wm/stock/": "https://doc.iocoder.cn/mes/wm/stock/",
+    "https://doc.iocoder.cn/mes/wm/stocktaking": "https://doc.iocoder.cn/mes/wm/stocktaking/",
+    "http://doc.iocoder.cn/mes/wm/stocktaking/": "https://doc.iocoder.cn/mes/wm/stocktaking/",
+    "https://doc.iocoder.cn/mes/wm/transfer": "https://doc.iocoder.cn/mes/wm/transfer/",
+    "http://doc.iocoder.cn/mes/wm/transfer/": "https://doc.iocoder.cn/mes/wm/transfer/",
+    "https://doc.iocoder.cn/mes/wm/warehouse-setup": "https://doc.iocoder.cn/mes/wm/warehouse-setup/",
+    "http://doc.iocoder.cn/mes/wm/warehouse-setup/": "https://doc.iocoder.cn/mes/wm/warehouse-setup/",
+    "https://doc.iocoder.cn/message-queue/event": "https://doc.iocoder.cn/message-queue/event/",
+    "http://doc.iocoder.cn/message-queue/event/": "https://doc.iocoder.cn/message-queue/event/",
+    "https://doc.iocoder.cn/message-queue/kafka": "https://doc.iocoder.cn/message-queue/kafka/",
+    "http://doc.iocoder.cn/message-queue/kafka/": "https://doc.iocoder.cn/message-queue/kafka/",
+    "https://doc.iocoder.cn/message-queue/rabbitmq": "https://doc.iocoder.cn/message-queue/rabbitmq/",
+    "http://doc.iocoder.cn/message-queue/rabbitmq/": "https://doc.iocoder.cn/message-queue/rabbitmq/",
+    "https://doc.iocoder.cn/message-queue/redis": "https://doc.iocoder.cn/message-queue/redis/",
+    "http://doc.iocoder.cn/message-queue/redis/": "https://doc.iocoder.cn/message-queue/redis/",
+    "https://doc.iocoder.cn/message-queue/rocketmq": "https://doc.iocoder.cn/message-queue/rocketmq/",
+    "http://doc.iocoder.cn/message-queue/rocketmq/": "https://doc.iocoder.cn/message-queue/rocketmq/",
+    "https://doc.iocoder.cn/migrate-module": "https://doc.iocoder.cn/migrate-module/",
+    "http://doc.iocoder.cn/migrate-module/": "https://doc.iocoder.cn/migrate-module/",
+    "https://doc.iocoder.cn/module-new": "https://doc.iocoder.cn/module-new/",
+    "http://doc.iocoder.cn/module-new/": "https://doc.iocoder.cn/module-new/",
+    "https://doc.iocoder.cn/mp/account": "https://doc.iocoder.cn/mp/account/",
+    "http://doc.iocoder.cn/mp/account/": "https://doc.iocoder.cn/mp/account/",
+    "https://doc.iocoder.cn/mp/article": "https://doc.iocoder.cn/mp/article/",
+    "http://doc.iocoder.cn/mp/article/": "https://doc.iocoder.cn/mp/article/",
+    "https://doc.iocoder.cn/mp/auto-reply": "https://doc.iocoder.cn/mp/auto-reply/",
+    "http://doc.iocoder.cn/mp/auto-reply/": "https://doc.iocoder.cn/mp/auto-reply/",
+    "https://doc.iocoder.cn/mp/build": "https://doc.iocoder.cn/mp/build/",
+    "http://doc.iocoder.cn/mp/build/": "https://doc.iocoder.cn/mp/build/",
+    "https://doc.iocoder.cn/mp/material": "https://doc.iocoder.cn/mp/material/",
+    "http://doc.iocoder.cn/mp/material/": "https://doc.iocoder.cn/mp/material/",
+    "https://doc.iocoder.cn/mp/menu": "https://doc.iocoder.cn/mp/menu/",
+    "http://doc.iocoder.cn/mp/menu/": "https://doc.iocoder.cn/mp/menu/",
+    "https://doc.iocoder.cn/mp/message-template": "https://doc.iocoder.cn/mp/message-template/",
+    "http://doc.iocoder.cn/mp/message-template/": "https://doc.iocoder.cn/mp/message-template/",
+    "https://doc.iocoder.cn/mp/message": "https://doc.iocoder.cn/mp/message/",
+    "http://doc.iocoder.cn/mp/message/": "https://doc.iocoder.cn/mp/message/",
+    "https://doc.iocoder.cn/mp/mobile": "https://doc.iocoder.cn/mp/mobile/",
+    "http://doc.iocoder.cn/mp/mobile/": "https://doc.iocoder.cn/mp/mobile/",
+    "https://doc.iocoder.cn/mp/statistics": "https://doc.iocoder.cn/mp/statistics/",
+    "http://doc.iocoder.cn/mp/statistics/": "https://doc.iocoder.cn/mp/statistics/",
+    "https://doc.iocoder.cn/mp/tag": "https://doc.iocoder.cn/mp/tag/",
+    "http://doc.iocoder.cn/mp/tag/": "https://doc.iocoder.cn/mp/tag/",
+    "https://doc.iocoder.cn/mp/user": "https://doc.iocoder.cn/mp/user/",
+    "http://doc.iocoder.cn/mp/user/": "https://doc.iocoder.cn/mp/user/",
+    "https://doc.iocoder.cn/mybatis-pro": "https://doc.iocoder.cn/mybatis-pro/",
+    "http://doc.iocoder.cn/mybatis-pro/": "https://doc.iocoder.cn/mybatis-pro/",
+    "https://doc.iocoder.cn/mybatis": "https://doc.iocoder.cn/mybatis/",
+    "http://doc.iocoder.cn/mybatis/": "https://doc.iocoder.cn/mybatis/",
+    "https://doc.iocoder.cn/natapp": "https://doc.iocoder.cn/natapp/",
+    "http://doc.iocoder.cn/natapp/": "https://doc.iocoder.cn/natapp/",
+    "https://doc.iocoder.cn/new-feature": "https://doc.iocoder.cn/new-feature/",
+    "http://doc.iocoder.cn/new-feature/": "https://doc.iocoder.cn/new-feature/",
+    "https://doc.iocoder.cn/new-feature/admin-uniapp": "https://doc.iocoder.cn/new-feature/admin-uniapp/",
+    "http://doc.iocoder.cn/new-feature/admin-uniapp/": "https://doc.iocoder.cn/new-feature/admin-uniapp/",
+    "https://doc.iocoder.cn/new-feature/master-sub": "https://doc.iocoder.cn/new-feature/master-sub/",
+    "http://doc.iocoder.cn/new-feature/master-sub/": "https://doc.iocoder.cn/new-feature/master-sub/",
+    "https://doc.iocoder.cn/new-feature/tree": "https://doc.iocoder.cn/new-feature/tree/",
+    "http://doc.iocoder.cn/new-feature/tree/": "https://doc.iocoder.cn/new-feature/tree/",
+    "https://doc.iocoder.cn/notify": "https://doc.iocoder.cn/notify/",
+    "http://doc.iocoder.cn/notify/": "https://doc.iocoder.cn/notify/",
+    "https://doc.iocoder.cn/oauth2": "https://doc.iocoder.cn/oauth2/",
+    "http://doc.iocoder.cn/oauth2/": "https://doc.iocoder.cn/oauth2/",
+    "https://doc.iocoder.cn/page-feature": "https://doc.iocoder.cn/page-feature/",
+    "http://doc.iocoder.cn/page-feature/": "https://doc.iocoder.cn/page-feature/",
+    "https://doc.iocoder.cn/pay/alipay-pay-demo": "https://doc.iocoder.cn/pay/alipay-pay-demo/",
+    "http://doc.iocoder.cn/pay/alipay-pay-demo/": "https://doc.iocoder.cn/pay/alipay-pay-demo/",
+    "https://doc.iocoder.cn/pay/alipay-transfer-demo": "https://doc.iocoder.cn/pay/alipay-transfer-demo/",
+    "http://doc.iocoder.cn/pay/alipay-transfer-demo/": "https://doc.iocoder.cn/pay/alipay-transfer-demo/",
+    "https://doc.iocoder.cn/pay/build": "https://doc.iocoder.cn/pay/build/",
+    "http://doc.iocoder.cn/pay/build/": "https://doc.iocoder.cn/pay/build/",
+    "https://doc.iocoder.cn/pay/mobile": "https://doc.iocoder.cn/pay/mobile/",
+    "http://doc.iocoder.cn/pay/mobile/": "https://doc.iocoder.cn/pay/mobile/",
+    "https://doc.iocoder.cn/pay/mock": "https://doc.iocoder.cn/pay/mock/",
+    "http://doc.iocoder.cn/pay/mock/": "https://doc.iocoder.cn/pay/mock/",
+    "https://doc.iocoder.cn/pay/refund-demo": "https://doc.iocoder.cn/pay/refund-demo/",
+    "http://doc.iocoder.cn/pay/refund-demo/": "https://doc.iocoder.cn/pay/refund-demo/",
+    "https://doc.iocoder.cn/pay/wallet": "https://doc.iocoder.cn/pay/wallet/",
+    "http://doc.iocoder.cn/pay/wallet/": "https://doc.iocoder.cn/pay/wallet/",
+    "https://doc.iocoder.cn/pay/wx-lite-pay-demo": "https://doc.iocoder.cn/pay/wx-lite-pay-demo/",
+    "http://doc.iocoder.cn/pay/wx-lite-pay-demo/": "https://doc.iocoder.cn/pay/wx-lite-pay-demo/",
+    "https://doc.iocoder.cn/pay/wx-pub-pay-demo": "https://doc.iocoder.cn/pay/wx-pub-pay-demo/",
+    "http://doc.iocoder.cn/pay/wx-pub-pay-demo/": "https://doc.iocoder.cn/pay/wx-pub-pay-demo/",
+    "https://doc.iocoder.cn/pay/wx-transfer-demo": "https://doc.iocoder.cn/pay/wx-transfer-demo/",
+    "http://doc.iocoder.cn/pay/wx-transfer-demo/": "https://doc.iocoder.cn/pay/wx-transfer-demo/",
+    "https://doc.iocoder.cn/project-intro": "https://doc.iocoder.cn/project-intro/",
+    "http://doc.iocoder.cn/project-intro/": "https://doc.iocoder.cn/project-intro/",
+    "https://doc.iocoder.cn/project-rename": "https://doc.iocoder.cn/project-rename/",
+    "http://doc.iocoder.cn/project-rename/": "https://doc.iocoder.cn/project-rename/",
+    "https://doc.iocoder.cn/quick-start-front": "https://doc.iocoder.cn/quick-start-front/",
+    "http://doc.iocoder.cn/quick-start-front/": "https://doc.iocoder.cn/quick-start-front/",
+    "https://doc.iocoder.cn/quick-start": "https://doc.iocoder.cn/quick-start/",
+    "http://doc.iocoder.cn/quick-start/": "https://doc.iocoder.cn/quick-start/",
+    "https://doc.iocoder.cn/qun": "https://doc.iocoder.cn/qun/",
+    "http://doc.iocoder.cn/qun/": "https://doc.iocoder.cn/qun/",
+    "https://doc.iocoder.cn/rate-limiter": "https://doc.iocoder.cn/rate-limiter/",
+    "http://doc.iocoder.cn/rate-limiter/": "https://doc.iocoder.cn/rate-limiter/",
+    "https://doc.iocoder.cn/redis-cache": "https://doc.iocoder.cn/redis-cache/",
+    "http://doc.iocoder.cn/redis-cache/": "https://doc.iocoder.cn/redis-cache/",
+    "https://doc.iocoder.cn/remove-redis": "https://doc.iocoder.cn/remove-redis/",
+    "http://doc.iocoder.cn/remove-redis/": "https://doc.iocoder.cn/remove-redis/",
+    "https://doc.iocoder.cn/report": "https://doc.iocoder.cn/report/",
+    "http://doc.iocoder.cn/report/": "https://doc.iocoder.cn/report/",
+    "https://doc.iocoder.cn/report/screen": "https://doc.iocoder.cn/report/screen/",
+    "http://doc.iocoder.cn/report/screen/": "https://doc.iocoder.cn/report/screen/",
+    "https://doc.iocoder.cn/resource-permission": "https://doc.iocoder.cn/resource-permission/",
+    "http://doc.iocoder.cn/resource-permission/": "https://doc.iocoder.cn/resource-permission/",
+    "https://doc.iocoder.cn/saas-tenant": "https://doc.iocoder.cn/saas-tenant/",
+    "http://doc.iocoder.cn/saas-tenant/": "https://doc.iocoder.cn/saas-tenant/",
+    "https://doc.iocoder.cn/saas-tenant/dynamic": "https://doc.iocoder.cn/saas-tenant/dynamic/",
+    "http://doc.iocoder.cn/saas-tenant/dynamic/": "https://doc.iocoder.cn/saas-tenant/dynamic/",
+    "https://doc.iocoder.cn/sale/finance-payment-receipt": "https://doc.iocoder.cn/sale/finance-payment-receipt/",
+    "http://doc.iocoder.cn/sale/finance-payment-receipt/": "https://doc.iocoder.cn/sale/finance-payment-receipt/",
+    "https://doc.iocoder.cn/sensitive-word": "https://doc.iocoder.cn/sensitive-word/",
+    "http://doc.iocoder.cn/sensitive-word/": "https://doc.iocoder.cn/sensitive-word/",
+    "https://doc.iocoder.cn/server-monitor": "https://doc.iocoder.cn/server-monitor/",
+    "http://doc.iocoder.cn/server-monitor/": "https://doc.iocoder.cn/server-monitor/",
+    "https://doc.iocoder.cn/server-protection": "https://doc.iocoder.cn/server-protection/",
+    "http://doc.iocoder.cn/server-protection/": "https://doc.iocoder.cn/server-protection/",
+    "https://doc.iocoder.cn/sms": "https://doc.iocoder.cn/sms/",
+    "http://doc.iocoder.cn/sms/": "https://doc.iocoder.cn/sms/",
+    "https://doc.iocoder.cn/social-user": "https://doc.iocoder.cn/social-user/",
+    "http://doc.iocoder.cn/social-user/": "https://doc.iocoder.cn/social-user/",
+    "https://doc.iocoder.cn/sql-update": "https://doc.iocoder.cn/sql-update/",
+    "http://doc.iocoder.cn/sql-update/": "https://doc.iocoder.cn/sql-update/",
+    "https://doc.iocoder.cn/system-log": "https://doc.iocoder.cn/system-log/",
+    "http://doc.iocoder.cn/system-log/": "https://doc.iocoder.cn/system-log/",
+    "https://doc.iocoder.cn/technology": "https://doc.iocoder.cn/technology/",
+    "http://doc.iocoder.cn/technology/": "https://doc.iocoder.cn/technology/",
+    "https://doc.iocoder.cn/unit-test": "https://doc.iocoder.cn/unit-test/",
+    "http://doc.iocoder.cn/unit-test/": "https://doc.iocoder.cn/unit-test/",
+    "https://doc.iocoder.cn/user-center": "https://doc.iocoder.cn/user-center/",
+    "http://doc.iocoder.cn/user-center/": "https://doc.iocoder.cn/user-center/",
+    "https://doc.iocoder.cn/util": "https://doc.iocoder.cn/util/",
+    "http://doc.iocoder.cn/util/": "https://doc.iocoder.cn/util/",
+    "https://doc.iocoder.cn/validator": "https://doc.iocoder.cn/validator/",
+    "http://doc.iocoder.cn/validator/": "https://doc.iocoder.cn/validator/",
+    "https://doc.iocoder.cn/vben5/components": "https://doc.iocoder.cn/vben5/components/",
+    "http://doc.iocoder.cn/vben5/components/": "https://doc.iocoder.cn/vben5/components/",
+    "https://doc.iocoder.cn/vben5/config-center": "https://doc.iocoder.cn/vben5/config-center/",
+    "http://doc.iocoder.cn/vben5/config-center/": "https://doc.iocoder.cn/vben5/config-center/",
+    "https://doc.iocoder.cn/vben5/debugger": "https://doc.iocoder.cn/vben5/debugger/",
+    "http://doc.iocoder.cn/vben5/debugger/": "https://doc.iocoder.cn/vben5/debugger/",
+    "https://doc.iocoder.cn/vben5/dev-spec": "https://doc.iocoder.cn/vben5/dev-spec/",
+    "http://doc.iocoder.cn/vben5/dev-spec/": "https://doc.iocoder.cn/vben5/dev-spec/",
+    "https://doc.iocoder.cn/vben5/dict": "https://doc.iocoder.cn/vben5/dict/",
+    "http://doc.iocoder.cn/vben5/dict/": "https://doc.iocoder.cn/vben5/dict/",
+    "https://doc.iocoder.cn/vben5/format": "https://doc.iocoder.cn/vben5/format/",
+    "http://doc.iocoder.cn/vben5/format/": "https://doc.iocoder.cn/vben5/format/",
+    "https://doc.iocoder.cn/vben5/icon-theme": "https://doc.iocoder.cn/vben5/icon-theme/",
+    "http://doc.iocoder.cn/vben5/icon-theme/": "https://doc.iocoder.cn/vben5/icon-theme/",
+    "https://doc.iocoder.cn/vben5/route": "https://doc.iocoder.cn/vben5/route/",
+    "http://doc.iocoder.cn/vben5/route/": "https://doc.iocoder.cn/vben5/route/",
+    "https://doc.iocoder.cn/vben5/util": "https://doc.iocoder.cn/vben5/util/",
+    "http://doc.iocoder.cn/vben5/util/": "https://doc.iocoder.cn/vben5/util/",
+    "https://doc.iocoder.cn/video": "https://doc.iocoder.cn/video/",
+    "http://doc.iocoder.cn/video/": "https://doc.iocoder.cn/video/",
+    "https://doc.iocoder.cn/vo": "https://doc.iocoder.cn/vo/",
+    "http://doc.iocoder.cn/vo/": "https://doc.iocoder.cn/vo/",
+    "https://doc.iocoder.cn/vue2/components": "https://doc.iocoder.cn/vue2/components/",
+    "http://doc.iocoder.cn/vue2/components/": "https://doc.iocoder.cn/vue2/components/",
+    "https://doc.iocoder.cn/vue2/config-center": "https://doc.iocoder.cn/vue2/config-center/",
+    "http://doc.iocoder.cn/vue2/config-center/": "https://doc.iocoder.cn/vue2/config-center/",
+    "https://doc.iocoder.cn/vue2/dev-spec": "https://doc.iocoder.cn/vue2/dev-spec/",
+    "http://doc.iocoder.cn/vue2/dev-spec/": "https://doc.iocoder.cn/vue2/dev-spec/",
+    "https://doc.iocoder.cn/vue2/dict": "https://doc.iocoder.cn/vue2/dict/",
+    "http://doc.iocoder.cn/vue2/dict/": "https://doc.iocoder.cn/vue2/dict/",
+    "https://doc.iocoder.cn/vue2/icon": "https://doc.iocoder.cn/vue2/icon/",
+    "http://doc.iocoder.cn/vue2/icon/": "https://doc.iocoder.cn/vue2/icon/",
+    "https://doc.iocoder.cn/vue2/route": "https://doc.iocoder.cn/vue2/route/",
+    "http://doc.iocoder.cn/vue2/route/": "https://doc.iocoder.cn/vue2/route/",
+    "https://doc.iocoder.cn/vue2/util": "https://doc.iocoder.cn/vue2/util/",
+    "http://doc.iocoder.cn/vue2/util/": "https://doc.iocoder.cn/vue2/util/",
+    "https://doc.iocoder.cn/vue3/components": "https://doc.iocoder.cn/vue3/components/",
+    "http://doc.iocoder.cn/vue3/components/": "https://doc.iocoder.cn/vue3/components/",
+    "https://doc.iocoder.cn/vue3/config-center": "https://doc.iocoder.cn/vue3/config-center/",
+    "http://doc.iocoder.cn/vue3/config-center/": "https://doc.iocoder.cn/vue3/config-center/",
+    "https://doc.iocoder.cn/vue3/crud-schema": "https://doc.iocoder.cn/vue3/crud-schema/",
+    "http://doc.iocoder.cn/vue3/crud-schema/": "https://doc.iocoder.cn/vue3/crud-schema/",
+    "https://doc.iocoder.cn/vue3/debugger": "https://doc.iocoder.cn/vue3/debugger/",
+    "http://doc.iocoder.cn/vue3/debugger/": "https://doc.iocoder.cn/vue3/debugger/",
+    "https://doc.iocoder.cn/vue3/dev-spec": "https://doc.iocoder.cn/vue3/dev-spec/",
+    "http://doc.iocoder.cn/vue3/dev-spec/": "https://doc.iocoder.cn/vue3/dev-spec/",
+    "https://doc.iocoder.cn/vue3/dict": "https://doc.iocoder.cn/vue3/dict/",
+    "http://doc.iocoder.cn/vue3/dict/": "https://doc.iocoder.cn/vue3/dict/",
+    "https://doc.iocoder.cn/vue3/format": "https://doc.iocoder.cn/vue3/format/",
+    "http://doc.iocoder.cn/vue3/format/": "https://doc.iocoder.cn/vue3/format/",
+    "https://doc.iocoder.cn/vue3/i18n": "https://doc.iocoder.cn/vue3/i18n/",
+    "http://doc.iocoder.cn/vue3/i18n/": "https://doc.iocoder.cn/vue3/i18n/",
+    "https://doc.iocoder.cn/vue3/icon": "https://doc.iocoder.cn/vue3/icon/",
+    "http://doc.iocoder.cn/vue3/icon/": "https://doc.iocoder.cn/vue3/icon/",
+    "https://doc.iocoder.cn/vue3/route": "https://doc.iocoder.cn/vue3/route/",
+    "http://doc.iocoder.cn/vue3/route/": "https://doc.iocoder.cn/vue3/route/",
+    "https://doc.iocoder.cn/vue3/util": "https://doc.iocoder.cn/vue3/util/",
+    "http://doc.iocoder.cn/vue3/util/": "https://doc.iocoder.cn/vue3/util/",
+    "https://doc.iocoder.cn/waibao": "https://doc.iocoder.cn/waibao/",
+    "http://doc.iocoder.cn/waibao/": "https://doc.iocoder.cn/waibao/",
+    "https://doc.iocoder.cn/webhook": "https://doc.iocoder.cn/webhook/",
+    "http://doc.iocoder.cn/webhook/": "https://doc.iocoder.cn/webhook/",
+    "https://doc.iocoder.cn/websocket": "https://doc.iocoder.cn/websocket/",
+    "http://doc.iocoder.cn/websocket/": "https://doc.iocoder.cn/websocket/",
+    "https://doc.iocoder.cn/wms-preview": "https://doc.iocoder.cn/wms-preview/",
+    "http://doc.iocoder.cn/wms-preview/": "https://doc.iocoder.cn/wms-preview/",
+    "https://doc.iocoder.cn/wms/build": "https://doc.iocoder.cn/wms/build/",
+    "http://doc.iocoder.cn/wms/build/": "https://doc.iocoder.cn/wms/build/",
+    "https://doc.iocoder.cn/wms/compare": "https://doc.iocoder.cn/wms/compare/",
+    "http://doc.iocoder.cn/wms/compare/": "https://doc.iocoder.cn/wms/compare/",
+    "https://doc.iocoder.cn/wms/inventory": "https://doc.iocoder.cn/wms/inventory/",
+    "http://doc.iocoder.cn/wms/inventory/": "https://doc.iocoder.cn/wms/inventory/",
+    "https://doc.iocoder.cn/wms/md/item": "https://doc.iocoder.cn/wms/md/item/",
+    "http://doc.iocoder.cn/wms/md/item/": "https://doc.iocoder.cn/wms/md/item/",
+    "https://doc.iocoder.cn/wms/md/merchant": "https://doc.iocoder.cn/wms/md/merchant/",
+    "http://doc.iocoder.cn/wms/md/merchant/": "https://doc.iocoder.cn/wms/md/merchant/",
+    "https://doc.iocoder.cn/wms/md/warehouse": "https://doc.iocoder.cn/wms/md/warehouse/",
+    "http://doc.iocoder.cn/wms/md/warehouse/": "https://doc.iocoder.cn/wms/md/warehouse/",
+    "https://doc.iocoder.cn/wms/mobile": "https://doc.iocoder.cn/wms/mobile/",
+    "http://doc.iocoder.cn/wms/mobile/": "https://doc.iocoder.cn/wms/mobile/",
+    "https://doc.iocoder.cn/wms/order/check": "https://doc.iocoder.cn/wms/order/check/",
+    "http://doc.iocoder.cn/wms/order/check/": "https://doc.iocoder.cn/wms/order/check/",
+    "https://doc.iocoder.cn/wms/order/movement": "https://doc.iocoder.cn/wms/order/movement/",
+    "http://doc.iocoder.cn/wms/order/movement/": "https://doc.iocoder.cn/wms/order/movement/",
+    "https://doc.iocoder.cn/wms/order/receipt": "https://doc.iocoder.cn/wms/order/receipt/",
+    "http://doc.iocoder.cn/wms/order/receipt/": "https://doc.iocoder.cn/wms/order/receipt/",
+    "https://doc.iocoder.cn/wms/order/shipment": "https://doc.iocoder.cn/wms/order/shipment/",
+    "http://doc.iocoder.cn/wms/order/shipment/": "https://doc.iocoder.cn/wms/order/shipment/",
+    "https://doc.iocoder.cn/xinchuang-db": "https://doc.iocoder.cn/xinchuang-db/",
+    "http://doc.iocoder.cn/xinchuang-db/": "https://doc.iocoder.cn/xinchuang-db/"
+  },
+  "conflicts": [],
+  "unresolvedPages": []
+}

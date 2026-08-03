@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-29T15:29:41.470619Z",
+  "pageCount": 349,
+  "mappedPageCount": 349,
+  "conflictCount": 0,
+  "unresolvedPageCount": 0,
+  "internalTargetCount": 14,
+  "internalReferenceCount": 714,
+  "localTargetCount": 0,
+  "missingInternalTargets": [
+    {
+      "url": "https://doc.iocoder.cn/",
+      "references": 699,
+      "sampleFiles": [
+        "docs/前端手册 Admin Uniapp/系统组件 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：40 PM).html",
+        "docs/前端手册 Admin Uniapp/系统组件 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：40 PM).html",
+        "docs/前端手册 Admin Uniapp/IDE 调试 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：54 PM).html",
+        "docs/前端手册 Admin Uniapp/IDE 调试 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：54 PM).html",
+        "docs/前端手册 Admin Uniapp/运行发布 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：54：05 PM).html",
+        "docs/前端手册 Admin Uniapp/运行发布 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：54：05 PM).html",
+        "docs/前端手册 Admin Uniapp/开发规范 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：08 PM).html",
+        "docs/前端手册 Admin Uniapp/开发规范 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：08 PM).html",
+        "docs/前端手册 Admin Uniapp/字典数据 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：26 PM).html",
+        "docs/前端手册 Admin Uniapp/字典数据 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：26 PM).html",
+        "docs/前端手册 Admin Uniapp/代码格式化 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：54：01 PM).html",
+        "docs/前端手册 Admin Uniapp/代码格式化 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：54：01 PM).html",
+        "docs/前端手册 Admin Uniapp/图标、主题、国际化 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：19 PM).html",
+        "docs/前端手册 Admin Uniapp/图标、主题、国际化 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：19 PM).html",
+        "docs/前端手册 Admin Uniapp/菜单路由 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：15 PM).html",
+        "docs/前端手册 Admin Uniapp/菜单路由 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：15 PM).html",
+        "docs/前端手册 Admin Uniapp/通用方法 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：47 PM).html",
+        "docs/前端手册 Admin Uniapp/通用方法 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：47 PM).html",
+        "docs/AI 大模型手册/AI 大模型演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：10：41 PM).html",
+        "docs/AI 大模型手册/AI 大模型演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：10：41 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/admin-uniapp/component/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/前端手册 Admin Uniapp/开发规范 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：53：08 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/changelog/2.4.0/brianjohnsonp0i631@gmail.com/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/更新日志/【v2.4.0】2024-12-31 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：57：04 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/changelog/2025-12/%5Bhttps://gitee.com/yudaocode/yudao-ui-admin-vben/pulls/306%5D(https://gitee.com/yudaocode/yudao-ui-admin-vben/pulls/306)/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/更新日志/【v2025-12】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：55：32 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/docker-linux/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/运维手册/1Panel 部署 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：45：44 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/erp/finance-payment-receipt/",
+      "references": 3,
+      "sampleFiles": [
+        "docs/ERP 手册/ERP 演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：06：34 PM).html",
+        "docs/ERP 手册/【采购】采购订单、入库、退货 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：07：16 PM).html",
+        "docs/ERP 手册/【销售】销售订单、出库、退货 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 2：07：22 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/file/%E5%A4%9A%E7%A7%9F%E6%88%B7%E5%A4%9Adb.zip/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/后端手册/SaaS 多租户【数据库隔离】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：21：08 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/file/go-view.sql/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/大屏手册/大屏设计器 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：41：26 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/img/%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%89%8B%E5%86%8C/%E5%A4%8D%E6%9D%82%E4%B8%9A%E5%8A%A1%E6%8E%A5%E5%85%A5/oa_leave_bpmn.XML/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/工作流手册/审批接入（业务表单） ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：35：17 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/img/%E7%9F%AD%E4%BF%A1%E9%85%8D%E7%BD%AE/07.jpg/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/系统手册/短信配置 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：44：01 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/mall/seckill-bargain/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/商城手册/商城演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：49：10 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/mall/seckill-combination/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/商城手册/商城演示 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：49：10 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/saas-tenant/dynamic/TODO/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/后端手册/SaaS 多租户【数据库隔离】 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 1：21：08 PM).html"
+      ]
+    },
+    {
+      "url": "https://doc.iocoder.cn/vben5/component/",
+      "references": 1,
+      "sampleFiles": [
+        "docs/前端手册 Vben 5.x/开发规范 ｜ ruoyi-vue-pro 开发指南 (7_29_2026 4：49：49 PM).html"
+      ]
+    }
+  ],
+  "missingInternalTargetCount": 14,
+  "externalAnchorCount": 7979,
+  "unresolvedRelativeLinks": []
+}
